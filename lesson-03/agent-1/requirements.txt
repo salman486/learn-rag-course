@@ -1,0 +1,4 @@
+chromadb==1.5.8
+numpy==2.2.4
+requests==2.32.3
+tiktoken==0.8.0

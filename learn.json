@@ -1,0 +1,147 @@
+{
+  "topic": "rag",
+  "depth": "advanced",
+  "goal": "customer-support-kb",
+  "priorExperience": ["llm-api-usage", "prompt-engineering", "python-basic"],
+  "currentLesson": 3,
+  "currentStep": "completed",
+  "lessonPlan": [
+    {
+      "number": 1,
+      "name": "Embeddings — Teaching Machines to Compare Meaning",
+      "concepts": [
+        "what an embedding is (text to vector)",
+        "cosine similarity and why direction encodes meaning",
+        "calling an embeddings API (OpenAI text-embedding-3-small)",
+        "Matryoshka dimensions (truncating embeddings)",
+        "visualizing similarity as a ranked list"
+      ],
+      "status": "completed",
+      "agentProjects": 1,
+      "userProjects": 1,
+      "projectIdeas": {
+        "agent": "Embed 8 short movie plots, then for a query like 'a heist in space' compute cosine similarity to each plot and print a ranked list with scores. Show the same query with full 3072-dim vs truncated 512-dim embeddings to demonstrate Matryoshka.",
+        "user": "Build a 'find-my-snack' script: embed 10 snack descriptions and let the user type a craving ('something crunchy and spicy'), returning the top 3 matches with similarity scores."
+      }
+    },
+    {
+      "number": 2,
+      "name": "Your First Vector Store — Chroma and Persistent Retrieval",
+      "concepts": [
+        "why a vector DB vs. an in-memory list",
+        "Chroma basics: collections, add, query",
+        "metadata and payload filtering",
+        "top-k retrieval and distance metrics",
+        "persisting and reloading a collection"
+      ],
+      "status": "completed",
+      "agentProjects": 1,
+      "userProjects": 1,
+      "projectIdeas": {
+        "agent": "Load 30 Wikipedia paragraphs about animals into a persistent Chroma collection with metadata (category: mammal/bird/reptile), then run semantic queries like 'fastest land predator' with and without a category filter to show filtered retrieval.",
+        "user": "Build a personal-notes search tool: ingest 15 short notes the learner writes (with tags as metadata), persist to Chroma, and query by meaning while filtering by tag."
+      }
+    },
+    {
+      "number": 3,
+      "name": "Chunking That Doesn't Destroy Meaning",
+      "concepts": [
+        "why long documents must be chunked",
+        "fixed-size vs. recursive character chunking",
+        "overlap and boundary artifacts",
+        "semantic/context-aware chunking via sentence-embedding cosine shifts",
+        "chunk metadata (source, position, parent doc id)"
+      ],
+      "status": "completed",
+      "agentProjects": 1,
+      "userProjects": 1,
+      "projectIdeas": {
+        "agent": "Take one long essay (e.g., a Paul Graham post), chunk it three ways — fixed 500-char, recursive with overlap, and semantic (split on cosine-distance drops between adjacent sentences) — then run the same query against all three and compare retrieved chunks side-by-side. Second tour: visualize semantic-chunk boundaries against the raw text.",
+        "user": "Build a markdown-FAQ retriever using RECURSIVE chunking (production default) + Chroma + full chunk metadata (source, position, parent_doc_id, char_range). Tests enforce the spec contract; FAQ has keyword-overlap pairs (cancel account vs subscription) so retrieval ordering becomes visible. Stretch: add semantic strategy + --strategy flag for side-by-side comparison."
+      }
+    },
+    {
+      "number": 4,
+      "name": "Retrieval + Generation — Your First RAG Loop",
+      "concepts": [
+        "prompt construction with retrieved context",
+        "the retrieve-then-generate pipeline",
+        "citing sources from chunk metadata",
+        "handling 'I don't know' when retrieval is weak",
+        "measuring basic retrieval quality (recall@k on a tiny eval set)"
+      ],
+      "status": "pending",
+      "agentProjects": 0,
+      "userProjects": 0,
+      "projectIdeas": {
+        "agent": "Build an end-to-end RAG over a small product docs set (~20 pages of a fake SaaS): chunk, embed, store in Chroma, retrieve top-5, and generate an answer with Claude that cites chunk sources. Include a hand-written 10-question eval set and print recall@5.",
+        "user": "Build a 'cooking assistant' RAG over 5 recipe markdown files: ask questions like 'how long do I bake the lasagna' and return a cited answer, refusing to answer when context is missing."
+      }
+    },
+    {
+      "number": 5,
+      "name": "Hybrid Retrieval — BM25, Dense Vectors, and RRF Fusion",
+      "concepts": [
+        "lexical retrieval with BM25 (rank_bm25)",
+        "why dense vectors miss exact terms (IDs, code, acronyms)",
+        "combining BM25 + vector results",
+        "Reciprocal Rank Fusion (RRF) scoring",
+        "when hybrid beats dense-only — tradeoffs and cost"
+      ],
+      "status": "pending",
+      "agentProjects": 0,
+      "userProjects": 0,
+      "projectIdeas": {
+        "agent": "Over a support-ticket corpus containing error codes like 'ERR_4021' and product SKUs, run dense-only retrieval (misses the code), BM25-only (misses paraphrased intent), then RRF-fused hybrid. Print all three ranked lists for the same queries to show where each wins.",
+        "user": "Extend the cooking RAG from lesson 4 with hybrid retrieval: add BM25 over the same recipe chunks, fuse with RRF, and show a query where hybrid beats dense-only (e.g., a query mentioning a specific ingredient name)."
+      }
+    }
+  ],
+  "struggles": [
+    "module-level side effects — Salman put argparse at the top of main.py in lesson-01/user-1, which broke pytest. Lesson-02/user-1 did NOT repeat this (argparse inside main() on first try). Reinforced; likely resolved but keep watching.",
+    "function contracts / test-imports-are-the-spec — lesson 1: rank() returned (index, score) when README asked for (snack, score). Lesson 2: lesson-02/user-1 inlined PersistentClient inside main() and never defined get_or_create_collection at module level — tests failed at import. Same root cause as lesson 1, different surface. ACTION: every future challenge, open test file FIRST, stub every name in the `from main import (...)` list before writing anything.",
+    "vectorized similarity — lesson-01/user-1 used per-item cosine_sim loop. Not reinforced yet in lesson 2 (Chroma hides this inside HNSW). Revisit if relevant in lesson 3 chunking or lesson 5 BM25 fusion.",
+    "copy-paste hygiene from scaffolds — lesson-02/user-1 kept `ingest_animals` from the agent-1 tour scaffold as dead code referencing undefined fields. Minor but a real production footgun. Nudge: first pass on any scaffold is deleting everything that isn't yours.",
+    "runtime debugging intuition — lesson-02/user-1 hit two runtime bugs before finishing: (a) search_notes returned raw Chroma dict instead of list[tuple] so print_results unpacked dict keys as tuples (dist became char 's'), (b) main() never called ingest_notes so queries returned empty. Both solvable by printing intermediate shapes; he has the skill but didn't reach for it. Worth flagging: `print(type(x), x)` is your first-line debug tool."
+  ],
+  "completedConcepts": [
+    "embeddings as fingerprints (not summaries)",
+    "cosine similarity math (dot product + norms)",
+    "Matryoshka Representation Learning (truncation + renormalization + graceful degradation)",
+    "calling an embeddings API (Jina v3 over HTTP + OpenAI SDK as alternative)",
+    "provider-agnostic embeddings (commodity view)",
+    "tokenization + mean pooling (named but flagged as still needs reinforcement)",
+    "batching API calls (one request for multiple texts)",
+    "vector storage shape (N chunks × D dims × 4 bytes)",
+    "float32 vs float16 vs int8 precision options",
+    "retrieval flow (index once, query per-search, similarity search on your side)",
+    "metadata use cases (citations, filtering, access control, freshness, updates, dedup, debugging, parent-doc retrieval)",
+    "separation of concerns in RAG pipeline (loader → chunker → embedder → vector DB → retriever)",
+    "matrix math under retrieval (row × column rule, inner-dim matching, batched dot products)",
+    "vector DB indexes (FAISS/HNSW/IVF, sub-linear search)",
+    "parametric memory in embeddings (world knowledge from training)",
+    "anchor words in chunks can hurt retrieval (if query doesn't match anchor)",
+    "cosine scores are not comparable across different dim settings",
+    "Chroma PersistentClient + get_or_create_collection (idempotent, disk-backed)",
+    "Chroma add/query API (ids, documents, embeddings, metadatas parallel lists)",
+    "BYOE (Bring Your Own Embeddings) pattern — embed externally, pass vectors in",
+    "idempotent ingestion via collection.count() > 0 guard",
+    "metadata scalars only (Chroma) — lists must be joined strings or per-tag boolean columns",
+    "filter operators ($eq, $ne, $in, $contains, $and, $or) — where= dict syntax",
+    "orthogonal metadata axes (category × habitat, category × audience × tier, etc.)",
+    "HNSW space metric locked at collection creation (graph topology IS the metric)",
+    "semantic anchors in chunks (rich specific text → unique embedding region → better retrieval)",
+    "distance vs similarity flip (Chroma returns distance; similarity = 1 - distance for cosine)",
+    "cross-query batching shape (query returns list-of-lists, one per query vector)"
+  ],
+  "sessionLog": [
+    "2026-04-18: Started RAG track (Week 2 of 30-day AI plan). Depth: advanced. Stack: Python. Goal: customer support KB. Planned lessons 1-5 (embeddings → vector stores → chunking → first RAG loop → hybrid retrieval). User has LLM API + prompt-eng background from last week, zero retrieval experience.",
+    "2026-04-19: Swapped lesson 1 from OpenAI to Jina (free 10M-token tier, no credit card). Kept OpenAI commented for reference. Salman went through tour step-by-step asking deep questions — worked through tokenization/pooling, fingerprint vs summary, storage math, vector DB indexes, matrix math, parametric memory. Completed 20+ Q&A entries in learnings.md.",
+    "2026-04-20: Salman ran independent 3-dim experiment (1024/512/128) with query='The Martian' and a name-stripped Ocean's Eleven variant. Empirically confirmed parametric memory, anchor words hurting retrieval, graceful Matryoshka degradation. Passed comprehension check confidently. Shipped user-1 (find-my-snack) with argparse + --top + --why stretch goals. Verify agent flagged module-level side effects as the main teaching moment. Clean version saved alongside original in main.py. Lesson 1 complete with lesson README + end-of-lesson quiz. Starting lesson 2 (Chroma).",
+    "2026-04-21: Lesson 2 user-1 (personal-notes-search) shipped. Salman hit two runtime bugs before passing: (a) returned raw Chroma dict from search_notes, so print_results iterated dict keys — 'ids' unpacked into (i, d, s) and `1 - 's'` → TypeError. (b) never called ingest_notes in main() → empty collection, silent empty output. Both fixed after explanation. Verify agent then caught the real spec miss: get_or_create_collection wasn't defined at module level — tests failed at import. Also path mismatch (chroma_data vs notes_data) and dead ingest_animals copy-paste from agent-1 scaffold. Clean version written in-place under '=== Clean Version ===' with original preserved commented below. Tests now collect cleanly (5 items, skip without JINA_API_KEY). Teaching moment: test file's `from main import (...)` list IS the spec contract — same root cause as lesson 1's (index, score) vs (text, score) miss, different surface. Three lesson-2 QA entries saved: semantic anchors, cross-habitat chaos / orthogonal metadata, HNSW space locked at creation. Next: lesson 2 end-of-lesson quiz + README, then lesson 3 (chunking).",
+    "2026-04-21: Started lesson 3 (Chunking That Doesn't Destroy Meaning). Researched current chunking practice — Vecta Feb 2026 benchmark: recursive 512-token wins at 69% vs semantic 54%, Vectara NAACL 2025 confirms. Built agent-1: one real PG essay 'Cities and Ambition' (~3k words) chunked 3 ways (fixed 500c / recursive 500c+80c overlap / semantic p90) hand-written (no LangChain), same query 'what makes a city ambitious', side-by-side top-3 comparison. 9-step Diffity tour including the 2026 mic-drop step (recursive 69% vs semantic 54% vs fixed 48%, semantic starvation failure mode). lesson.md extracted from DB, learnings.md skeleton ready. Tour opened in browser, awaiting Salman to go through it.",
+    "2026-04-23: Lesson 3 COMPLETE. Salman went deep on tour — 11 logged Q&A entries: namedtuple internals, citations in RAG, overlap U-curve (3 quality failure modes for too-much overlap), NLTK history + 2026 alternatives (spaCy / syntok / pysbd), percentile mechanics from first principles + worked numeric example, post-chunking RAG pipeline, semantic-chunks-too-big dilution risk (cross-lesson connection to lesson 1), hands-on Q8 analyzing his own agent-1 run (semantic produced 55c min + 3939c max — both failure modes in one run, top-1 was 74c 'header chunk' scoring highest at 0.853 but useless to LLM), why for-loop+recursion are complementary not redundant, full chunk_recursive + chunk_semantic walkthroughs. Comprehension check 4/4 with depth. User challenge user-1 (FAQ retriever with recursive + Chroma + Jina + full metadata): Salman tired by challenge time, proposed pseudo-then-real-code workflow which became persisted feedback. Wrote pseudo for chunk_recursive himself (covered separator hierarchy, recursion with sep+1, greedy merge, overlap from raw_chunks not chunks-with-overlap, trailing buffer flush). Claude wrote Python from his pseudo. All 8 tests pass (5 no-Jina + 3 with Jina). End-to-end CLI run on FAQ: query 'how do I cancel my account' → top-1 0.798 (account cancellation, exact match), top-2 0.761 (subscription cancellation, the keyword-overlap distractor correctly demoted), top-3 0.659 (refund policy, tangential). Score discrimination working as designed. End-of-lesson quizzes added (5 questions). Lessons 4 (Retrieval + Generation) and 5 (Hybrid retrieval) still pending in plan."
+  ],
+  "lastSession": "2026-04-23T00:00:00Z",
+  "lastContext": "Lesson 3 COMPLETE. Shipped: agent-1 (3-way chunking comparison on PG 'Cities and Ambition', 9-step tour including 2026 Vecta mic-drop step), user-1 (FAQ retriever — recursive + Chroma + Jina + full metadata + idempotent ingest, all 8 pytest tests pass with JINA_API_KEY), lesson-03/lesson.md (verbatim from Diffity DB), lesson-03/learnings.md (11 deep Q&A entries including code walkthroughs of both chunk_recursive and chunk_semantic + 5 end-of-lesson quizzes), lesson-03/README.md (lesson reference notes — being written by readme agent in background). Salman demonstrated cross-lesson connection (Q7: realized semantic chunks can suffer the same mean-pooling dilution as lesson 1), strong empirical reasoning (Q8: analyzed his own agent-1 output to confirm both semantic failure modes appeared in one run), and clean algorithmic decomposition (his chunk_recursive pseudo covered all key invariants — finer-seps recursion, greedy merge with trailing flush, overlap from raw not prefixed). New persisted feedback: 'pseudo-then-real-code workflow' for tired sessions (Salman gives algorithm in pseudo, Claude writes Python, Salman reviews — preserves cognitive engagement on the hard part). User-1 CLI run end-to-end success: 45 chunks ingested, query 'how do I cancel my account' returns 0.798/0.761/0.659 with cancel-account #1 + cancel-subscription #2 + refund-policy #3 (deliberate distractor pair correctly ordered, healthy score spread). Diffity tree on port 5392 (5391 was taken by another repo). README agent spawned in background (will write lesson-03/README.md mirroring lesson-02 structure). Need to: (1) wait for README agent, (2) regenerate root lesson-summary.md covering lessons 1-3, (3) confirm with Salman before starting lesson 4 (Retrieval + Generation — first complete RAG loop with prompt construction, citation rendering, 'I don't know' handling, recall@k eval). Lesson 4 will introduce Claude API or OpenAI for the generation half — will need to brainstorm provider choice with Salman (he prefers free tiers and has Jina key)."
+}

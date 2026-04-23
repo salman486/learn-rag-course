@@ -1,0 +1,5 @@
+numpy==2.4.4
+requests==2.32.5
+
+# OpenAI version (commented — uncomment if you swap main.py back to OpenAI):
+# openai==2.32.0
