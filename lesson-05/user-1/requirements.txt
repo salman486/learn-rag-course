@@ -1,0 +1,6 @@
+chromadb>=0.5
+requests
+groq>=0.11
+python-dotenv
+rank-bm25>=0.2
+pytest>=8.0

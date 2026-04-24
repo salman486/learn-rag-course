@@ -1,0 +1,52 @@
+[
+  {
+    "query": "how much does the Pro plan cost per month?",
+    "expected_doc_ids": ["pricing-and-plans"],
+    "difficulty": "easy"
+  },
+  {
+    "query": "what does error code NMB-4012 mean and how do I fix it?",
+    "expected_doc_ids": ["troubleshooting"],
+    "difficulty": "hard"
+  },
+  {
+    "query": "can I import my notes from Notion into Nimbus?",
+    "expected_doc_ids": ["integrations"],
+    "difficulty": "easy"
+  },
+  {
+    "query": "how many workspaces does the Free plan allow?",
+    "expected_doc_ids": ["pricing-and-plans"],
+    "difficulty": "easy"
+  },
+  {
+    "query": "how long does it take Nimbus to permanently delete my account after I request deletion?",
+    "expected_doc_ids": ["data-export-and-privacy"],
+    "difficulty": "medium"
+  },
+  {
+    "query": "why is Ask Nimbus refusing to answer questions from my notes?",
+    "expected_doc_ids": ["troubleshooting", "ai-search"],
+    "difficulty": "medium"
+  },
+  {
+    "query": "what regions can I store my data in under an Enterprise contract?",
+    "expected_doc_ids": ["data-export-and-privacy"],
+    "difficulty": "medium"
+  },
+  {
+    "query": "what is the REST API rate limit on the Pro plan?",
+    "expected_doc_ids": ["integrations", "pricing-and-plans"],
+    "difficulty": "hard"
+  },
+  {
+    "query": "which keyboard shortcut opens the AI question box?",
+    "expected_doc_ids": ["getting-started"],
+    "difficulty": "medium"
+  },
+  {
+    "query": "does Nimbus support offline handwriting recognition?",
+    "expected_doc_ids": [],
+    "difficulty": "unanswerable"
+  }
+]
