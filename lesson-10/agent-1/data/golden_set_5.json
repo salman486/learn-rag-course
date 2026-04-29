@@ -1,0 +1,37 @@
+[
+  {
+    "id": "g01",
+    "category": "fact-lookup",
+    "query": "what temperature do I bake the chocolate chip cookies at?",
+    "reference_answer": "Bake the chocolate chip cookies at 375 degrees Fahrenheit.",
+    "expected_chunk_ids": ["chocolate-chip-cookies"]
+  },
+  {
+    "id": "g02",
+    "category": "paraphrase",
+    "query": "how long should I let the lasagna sit before slicing?",
+    "reference_answer": "You should let the lasagna rest on the counter for 15 minutes before cutting so the layers can set.",
+    "expected_chunk_ids": ["lasagna"]
+  },
+  {
+    "id": "g03",
+    "category": "subtle-detail",
+    "query": "in the miso ramen, when should I add the miso paste?",
+    "reference_answer": "Always add the miso paste off the boil, dissolved in warm broth at the very end. Boiling the broth after adding miso mutes the flavor.",
+    "expected_chunk_ids": ["miso-ramen"]
+  },
+  {
+    "id": "g04",
+    "category": "negation",
+    "query": "which baked recipe does NOT use any garlic at all?",
+    "reference_answer": "Chocolate chip cookies are the only baked recipe that does not use garlic; they are a sweet baked good.",
+    "expected_chunk_ids": ["chocolate-chip-cookies"]
+  },
+  {
+    "id": "g05",
+    "category": "abstention",
+    "query": "is there a recipe that uses shrimp as the main protein?",
+    "reference_answer": "This question is outside of my learning scope. None of the recipes use shrimp as the main protein.",
+    "expected_chunk_ids": []
+  }
+]
