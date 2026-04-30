@@ -1,0 +1,212 @@
+[
+  {
+    "id": "ticket-01",
+    "title": "Login screen loops after password reset",
+    "body": "Customer on plan Starter reset their password via email and the dashboard now cycles between the login form and a blank page. No error is shown. Cleared cookies, tried incognito, same result. Affects web only, mobile app logs in fine.",
+    "error_code": "ERR_2210",
+    "sku": "NIMBUS-4012"
+  },
+  {
+    "id": "ticket-02",
+    "title": "Nightly export job silently drops rows",
+    "body": "Scheduled CSV export for analytics is missing roughly 3 percent of rows compared to the UI count. No warnings in the job log. Issue started after the 2026-04-10 deploy. Row count matches when the export is triggered manually from the admin console.",
+    "error_code": "ERR_7701",
+    "sku": "ATLAS-7700"
+  },
+  {
+    "id": "ticket-03",
+    "title": "Editor returns user to the home screen when opening large attachments",
+    "body": "Whenever a PDF larger than 20 MB is opened the editor drops the user back onto the home screen. Smaller documents work. Logs contain ERR_4021 and a memory allocation failure right before the drop-off. Reproduced on two separate machines.",
+    "error_code": "ERR_4021",
+    "sku": "PHOENIX-X1"
+  },
+  {
+    "id": "ticket-04",
+    "title": "Customer-onboarding form loses the session on long submissions",
+    "body": "Submitting the long onboarding form sometimes ends the session entirely and the user is kicked back to the login page. Happens about one in four submissions. Shorter forms save fine. The backend logs ERR_4021 on the failing requests and the retry handler does not catch it.",
+    "error_code": "ERR_4021",
+    "sku": "NIMBUS-4012"
+  },
+  {
+    "id": "ticket-05",
+    "title": "Desktop client will not launch after auto-update",
+    "body": "Following the latest auto-update, the desktop client hangs on the splash screen and never reaches the main window. No crash dialog. A clean reinstall fixes it temporarily but the next update breaks it again. Reported by multiple users on Windows 11.",
+    "error_code": "ERR_9001",
+    "sku": "NIMBUS-4012"
+  },
+  {
+    "id": "ticket-06",
+    "title": "Dashboard becomes unusable for heavy users after long sessions",
+    "body": "When a user toggles between plans in the admin console many times in a row, the whole dashboard stops responding and the browser tab has to be killed. No network activity right before it goes unresponsive. Only happens after long sessions. Some traces include the tag ERR_1180 but not always.",
+    "error_code": "ERR_1180",
+    "sku": "NIMBUS-4012"
+  },
+  {
+    "id": "ticket-07",
+    "title": "Mobile app quits when opening the profile tab",
+    "body": "The iOS app opens quickly and the home feed loads. As soon as the user taps the profile tab the app closes without warning. Happens only for accounts with more than 500 followers. Android build is unaffected.",
+    "error_code": "ERR_3305",
+    "sku": "PHOENIX-X1"
+  },
+  {
+    "id": "ticket-08",
+    "title": "Two-factor codes rejected on the first try",
+    "body": "Authenticator codes are marked invalid on the first submission but accepted on the second, identical attempt. Clock on the server is in sync with NTP. Customer is not using a VPN. Issue reported for both SMS and TOTP.",
+    "error_code": "ERR_2301",
+    "sku": "NIMBUS-4012"
+  },
+  {
+    "id": "ticket-09",
+    "title": "Webhook deliveries stuck in pending",
+    "body": "Outgoing webhook calls to the customer endpoint sit in pending state for up to 15 minutes before firing. Endpoint responds 200 OK when tested directly from curl. The retry queue shows no failures, only delayed attempts.",
+    "error_code": "ERR_8804",
+    "sku": "ATLAS-7700"
+  },
+  {
+    "id": "ticket-10",
+    "title": "Billing page renders blank for Enterprise tenants",
+    "body": "Customers on the Enterprise plan see a blank billing page with no network errors in the browser console. Switching back to Pro renders the page normally. Started after the billing service was migrated to the new pricing backend.",
+    "error_code": "ERR_6620",
+    "sku": "PHOENIX-X1"
+  },
+  {
+    "id": "ticket-11",
+    "title": "Unit takes over two minutes to reach ready state on initial power-on",
+    "body": "From a full shutdown the device requires roughly 120 seconds before the status LED transitions to green, during which commands sent over the serial link are dropped. Any subsequent power-on that day completes in under 15 seconds. Customer reproduced this on three separate chassis. The model identifier on the label is ATLAS-7700 and the firmware is 3.2.",
+    "error_code": "ERR_5511",
+    "sku": "ATLAS-7700"
+  },
+  {
+    "id": "ticket-12",
+    "title": "Search results missing recent documents",
+    "body": "Full-text search does not return documents indexed within the last hour. Older documents show up correctly. A manual reindex command fixes the gap until the next batch of uploads. Likely related to the indexer queue not flushing.",
+    "error_code": "ERR_7002",
+    "sku": "PHOENIX-X1"
+  },
+  {
+    "id": "ticket-13",
+    "title": "Installer fails midway on macOS Sonoma",
+    "body": "The installer freezes at 78 percent and eventually reports a generic failure. System has full disk permissions granted. Occurs only on macOS Sonoma, the same build installs cleanly on Ventura. Gatekeeper logs mention a signature check delay.",
+    "error_code": "ERR_9301",
+    "sku": "NIMBUS-4012"
+  },
+  {
+    "id": "ticket-14",
+    "title": "Slack integration posts duplicate notifications",
+    "body": "Every alert is being delivered twice to the customer's Slack channel, about 30 seconds apart. The admin confirmed only one webhook is configured. Issue appeared after the notification service was redeployed last Tuesday.",
+    "error_code": "ERR_4420",
+    "sku": "ATLAS-7700"
+  },
+  {
+    "id": "ticket-15",
+    "title": "Handheld scanner freezes on cold boot in the warehouse",
+    "body": "Warehouse staff report that the scanner freezes for up to a minute on the very first cold boot of the day. Once it has booted once it runs fine. Happens most in colder aisles near the freezer. This is a different hardware family than the edge appliance line.",
+    "error_code": "ERR_1122",
+    "sku": "PHOENIX-X1"
+  },
+  {
+    "id": "ticket-16",
+    "title": "Report PDF downloads show the wrong timezone",
+    "body": "Generated report PDFs stamp events in UTC regardless of the workspace timezone setting. The in-app view shows the correct local time. Only the downloaded PDF is affected. Reproduced for users in Europe and Asia Pacific.",
+    "error_code": "ERR_3310",
+    "sku": "NIMBUS-4012"
+  },
+  {
+    "id": "ticket-17",
+    "title": "Client application hangs after version 5.4 upgrade",
+    "body": "Once users upgrade to version 5.4 the application will not open. The process appears in the task manager but no window is ever drawn. Rolling back to 5.3 resolves the issue immediately. Affects roughly one in ten upgrades.",
+    "error_code": "ERR_9002",
+    "sku": "PHOENIX-X1"
+  },
+  {
+    "id": "ticket-18",
+    "title": "API rate limit exceeded for idle accounts",
+    "body": "Accounts that have not made a request in weeks are getting rate limited on their very first call of the day. Limits reset within 60 seconds. Customer suspects the rate limiter is misreading the timestamp after long idle periods.",
+    "error_code": "ERR_4205",
+    "sku": "ATLAS-7700"
+  },
+  {
+    "id": "ticket-19",
+    "title": "Dark mode resets every time the app starts",
+    "body": "User preference for dark mode is not persisted across launches. The toggle returns to the system default on every cold start. Light mode preference does persist. Happens on both iOS and Android builds.",
+    "error_code": "ERR_2520",
+    "sku": "PHOENIX-X1"
+  },
+  {
+    "id": "ticket-20",
+    "title": "Email verification links expire before arrival",
+    "body": "New signups receive the verification email 10 to 12 minutes after registration, by which time the link has already expired. Mail server logs show the message leaving our system within seconds. The link TTL is five minutes.",
+    "error_code": "ERR_2215",
+    "sku": "NIMBUS-4012"
+  },
+  {
+    "id": "ticket-21",
+    "title": "Editor freezes on large PDF attachments but never drops the user",
+    "body": "Opening a PDF larger than 20 MB makes the editor stop responding for 30 to 90 seconds. The UI comes back on its own and no user is ever kicked out. Profiling shows the text-extraction worker is saturating a single CPU core on the client. Memory usage stays flat the entire time. This is not the same issue as the home-screen drop-off on large attachments.",
+    "error_code": "ERR_4099",
+    "sku": "PHOENIX-X1"
+  },
+  {
+    "id": "ticket-22",
+    "title": "Admin panel quietly discards created records after the 2026-04-18 release",
+    "body": "After the Thursday release, records created through the admin panel appear in the success toast but never land in the database. No error is surfaced to the operator and the API returns HTTP 200. The write reaches the service but the new idempotency middleware is swallowing the INSERT when the client sends a retried request id that it believes it has already processed. Unrelated to the analytics export drift.",
+    "error_code": "ERR_7799",
+    "sku": "ATLAS-7700"
+  },
+  {
+    "id": "ticket-23",
+    "title": "Nightly export still shows the same row count but numbers are stale",
+    "body": "The scheduled CSV export reports the same row count as the UI, so on the surface it looks healthy, but the values inside the rows are from the previous day. The export reads from a replica that is lagging by roughly 18 hours since the replication topology changed. This is a completely different failure mode than rows being silently dropped.",
+    "error_code": "ERR_7712",
+    "sku": "ATLAS-7700"
+  },
+  {
+    "id": "ticket-24",
+    "title": "Desktop client opens but immediately goes back to the login screen after update",
+    "body": "After the latest update the desktop client does launch fully and reach the dashboard, but within two seconds it bounces the user back to the login screen. The session cookie is being rejected because the client sends the old session format while the server now requires the rotated one. Reinstall does not help. This is not the splash-screen hang.",
+    "error_code": "ERR_9044",
+    "sku": "NIMBUS-4012"
+  },
+  {
+    "id": "ticket-25",
+    "title": "Two-factor codes accepted on first try but next API call is rejected",
+    "body": "The TOTP code is accepted immediately and the user lands on the dashboard, but the very next authenticated API call returns 401. The short-lived token minted after MFA is scoped to the wrong tenant when the account belongs to more than one workspace. This is not the retry-succeeds pattern from the older MFA ticket.",
+    "error_code": "ERR_2377",
+    "sku": "NIMBUS-4012"
+  },
+  {
+    "id": "ticket-26",
+    "title": "Webhook fires on time but payload is truncated to 4 KB",
+    "body": "Outgoing webhooks are dispatched within the expected SLA, no pending state involved. The problem is that payloads larger than 4 KB are being cut off at exactly that boundary. The downstream consumer receives invalid JSON. A new gateway in front of the webhook service is buffering with a stale limit from the old tier. Delivery latency is fine.",
+    "error_code": "ERR_8820",
+    "sku": "ATLAS-7700"
+  },
+  {
+    "id": "ticket-27",
+    "title": "Scanner boots fast but loses bluetooth pairing after fifteen minutes idle",
+    "body": "The handheld scanner powers on in under five seconds and works flawlessly for roughly fifteen minutes. Once it sits idle on the dock the bluetooth link to the host drops and the scanner shows as disconnected until the user wakes it manually. Firmware 2.9 introduced a power-saving state that the host driver does not reclaim. Nothing to do with cold-boot timing.",
+    "error_code": "ERR_1188",
+    "sku": "PHOENIX-X1"
+  },
+  {
+    "id": "ticket-28",
+    "title": "Version 5.4 launches fine but freezes when the user opens Settings",
+    "body": "The client reaches the main window after upgrading to 5.4 and the dashboard is fully interactive. The hang only happens the first time the user clicks into Settings, where a synchronous call to the feature-flags endpoint blocks the UI thread for up to 40 seconds. Rolling back to 5.3 hides the bug because 5.3 fetched flags on startup. Different failure from the post-upgrade no-window report.",
+    "error_code": "ERR_9077",
+    "sku": "PHOENIX-X1"
+  },
+  {
+    "id": "ticket-29",
+    "title": "Dark mode persists but accent color resets on every cold start",
+    "body": "User preference for dark mode does now stick across launches. However the chosen accent color reverts to the default blue whenever the app is cold-started. Warm resumes retain it. The accent value is stored under a different key that the new migration script never copied forward. Only Android is affected; iOS never had this bug.",
+    "error_code": "ERR_2577",
+    "sku": "PHOENIX-X1"
+  },
+  {
+    "id": "ticket-30",
+    "title": "Verification email arrives instantly but the link returns a blank page",
+    "body": "The verification email is delivered within seconds of registration and the link is clicked well within the five minute window. The target URL resolves but renders a blank page with no errors in the console. A CDN rule is stripping the signed token query parameter before the edge worker can read it. The TTL is not involved at all.",
+    "error_code": "ERR_2266",
+    "sku": "NIMBUS-4012"
+  }
+]

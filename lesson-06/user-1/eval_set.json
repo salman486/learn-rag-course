@@ -1,0 +1,69 @@
+[
+  {
+    "query": "how long do I bake the lasagna?",
+    "expected_recipe_ids": ["lasagna"],
+    "expected_keyword": "45 minutes",
+    "difficulty": "easy"
+  },
+  {
+    "query": "what is the yield of the cookie recipe?",
+    "expected_recipe_ids": ["chocolate-chip-cookies"],
+    "expected_keyword": "24",
+    "difficulty": "easy-chunk-specific"
+  },
+  {
+    "query": "which recipes preheat the oven to 375°F?",
+    "expected_recipe_ids": ["lasagna", "chocolate-chip-cookies"],
+    "expected_keyword": "375",
+    "difficulty": "multi-recipe"
+  },
+  {
+    "query": "which recipes serve four people?",
+    "expected_recipe_ids": ["caesar-salad", "chicken-tikka-masala"],
+    "expected_keyword": "Serves 4",
+    "difficulty": "multi-recipe"
+  },
+  {
+    "query": "which recipes take more than an hour of total time?",
+    "expected_recipe_ids": ["chicken-tikka-masala", "miso-ramen"],
+    "difficulty": "multi-recipe-inferential"
+  },
+  {
+    "query": "how do I make a pasta dish with layers of meat and cheese?",
+    "expected_recipe_ids": ["lasagna"],
+    "difficulty": "heavy-paraphrase"
+  },
+  {
+    "query": "I have raw chicken and yogurt in my fridge, what can I make?",
+    "expected_recipe_ids": ["chicken-tikka-masala"],
+    "difficulty": "heavy-paraphrase"
+  },
+  {
+    "query": "how long should the noodle soup base simmer?",
+    "expected_recipe_ids": ["miso-ramen"],
+    "expected_keyword": "1 hour",
+    "difficulty": "paraphrase-chunk-specific"
+  },
+  {
+    "query": "which recipe traditionally uses a raw egg yolk?",
+    "expected_recipe_ids": ["caesar-salad"],
+    "difficulty": "distractor-prone"
+  },
+  {
+    "query": "what is the exact soft-boil timing for the ramen egg?",
+    "expected_recipe_ids": ["miso-ramen"],
+    "expected_keyword": "6 minutes 30 seconds",
+    "difficulty": "chunk-specific"
+  },
+  {
+    "query": "how long do I simmer the masala sauce once the tomato puree goes in?",
+    "expected_recipe_ids": ["chicken-tikka-masala"],
+    "expected_keyword": "20 minutes",
+    "difficulty": "chunk-specific"
+  },
+  {
+    "query": "how do I make a pecan pie?",
+    "expected_recipe_ids": [],
+    "difficulty": "abstention"
+  }
+]

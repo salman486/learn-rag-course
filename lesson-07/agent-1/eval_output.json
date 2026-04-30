@@ -1,0 +1,1100 @@
+{
+  "passthrough": {
+    "per_question": [
+      {
+        "query": "how long should I wait before slicing the lasagna into portions?",
+        "expected": [
+          "lasagna"
+        ],
+        "expected_keyword": "15 minutes",
+        "chosen_strategy": "passthrough",
+        "sub_queries": [
+          "how long should I wait before slicing the lasagna into portions?"
+        ],
+        "rewrite_reasoning": "passthrough \u2014 query used verbatim",
+        "rewrite_elapsed_ms": 0.0,
+        "hypothetical_doc": null,
+        "retrieved_recipe_ids": [
+          "lasagna",
+          "lasagna",
+          "caesar-salad",
+          "lasagna",
+          "caesar-salad"
+        ],
+        "retrieved_chunk_ids": [
+          "lasagna::007",
+          "lasagna::008",
+          "caesar-salad::003",
+          "lasagna::002",
+          "caesar-salad::004"
+        ],
+        "first_rank": 1,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "total_latency_ms": 808.841999998549
+      },
+      {
+        "query": "out of all five recipes, which dish takes the longest from start to finish?",
+        "expected": [
+          "chicken-tikka-masala"
+        ],
+        "expected_keyword": "3 hours",
+        "chosen_strategy": "passthrough",
+        "sub_queries": [
+          "out of all five recipes, which dish takes the longest from start to finish?"
+        ],
+        "rewrite_reasoning": "passthrough \u2014 query used verbatim",
+        "rewrite_elapsed_ms": 0.0,
+        "hypothetical_doc": null,
+        "retrieved_recipe_ids": [
+          "miso-ramen",
+          "lasagna",
+          "lasagna",
+          "lasagna",
+          "lasagna"
+        ],
+        "retrieved_chunk_ids": [
+          "miso-ramen::006",
+          "lasagna::006",
+          "lasagna::009",
+          "lasagna::005",
+          "lasagna::008"
+        ],
+        "first_rank": null,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "chunk_hit": false,
+        "total_latency_ms": 723.5347499954514
+      },
+      {
+        "query": "which recipe warns that one of its ingredients turns bitter if you let it boil?",
+        "expected": [
+          "miso-ramen"
+        ],
+        "expected_keyword": "bitter",
+        "chosen_strategy": "passthrough",
+        "sub_queries": [
+          "which recipe warns that one of its ingredients turns bitter if you let it boil?"
+        ],
+        "rewrite_reasoning": "passthrough \u2014 query used verbatim",
+        "rewrite_elapsed_ms": 0.0,
+        "hypothetical_doc": null,
+        "retrieved_recipe_ids": [
+          "miso-ramen",
+          "miso-ramen",
+          "chicken-tikka-masala",
+          "miso-ramen",
+          "miso-ramen"
+        ],
+        "retrieved_chunk_ids": [
+          "miso-ramen::003",
+          "miso-ramen::007",
+          "chicken-tikka-masala::005",
+          "miso-ramen::005",
+          "miso-ramen::004"
+        ],
+        "first_rank": 1,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "total_latency_ms": 470.2592090179678
+      },
+      {
+        "query": "which baked recipe does NOT use any garlic at all?",
+        "expected": [
+          "chocolate-chip-cookies"
+        ],
+        "expected_keyword": "chocolate chips",
+        "chosen_strategy": "passthrough",
+        "sub_queries": [
+          "which baked recipe does NOT use any garlic at all?"
+        ],
+        "rewrite_reasoning": "passthrough \u2014 query used verbatim",
+        "rewrite_elapsed_ms": 0.0,
+        "hypothetical_doc": null,
+        "retrieved_recipe_ids": [
+          "caesar-salad",
+          "caesar-salad",
+          "caesar-salad",
+          "chocolate-chip-cookies",
+          "lasagna"
+        ],
+        "retrieved_chunk_ids": [
+          "caesar-salad::006",
+          "caesar-salad::003",
+          "caesar-salad::001",
+          "chocolate-chip-cookies::001",
+          "lasagna::002"
+        ],
+        "first_rank": 4,
+        "recall": 1.0,
+        "mrr": 0.25,
+        "chunk_hit": true,
+        "total_latency_ms": 537.291250017006
+      },
+      {
+        "query": "which recipe has the longest single hands-off cooking step?",
+        "expected": [
+          "miso-ramen"
+        ],
+        "expected_keyword": "1 hour",
+        "chosen_strategy": "passthrough",
+        "sub_queries": [
+          "which recipe has the longest single hands-off cooking step?"
+        ],
+        "rewrite_reasoning": "passthrough \u2014 query used verbatim",
+        "rewrite_elapsed_ms": 0.0,
+        "hypothetical_doc": null,
+        "retrieved_recipe_ids": [
+          "miso-ramen",
+          "lasagna",
+          "caesar-salad",
+          "miso-ramen",
+          "miso-ramen"
+        ],
+        "retrieved_chunk_ids": [
+          "miso-ramen::006",
+          "lasagna::005",
+          "caesar-salad::003",
+          "miso-ramen::008",
+          "miso-ramen::007"
+        ],
+        "first_rank": 1,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "total_latency_ms": 593.651916977251
+      },
+      {
+        "query": "which recipe is the best fit for a vegetarian dinner?",
+        "expected": [
+          "lasagna"
+        ],
+        "expected_keyword": "vegetarian version",
+        "chosen_strategy": "passthrough",
+        "sub_queries": [
+          "which recipe is the best fit for a vegetarian dinner?"
+        ],
+        "rewrite_reasoning": "passthrough \u2014 query used verbatim",
+        "rewrite_elapsed_ms": 0.0,
+        "hypothetical_doc": null,
+        "retrieved_recipe_ids": [
+          "lasagna",
+          "chicken-tikka-masala",
+          "chicken-tikka-masala",
+          "chicken-tikka-masala",
+          "miso-ramen"
+        ],
+        "retrieved_chunk_ids": [
+          "lasagna::009",
+          "chicken-tikka-masala::007",
+          "chicken-tikka-masala::006",
+          "chicken-tikka-masala::004",
+          "miso-ramen::003"
+        ],
+        "first_rank": 1,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "total_latency_ms": 664.736582984915
+      }
+    ],
+    "aggregate": {
+      "recall_at_k": 0.8333333333333334,
+      "mrr": 0.7083333333333334,
+      "chunk_hit_at_k": 0.8333333333333334,
+      "mean_latency_ms": 633.05261816519,
+      "n_questions": 6
+    }
+  },
+  "hyde": {
+    "per_question": [
+      {
+        "query": "how long should I wait before slicing the lasagna into portions?",
+        "expected": [
+          "lasagna"
+        ],
+        "expected_keyword": "15 minutes",
+        "chosen_strategy": "hyde",
+        "sub_queries": [
+          "how long should I wait before slicing the lasagna into portions?"
+        ],
+        "rewrite_reasoning": "HyDE \u2014 embedded hypothetical answer (381 chars)",
+        "rewrite_elapsed_ms": 1364.7233749798033,
+        "hypothetical_doc": "For the lasagna, remove it from the oven and let it rest for 15-20 minutes before slicing into portions, allowing the layers to set and the cheese to firm up slightly. During this time, the internal temperature should drop to around 120\u00b0F to 130\u00b0F, making it easier to slice cleanly. After this brief resting period, use a sharp knife to slice the lasagna into individual portions.",
+        "retrieved_recipe_ids": [
+          "lasagna",
+          "lasagna",
+          "chocolate-chip-cookies",
+          "lasagna",
+          "caesar-salad"
+        ],
+        "retrieved_chunk_ids": [
+          "lasagna::007",
+          "lasagna::008",
+          "chocolate-chip-cookies::004",
+          "lasagna::002",
+          "caesar-salad::003"
+        ],
+        "first_rank": 1,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "total_latency_ms": 1367.8619170095772
+      },
+      {
+        "query": "out of all five recipes, which dish takes the longest from start to finish?",
+        "expected": [
+          "chicken-tikka-masala"
+        ],
+        "expected_keyword": "3 hours",
+        "chosen_strategy": "hyde",
+        "sub_queries": [
+          "out of all five recipes, which dish takes the longest from start to finish?"
+        ],
+        "rewrite_reasoning": "HyDE \u2014 embedded hypothetical answer (593 chars)",
+        "rewrite_elapsed_ms": 1108.0960000108462,
+        "hypothetical_doc": "For the miso-ramen recipe, which takes the longest from start to finish, plan for at least 4 hours of preparation and cooking time, as the rich tonkotsu broth must simmer for 2-3 hours at 180\u00b0F to extract the collagen and gelatin from the pork bones, while the miso tare and other toppings require an additional 30 minutes to 1 hour of preparation. This recipe involves multiple components, including making the dashi broth, cooking the noodles, and preparing the various toppings. To complete the dish, allow for a total of 4-5 hours from start to finish, including cooking and assembly time.",
+        "retrieved_recipe_ids": [
+          "miso-ramen",
+          "miso-ramen",
+          "lasagna",
+          "miso-ramen",
+          "miso-ramen"
+        ],
+        "retrieved_chunk_ids": [
+          "miso-ramen::006",
+          "miso-ramen::003",
+          "lasagna::005",
+          "miso-ramen::000",
+          "miso-ramen::001"
+        ],
+        "first_rank": null,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "chunk_hit": false,
+        "total_latency_ms": 1110.477375012124
+      },
+      {
+        "query": "which recipe warns that one of its ingredients turns bitter if you let it boil?",
+        "expected": [
+          "miso-ramen"
+        ],
+        "expected_keyword": "bitter",
+        "chosen_strategy": "hyde",
+        "sub_queries": [
+          "which recipe warns that one of its ingredients turns bitter if you let it boil?"
+        ],
+        "rewrite_reasoning": "HyDE \u2014 embedded hypothetical answer (457 chars)",
+        "rewrite_elapsed_ms": 1189.2060830141418,
+        "hypothetical_doc": "In the Miso-Ramen recipe, note that the kombu used to make the dashi broth will turn bitter if allowed to boil, so remove it from the pot as soon as it reaches a simmer, then proceed to cook the remaining ingredients at 180\u00b0F to 190\u00b0F for 4 to 6 hours. After straining the broth, whisk in the miso tare and adjust the seasoning as needed. To assemble the ramen, cook the noodles according to the package instructions and top with tonkotsu-style ingredients.",
+        "retrieved_recipe_ids": [
+          "miso-ramen",
+          "miso-ramen",
+          "miso-ramen",
+          "miso-ramen",
+          "miso-ramen"
+        ],
+        "retrieved_chunk_ids": [
+          "miso-ramen::003",
+          "miso-ramen::005",
+          "miso-ramen::007",
+          "miso-ramen::000",
+          "miso-ramen::008"
+        ],
+        "first_rank": 1,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "total_latency_ms": 1192.2794579877518
+      },
+      {
+        "query": "which baked recipe does NOT use any garlic at all?",
+        "expected": [
+          "chocolate-chip-cookies"
+        ],
+        "expected_keyword": "chocolate chips",
+        "chosen_strategy": "hyde",
+        "sub_queries": [
+          "which baked recipe does NOT use any garlic at all?"
+        ],
+        "rewrite_reasoning": "HyDE \u2014 embedded hypothetical answer (429 chars)",
+        "rewrite_elapsed_ms": 1472.613874997478,
+        "hypothetical_doc": "In the chocolate-chip-cookies recipe, combine 2 1/4 cups of all-purpose flour, 1 tsp baking soda, and 1 tsp salt, then cream together 1 cup of unsalted butter and 3/4 cup of granulated sugar, as this sweet treat does not contain any garlic. Bake the cookies at 375\u00b0F for 10-12 minutes, or until lightly golden. This recipe, unlike others in the book, remains garlic-free, making it a great option for those with garlic aversions.",
+        "retrieved_recipe_ids": [
+          "chocolate-chip-cookies",
+          "chocolate-chip-cookies",
+          "caesar-salad",
+          "lasagna",
+          "chocolate-chip-cookies"
+        ],
+        "retrieved_chunk_ids": [
+          "chocolate-chip-cookies::000",
+          "chocolate-chip-cookies::001",
+          "caesar-salad::003",
+          "lasagna::002",
+          "chocolate-chip-cookies::003"
+        ],
+        "first_rank": 1,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "total_latency_ms": 1475.8210830041207
+      },
+      {
+        "query": "which recipe has the longest single hands-off cooking step?",
+        "expected": [
+          "miso-ramen"
+        ],
+        "expected_keyword": "1 hour",
+        "chosen_strategy": "hyde",
+        "sub_queries": [
+          "which recipe has the longest single hands-off cooking step?"
+        ],
+        "rewrite_reasoning": "HyDE \u2014 embedded hypothetical answer (446 chars)",
+        "rewrite_elapsed_ms": 1110.8917499950621,
+        "hypothetical_doc": "In the lasagna recipe, bake the assembled dish in a preheated oven at 375\u00b0F for 45 minutes, covered with aluminum foil, then remove the foil and continue baking for an additional 10-15 minutes, or until the top is golden brown. This 45-minute covered baking step is the longest single hands-off cooking step in this recipe. During this time, the flavors will meld together and the pasta will cook through, resulting in a perfectly cooked lasagna.",
+        "retrieved_recipe_ids": [
+          "lasagna",
+          "caesar-salad",
+          "miso-ramen",
+          "miso-ramen",
+          "lasagna"
+        ],
+        "retrieved_chunk_ids": [
+          "lasagna::005",
+          "caesar-salad::003",
+          "miso-ramen::005",
+          "miso-ramen::006",
+          "lasagna::008"
+        ],
+        "first_rank": 3,
+        "recall": 1.0,
+        "mrr": 0.3333333333333333,
+        "chunk_hit": true,
+        "total_latency_ms": 1113.2888330030255
+      },
+      {
+        "query": "which recipe is the best fit for a vegetarian dinner?",
+        "expected": [
+          "lasagna"
+        ],
+        "expected_keyword": "vegetarian version",
+        "chosen_strategy": "hyde",
+        "sub_queries": [
+          "which recipe is the best fit for a vegetarian dinner?"
+        ],
+        "rewrite_reasoning": "HyDE \u2014 embedded hypothetical answer (455 chars)",
+        "rewrite_elapsed_ms": 1038.8781250221655,
+        "hypothetical_doc": "For a satisfying vegetarian dinner, consider the lasagna recipe, which layers cooked pasta with a rich bechamel sauce and melted mozzarella cheese, all baked to a golden brown at 375\u00b0F for 35-40 minutes. This recipe does not contain any meat ingredients, making it an ideal option for vegetarians. Simply omit the meat sauce and substitute with a vegetarian alternative, such as saut\u00e9ed spinach and mushrooms, to create a hearty and flavorful main course.",
+        "retrieved_recipe_ids": [
+          "lasagna",
+          "lasagna",
+          "lasagna",
+          "caesar-salad",
+          "lasagna"
+        ],
+        "retrieved_chunk_ids": [
+          "lasagna::009",
+          "lasagna::006",
+          "lasagna::003",
+          "caesar-salad::003",
+          "lasagna::004"
+        ],
+        "first_rank": 1,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "total_latency_ms": 1041.4319999981672
+      }
+    ],
+    "aggregate": {
+      "recall_at_k": 0.8333333333333334,
+      "mrr": 0.7222222222222223,
+      "chunk_hit_at_k": 0.8333333333333334,
+      "mean_latency_ms": 1216.860111002461,
+      "n_questions": 6
+    }
+  },
+  "multi_query": {
+    "per_question": [
+      {
+        "query": "how long should I wait before slicing the lasagna into portions?",
+        "expected": [
+          "lasagna"
+        ],
+        "expected_keyword": "15 minutes",
+        "chosen_strategy": "multi_query",
+        "sub_queries": [
+          "how long should I wait before slicing the lasagna into portions?",
+          "What is the optimal resting time for lasagna before it's divided into individual servings?",
+          "At what point after cooking can I safely cut the lasagna into slices without it falling apart?",
+          "How much time should elapse between removing the lasagna from the oven and portioning it out for serving?"
+        ],
+        "rewrite_reasoning": "multi_query \u2014 original + 3 paraphrases",
+        "rewrite_elapsed_ms": 392.8478749876376,
+        "hypothetical_doc": null,
+        "retrieved_recipe_ids": [
+          "lasagna",
+          "lasagna",
+          "miso-ramen",
+          "caesar-salad",
+          "lasagna"
+        ],
+        "retrieved_chunk_ids": [
+          "lasagna::008",
+          "lasagna::007",
+          "miso-ramen::006",
+          "caesar-salad::003",
+          "lasagna::006"
+        ],
+        "first_rank": 1,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "total_latency_ms": 2863.3114169933833
+      },
+      {
+        "query": "out of all five recipes, which dish takes the longest from start to finish?",
+        "expected": [
+          "chicken-tikka-masala"
+        ],
+        "expected_keyword": "3 hours",
+        "chosen_strategy": "multi_query",
+        "sub_queries": [
+          "out of all five recipes, which dish takes the longest from start to finish?",
+          "What is the most time-consuming recipe to complete among the five options provided, considering preparation and cooking time.",
+          "Among these five recipes, which one requires the greatest amount of time to prepare and cook from beginning to end.",
+          "Which of the five dishes has the longest duration from initial preparation to final serving, taking into account all steps involved in its creation."
+        ],
+        "rewrite_reasoning": "multi_query \u2014 original + 3 paraphrases",
+        "rewrite_elapsed_ms": 484.1797499975655,
+        "hypothetical_doc": null,
+        "retrieved_recipe_ids": [
+          "miso-ramen",
+          "lasagna",
+          "lasagna",
+          "lasagna",
+          "chicken-tikka-masala"
+        ],
+        "retrieved_chunk_ids": [
+          "miso-ramen::006",
+          "lasagna::008",
+          "lasagna::005",
+          "lasagna::006",
+          "chicken-tikka-masala::007"
+        ],
+        "first_rank": 5,
+        "recall": 1.0,
+        "mrr": 0.2,
+        "chunk_hit": true,
+        "total_latency_ms": 2779.4354159850627
+      },
+      {
+        "query": "which recipe warns that one of its ingredients turns bitter if you let it boil?",
+        "expected": [
+          "miso-ramen"
+        ],
+        "expected_keyword": "bitter",
+        "chosen_strategy": "multi_query",
+        "sub_queries": [
+          "which recipe warns that one of its ingredients turns bitter if you let it boil?",
+          "What recipe includes a component that becomes unpalatably bitter when exposed to prolonged high temperatures?",
+          "Which cooking instructions caution against allowing a particular ingredient to reach a boiling point, lest it develop an unpleasant flavor?",
+          "In which dish is there a specific warning about an ingredient that will turn bitter if it's not removed from the heat before reaching a full boil?"
+        ],
+        "rewrite_reasoning": "multi_query \u2014 original + 3 paraphrases",
+        "rewrite_elapsed_ms": 479.95566701865755,
+        "hypothetical_doc": null,
+        "retrieved_recipe_ids": [
+          "miso-ramen",
+          "miso-ramen",
+          "chicken-tikka-masala",
+          "chicken-tikka-masala",
+          "miso-ramen"
+        ],
+        "retrieved_chunk_ids": [
+          "miso-ramen::003",
+          "miso-ramen::005",
+          "chicken-tikka-masala::005",
+          "chicken-tikka-masala::006",
+          "miso-ramen::004"
+        ],
+        "first_rank": 1,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "total_latency_ms": 2730.145083012758
+      },
+      {
+        "query": "which baked recipe does NOT use any garlic at all?",
+        "expected": [
+          "chocolate-chip-cookies"
+        ],
+        "expected_keyword": "chocolate chips",
+        "chosen_strategy": "multi_query",
+        "sub_queries": [
+          "which baked recipe does NOT use any garlic at all?",
+          "What type of baked dessert or treat is completely garlic-free in its ingredients and preparation?",
+          "Which sweet or savory baked goods are made without incorporating garlic in any form or quantity?",
+          "Are there any baked recipes that deliberately omit garlic from their list of required ingredients and flavorings?"
+        ],
+        "rewrite_reasoning": "multi_query \u2014 original + 3 paraphrases",
+        "rewrite_elapsed_ms": 413.97666599368677,
+        "hypothetical_doc": null,
+        "retrieved_recipe_ids": [
+          "caesar-salad",
+          "caesar-salad",
+          "caesar-salad",
+          "caesar-salad",
+          "caesar-salad"
+        ],
+        "retrieved_chunk_ids": [
+          "caesar-salad::003",
+          "caesar-salad::004",
+          "caesar-salad::006",
+          "caesar-salad::002",
+          "caesar-salad::007"
+        ],
+        "first_rank": null,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "chunk_hit": false,
+        "total_latency_ms": 2726.74791701138
+      },
+      {
+        "query": "which recipe has the longest single hands-off cooking step?",
+        "expected": [
+          "miso-ramen"
+        ],
+        "expected_keyword": "1 hour",
+        "chosen_strategy": "multi_query",
+        "sub_queries": [
+          "which recipe has the longest single hands-off cooking step?",
+          "What recipe requires the most prolonged period of unattended cooking time for a single step?",
+          "Which cooking method involves the longest duration of leaving the dish unmonitored during a specific stage?",
+          "In terms of recipes, which one has a single cooking phase that demands the most extended hands-off time, allowing for uninterrupted waiting?"
+        ],
+        "rewrite_reasoning": "multi_query \u2014 original + 3 paraphrases",
+        "rewrite_elapsed_ms": 808.1137920089532,
+        "hypothetical_doc": null,
+        "retrieved_recipe_ids": [
+          "caesar-salad",
+          "lasagna",
+          "miso-ramen",
+          "chicken-tikka-masala",
+          "lasagna"
+        ],
+        "retrieved_chunk_ids": [
+          "caesar-salad::003",
+          "lasagna::005",
+          "miso-ramen::006",
+          "chicken-tikka-masala::007",
+          "lasagna::006"
+        ],
+        "first_rank": 3,
+        "recall": 1.0,
+        "mrr": 0.3333333333333333,
+        "chunk_hit": false,
+        "total_latency_ms": 2850.015124975471
+      },
+      {
+        "query": "which recipe is the best fit for a vegetarian dinner?",
+        "expected": [
+          "lasagna"
+        ],
+        "expected_keyword": "vegetarian version",
+        "chosen_strategy": "multi_query",
+        "sub_queries": [
+          "which recipe is the best fit for a vegetarian dinner?",
+          "What vegetarian recipe would be the most suitable option for a dinner gathering?",
+          "Which plant-based dish is the most ideal choice to serve at a vegetarian dinner party?",
+          "What's the top-recommended recipe for a meatless dinner that's sure to impress guests?"
+        ],
+        "rewrite_reasoning": "multi_query \u2014 original + 3 paraphrases",
+        "rewrite_elapsed_ms": 684.6265420026612,
+        "hypothetical_doc": null,
+        "retrieved_recipe_ids": [
+          "lasagna",
+          "miso-ramen",
+          "miso-ramen",
+          "miso-ramen",
+          "chicken-tikka-masala"
+        ],
+        "retrieved_chunk_ids": [
+          "lasagna::009",
+          "miso-ramen::006",
+          "miso-ramen::002",
+          "miso-ramen::003",
+          "chicken-tikka-masala::006"
+        ],
+        "first_rank": 1,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "total_latency_ms": 3148.1267909985036
+      }
+    ],
+    "aggregate": {
+      "recall_at_k": 0.8333333333333334,
+      "mrr": 0.5888888888888889,
+      "chunk_hit_at_k": 0.6666666666666666,
+      "mean_latency_ms": 2849.630291496093,
+      "n_questions": 6
+    }
+  },
+  "decomposition": {
+    "per_question": [
+      {
+        "query": "how long should I wait before slicing the lasagna into portions?",
+        "expected": [
+          "lasagna"
+        ],
+        "expected_keyword": "15 minutes",
+        "chosen_strategy": "decomposition",
+        "sub_queries": [
+          "how long should the lasagna rest before slicing into portions?"
+        ],
+        "rewrite_reasoning": "decomposition \u2014 1 sub-questions",
+        "rewrite_elapsed_ms": 399.21258299727924,
+        "hypothetical_doc": null,
+        "retrieved_recipe_ids": [
+          "lasagna",
+          "lasagna",
+          "caesar-salad",
+          "lasagna",
+          "lasagna"
+        ],
+        "retrieved_chunk_ids": [
+          "lasagna::007",
+          "lasagna::008",
+          "caesar-salad::003",
+          "lasagna::002",
+          "lasagna::006"
+        ],
+        "first_rank": 1,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "total_latency_ms": 1045.9494999959134
+      },
+      {
+        "query": "out of all five recipes, which dish takes the longest from start to finish?",
+        "expected": [
+          "chicken-tikka-masala"
+        ],
+        "expected_keyword": "3 hours",
+        "chosen_strategy": "decomposition",
+        "sub_queries": [
+          "how long does the lasagna rest after baking before serving?",
+          "how long does the chicken-tikka-masala marinate before grilling?",
+          "how long does the miso-ramen broth simmer on the stove?",
+          "how long do the chocolate-chip-cookies chill before baking?",
+          "how long does the caesar-salad chill before serving?"
+        ],
+        "rewrite_reasoning": "decomposition \u2014 5 sub-questions",
+        "rewrite_elapsed_ms": 405.73141700588167,
+        "hypothetical_doc": null,
+        "retrieved_recipe_ids": [
+          "lasagna",
+          "caesar-salad",
+          "chocolate-chip-cookies",
+          "lasagna",
+          "caesar-salad"
+        ],
+        "retrieved_chunk_ids": [
+          "lasagna::007",
+          "caesar-salad::003",
+          "chocolate-chip-cookies::006",
+          "lasagna::008",
+          "caesar-salad::007"
+        ],
+        "first_rank": null,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "chunk_hit": false,
+        "total_latency_ms": 3229.567542002769
+      },
+      {
+        "query": "which recipe warns that one of its ingredients turns bitter if you let it boil?",
+        "expected": [
+          "miso-ramen"
+        ],
+        "expected_keyword": "bitter",
+        "chosen_strategy": "decomposition",
+        "sub_queries": [
+          "how does the lasagna instruction warn about boiling its ingredients?",
+          "how does the chicken-tikka-masala instruction warn about boiling its ingredients?",
+          "how does the caesar-salad instruction warn about boiling its ingredients?",
+          "how does the miso-ramen instruction warn about boiling its ingredients?",
+          "how does the chocolate-chip-cookies instruction warn about boiling its ingredients?"
+        ],
+        "rewrite_reasoning": "decomposition \u2014 5 sub-questions",
+        "rewrite_elapsed_ms": 342.9841659963131,
+        "hypothetical_doc": null,
+        "retrieved_recipe_ids": [
+          "miso-ramen",
+          "miso-ramen",
+          "caesar-salad",
+          "lasagna",
+          "chicken-tikka-masala"
+        ],
+        "retrieved_chunk_ids": [
+          "miso-ramen::005",
+          "miso-ramen::000",
+          "caesar-salad::007",
+          "lasagna::005",
+          "chicken-tikka-masala::005"
+        ],
+        "first_rank": 1,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "chunk_hit": false,
+        "total_latency_ms": 3442.345125018619
+      },
+      {
+        "query": "which baked recipe does NOT use any garlic at all?",
+        "expected": [
+          "chocolate-chip-cookies"
+        ],
+        "expected_keyword": "chocolate chips",
+        "chosen_strategy": "decomposition",
+        "sub_queries": [
+          "does the lasagna recipe include garlic in its ingredients?",
+          "does the chocolate-chip-cookies recipe include garlic in its ingredients?",
+          "does the chicken-tikka-masala recipe include garlic in its ingredients?",
+          "does the caesar-salad recipe include garlic in its ingredients?",
+          "does the miso-ramen recipe include garlic in its ingredients?"
+        ],
+        "rewrite_reasoning": "decomposition \u2014 5 sub-questions",
+        "rewrite_elapsed_ms": 285.8194579894189,
+        "hypothetical_doc": null,
+        "retrieved_recipe_ids": [
+          "chicken-tikka-masala",
+          "miso-ramen",
+          "chocolate-chip-cookies",
+          "caesar-salad",
+          "caesar-salad"
+        ],
+        "retrieved_chunk_ids": [
+          "chicken-tikka-masala::005",
+          "miso-ramen::000",
+          "chocolate-chip-cookies::000",
+          "caesar-salad::007",
+          "caesar-salad::000"
+        ],
+        "first_rank": 3,
+        "recall": 1.0,
+        "mrr": 0.3333333333333333,
+        "chunk_hit": false,
+        "total_latency_ms": 2975.748167023994
+      },
+      {
+        "query": "which recipe has the longest single hands-off cooking step?",
+        "expected": [
+          "miso-ramen"
+        ],
+        "expected_keyword": "1 hour",
+        "chosen_strategy": "decomposition",
+        "sub_queries": [
+          "how long does the miso-ramen broth simmer on the stove?",
+          "how long does the chicken-tikka-masala simmer in tomato sauce?",
+          "how long does the lasagna bake in the oven?",
+          "how long do the chocolate-chip-cookies bake on the sheet?",
+          "how long does the caesar-salad dressing chill before serving?"
+        ],
+        "rewrite_reasoning": "decomposition \u2014 5 sub-questions",
+        "rewrite_elapsed_ms": 242.897666990757,
+        "hypothetical_doc": null,
+        "retrieved_recipe_ids": [
+          "lasagna",
+          "miso-ramen",
+          "miso-ramen",
+          "miso-ramen",
+          "chocolate-chip-cookies"
+        ],
+        "retrieved_chunk_ids": [
+          "lasagna::007",
+          "miso-ramen::005",
+          "miso-ramen::000",
+          "miso-ramen::006",
+          "chocolate-chip-cookies::004"
+        ],
+        "first_rank": 2,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "chunk_hit": false,
+        "total_latency_ms": 2939.2920410027727
+      },
+      {
+        "query": "which recipe is the best fit for a vegetarian dinner?",
+        "expected": [
+          "lasagna"
+        ],
+        "expected_keyword": "vegetarian version",
+        "chosen_strategy": "decomposition",
+        "sub_queries": [
+          "does the lasagna contain meat that needs to be replaced for a vegetarian version?",
+          "does the chicken-tikka-masala require chicken that must be substituted for a vegetarian option?",
+          "are the chocolate-chip-cookies inherently vegetarian?",
+          "is the caesar-salad typically vegetarian or does it usually include meat?",
+          "does the miso-ramen broth usually contain meat or can it be vegetarian?"
+        ],
+        "rewrite_reasoning": "decomposition \u2014 5 sub-questions",
+        "rewrite_elapsed_ms": 589.2673750058748,
+        "hypothetical_doc": null,
+        "retrieved_recipe_ids": [
+          "lasagna",
+          "miso-ramen",
+          "chicken-tikka-masala",
+          "miso-ramen",
+          "chicken-tikka-masala"
+        ],
+        "retrieved_chunk_ids": [
+          "lasagna::009",
+          "miso-ramen::000",
+          "chicken-tikka-masala::003",
+          "miso-ramen::001",
+          "chicken-tikka-masala::007"
+        ],
+        "first_rank": 1,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "total_latency_ms": 3103.0827079957817
+      }
+    ],
+    "aggregate": {
+      "recall_at_k": 0.8333333333333334,
+      "mrr": 0.638888888888889,
+      "chunk_hit_at_k": 0.3333333333333333,
+      "mean_latency_ms": 2789.3308471733085,
+      "n_questions": 6
+    }
+  },
+  "auto": {
+    "per_question": [
+      {
+        "query": "how long should I wait before slicing the lasagna into portions?",
+        "expected": [
+          "lasagna"
+        ],
+        "expected_keyword": "15 minutes",
+        "chosen_strategy": "hyde",
+        "sub_queries": [
+          "how long should I wait before slicing the lasagna into portions?"
+        ],
+        "rewrite_reasoning": "HyDE \u2014 embedded hypothetical answer (381 chars)",
+        "rewrite_elapsed_ms": 984.8242909938563,
+        "hypothetical_doc": "For the lasagna, remove it from the oven and let it rest for 15-20 minutes before slicing into portions, allowing the layers to set and the cheese to firm up slightly. During this time, the internal temperature should drop to around 120\u00b0F to 130\u00b0F, making it easier to slice cleanly. After this brief resting period, use a sharp knife to slice the lasagna into individual portions.",
+        "retrieved_recipe_ids": [
+          "lasagna",
+          "lasagna",
+          "chocolate-chip-cookies",
+          "lasagna",
+          "caesar-salad"
+        ],
+        "retrieved_chunk_ids": [
+          "lasagna::007",
+          "lasagna::008",
+          "chocolate-chip-cookies::004",
+          "lasagna::002",
+          "caesar-salad::003"
+        ],
+        "first_rank": 1,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "total_latency_ms": 1185.9145000053104
+      },
+      {
+        "query": "out of all five recipes, which dish takes the longest from start to finish?",
+        "expected": [
+          "chicken-tikka-masala"
+        ],
+        "expected_keyword": "3 hours",
+        "chosen_strategy": "decomposition",
+        "sub_queries": [
+          "how long does the miso-ramen broth simmer and rest before serving?",
+          "how long does the chicken-tikka-masala marinate and simmer before serving?",
+          "how long does the lasagna rest after it finishes baking?",
+          "how long do the chocolate-chip-cookies chill before baking and then cool after baking?",
+          "how long does the caesar-salad chill before it is tossed and served?"
+        ],
+        "rewrite_reasoning": "decomposition \u2014 5 sub-questions",
+        "rewrite_elapsed_ms": 360.9703339752741,
+        "hypothetical_doc": null,
+        "retrieved_recipe_ids": [
+          "lasagna",
+          "caesar-salad",
+          "miso-ramen",
+          "lasagna",
+          "caesar-salad"
+        ],
+        "retrieved_chunk_ids": [
+          "lasagna::007",
+          "caesar-salad::003",
+          "miso-ramen::000",
+          "lasagna::009",
+          "caesar-salad::007"
+        ],
+        "first_rank": null,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "chunk_hit": false,
+        "total_latency_ms": 3132.4979169876315
+      },
+      {
+        "query": "which recipe warns that one of its ingredients turns bitter if you let it boil?",
+        "expected": [
+          "miso-ramen"
+        ],
+        "expected_keyword": "bitter",
+        "chosen_strategy": "decomposition",
+        "sub_queries": [
+          "how does the lasagna instruction warn about boiling its ingredients?",
+          "how does the chicken-tikka-masala recipe caution against boiling its yogurt marinade?",
+          "how does the miso-ramen broth recipe advise to avoid boiling its miso paste?",
+          "how does the caesar-salad dressing instruction warn about boiling its garlic?",
+          "how does the chocolate-chip-cookies recipe caution against boiling its sugar mixture?"
+        ],
+        "rewrite_reasoning": "decomposition \u2014 5 sub-questions",
+        "rewrite_elapsed_ms": 773.7708749773446,
+        "hypothetical_doc": null,
+        "retrieved_recipe_ids": [
+          "miso-ramen",
+          "miso-ramen",
+          "lasagna",
+          "caesar-salad",
+          "chicken-tikka-masala"
+        ],
+        "retrieved_chunk_ids": [
+          "miso-ramen::005",
+          "miso-ramen::000",
+          "lasagna::005",
+          "caesar-salad::007",
+          "chicken-tikka-masala::005"
+        ],
+        "first_rank": 1,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "chunk_hit": false,
+        "total_latency_ms": 3907.095999980811
+      },
+      {
+        "query": "which baked recipe does NOT use any garlic at all?",
+        "expected": [
+          "chocolate-chip-cookies"
+        ],
+        "expected_keyword": "chocolate chips",
+        "chosen_strategy": "hyde",
+        "sub_queries": [
+          "which baked recipe does NOT use any garlic at all?"
+        ],
+        "rewrite_reasoning": "HyDE \u2014 embedded hypothetical answer (433 chars)",
+        "rewrite_elapsed_ms": 1449.9284170160536,
+        "hypothetical_doc": "In the chocolate-chip-cookies recipe, combine 2 1/4 cups of all-purpose flour, 1 tsp baking soda, and 1 tsp salt, then cream together 1 cup of unsalted butter and 3/4 cup of granulated sugar, as this sweet treat does not contain any garlic. Bake the cookies at 375\u00b0F for 10-12 minutes, or until lightly golden. This recipe, unlike others in the book, remains garlic-free, making it a great option for those with garlic sensitivities.",
+        "retrieved_recipe_ids": [
+          "chocolate-chip-cookies",
+          "chocolate-chip-cookies",
+          "lasagna",
+          "caesar-salad",
+          "chocolate-chip-cookies"
+        ],
+        "retrieved_chunk_ids": [
+          "chocolate-chip-cookies::000",
+          "chocolate-chip-cookies::001",
+          "lasagna::009",
+          "caesar-salad::003",
+          "chocolate-chip-cookies::003"
+        ],
+        "first_rank": 1,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "total_latency_ms": 1812.051207991317
+      },
+      {
+        "query": "which recipe has the longest single hands-off cooking step?",
+        "expected": [
+          "miso-ramen"
+        ],
+        "expected_keyword": "1 hour",
+        "chosen_strategy": "decomposition",
+        "sub_queries": [
+          "how long does the miso-ramen broth simmer on the stove?",
+          "how long does the chicken-tikka-masala simmer in tomato sauce?",
+          "how long does the lasagna bake in the oven?",
+          "how long do the chocolate-chip-cookies bake on the sheet?",
+          "how long does the caesar-salad dressing chill before serving?"
+        ],
+        "rewrite_reasoning": "decomposition \u2014 5 sub-questions",
+        "rewrite_elapsed_ms": 236.02224999922328,
+        "hypothetical_doc": null,
+        "retrieved_recipe_ids": [
+          "lasagna",
+          "miso-ramen",
+          "miso-ramen",
+          "miso-ramen",
+          "chocolate-chip-cookies"
+        ],
+        "retrieved_chunk_ids": [
+          "lasagna::007",
+          "miso-ramen::005",
+          "miso-ramen::000",
+          "miso-ramen::006",
+          "chocolate-chip-cookies::004"
+        ],
+        "first_rank": 2,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "chunk_hit": false,
+        "total_latency_ms": 3149.1392080206424
+      },
+      {
+        "query": "which recipe is the best fit for a vegetarian dinner?",
+        "expected": [
+          "lasagna"
+        ],
+        "expected_keyword": "vegetarian version",
+        "chosen_strategy": "multi_query",
+        "sub_queries": [
+          "which recipe is the best fit for a vegetarian dinner?",
+          "What vegetarian recipe would be the most suitable option for a dinner gathering?",
+          "Which plant-based dish is most likely to impress my dinner guests and satisfy their appetites?",
+          "What's the ideal vegetarian meal solution that combines flavor, nutrition, and visual appeal for a special evening?"
+        ],
+        "rewrite_reasoning": "multi_query \u2014 original + 3 paraphrases",
+        "rewrite_elapsed_ms": 399.1374170000199,
+        "hypothetical_doc": null,
+        "retrieved_recipe_ids": [
+          "lasagna",
+          "miso-ramen",
+          "chicken-tikka-masala",
+          "miso-ramen",
+          "chicken-tikka-masala"
+        ],
+        "retrieved_chunk_ids": [
+          "lasagna::009",
+          "miso-ramen::002",
+          "chicken-tikka-masala::006",
+          "miso-ramen::006",
+          "chicken-tikka-masala::007"
+        ],
+        "first_rank": 1,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "total_latency_ms": 2716.6903750039637
+      }
+    ],
+    "aggregate": {
+      "recall_at_k": 0.8333333333333334,
+      "mrr": 0.75,
+      "chunk_hit_at_k": 0.5,
+      "mean_latency_ms": 2650.564867998279,
+      "n_questions": 6
+    }
+  }
+}

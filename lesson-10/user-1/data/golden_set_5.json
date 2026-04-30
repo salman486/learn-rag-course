@@ -1,0 +1,37 @@
+[
+  {
+    "id": "g01",
+    "category": "paraphrase",
+    "query": "tell me about the editor crashing back to the home screen on big PDF files",
+    "reference_answer": "Whenever a PDF larger than 20 MB is opened the editor drops the user back onto the home screen. Smaller documents work. Logs show ERR_4021 and a memory allocation failure right before the drop-off, reproduced on two separate machines.",
+    "relevant_doc": "ticket-03"
+  },
+  {
+    "id": "g02",
+    "category": "specific-lookup",
+    "query": "what tier and SKU is the Slack duplicate-notifications ticket on?",
+    "reference_answer": "Business tier on the ATLAS-7700 SKU, error code ERR_4420.",
+    "relevant_doc": "ticket-14"
+  },
+  {
+    "id": "g03",
+    "category": "cross-cutting",
+    "query": "what is different between the analytics export dropping rows and the analytics export showing stale numbers?",
+    "reference_answer": "Ticket-02 reports the nightly CSV export silently dropping roughly 3 percent of rows after the 2026-04-10 deploy with no warnings. Ticket-23 is a different failure mode entirely: the same row count but stale values, because the export reads a replica lagging by roughly 18 hours since the replication topology changed.",
+    "relevant_doc": "ticket-02"
+  },
+  {
+    "id": "g04",
+    "category": "negation",
+    "query": "which admin-panel ticket does NOT involve the dashboard becoming unresponsive after long sessions?",
+    "reference_answer": "Ticket-22 is the admin-panel ticket that is not about unresponsiveness — records created through the admin panel show a success toast and HTTP 200 but never land in the database because the new idempotency middleware swallows the INSERT for retried request ids. Ticket-06 is the long-session unresponsiveness ticket with ERR_1180.",
+    "relevant_doc": "ticket-22"
+  },
+  {
+    "id": "g05",
+    "category": "abstention",
+    "query": "is there a ticket about Salesforce CRM integration failures?",
+    "reference_answer": "This question is outside of my learning scope.",
+    "relevant_doc": "none"
+  }
+]

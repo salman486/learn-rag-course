@@ -1,0 +1,241 @@
+{
+  "threshold": 0.93,
+  "limit": 200,
+  "mock": false,
+  "metrics": {
+    "total": 200,
+    "hits": 15,
+    "misses": 185,
+    "hit_rate": 0.075,
+    "mean_latency_cached_ms": 1223.0,
+    "mean_latency_uncached_ms": 4953.0,
+    "per_kind_counts": {
+      "novel": 130,
+      "near_dup": 60,
+      "ood": 10
+    },
+    "per_kind_hits": {
+      "novel": 1,
+      "near_dup": 14
+    },
+    "per_kind_hit_rate": {
+      "novel": 0.008,
+      "near_dup": 0.233,
+      "ood": 0.0
+    },
+    "n_cached_samples": 15,
+    "cost_estimate_usd": 0.1483
+  },
+  "cached_samples": [
+    {
+      "id": "n109",
+      "kind": "novel",
+      "query": "Why are some authenticator codes rejected on the first attempt?",
+      "answer": "Authenticator codes are marked invalid on the first submission but accepted on the second, identical attempt. This is due to the short-lived token minted after MFA being scoped to the wrong tenant when the account belongs to more than one workspace.",
+      "chunk_ids": [
+        "ticket-08",
+        "ticket-25",
+        "ticket-04",
+        "ticket-24",
+        "ticket-18"
+      ],
+      "cache_score": 0.9385359883308411
+    },
+    {
+      "id": "d001",
+      "kind": "near_dup",
+      "query": "what error code shows up when the editor sends users to the home screen on big PDFs?",
+      "answer": "The error code associated with the editor dropping the user back to the home screen when opening large attachments is ERR_4021.",
+      "chunk_ids": [
+        "ticket-03",
+        "ticket-21",
+        "ticket-16",
+        "ticket-06",
+        "ticket-27"
+      ],
+      "cache_score": 0.9425991773605347
+    },
+    {
+      "id": "d006",
+      "kind": "near_dup",
+      "query": "macOS Sonoma installer freeze \u2014 when filed, current status?",
+      "answer": "This question is outside of my learning scope.",
+      "chunk_ids": [
+        "ticket-13",
+        "ticket-28",
+        "ticket-35",
+        "ticket-15",
+        "ticket-22"
+      ],
+      "cache_score": 0.933950662612915
+    },
+    {
+      "id": "d008",
+      "kind": "near_dup",
+      "query": "What does the ERR_6620 billing ticket describe?",
+      "answer": "This question is outside of my learning scope.",
+      "chunk_ids": [
+        "ticket-33",
+        "ticket-06",
+        "ticket-04",
+        "ticket-25",
+        "ticket-34"
+      ],
+      "cache_score": 0.9431276917457581
+    },
+    {
+      "id": "d009",
+      "kind": "near_dup",
+      "query": "report PDF wrong timezone \u2014 tier and error code?",
+      "answer": "This question is outside of my learning scope.",
+      "chunk_ids": [
+        "ticket-16",
+        "ticket-25",
+        "ticket-33",
+        "ticket-08",
+        "ticket-26"
+      ],
+      "cache_score": 0.937576949596405
+    },
+    {
+      "id": "d014",
+      "kind": "near_dup",
+      "query": "Two MFA tickets \u2014 retry succeeds vs second call fails",
+      "answer": "The retry-succeeds pattern from the older MFA ticket is not the same as the short-lived token minted after MFA being scoped to the wrong tenant when the account belongs to more than one workspace.",
+      "chunk_ids": [
+        "ticket-25",
+        "ticket-09",
+        "ticket-04",
+        "ticket-35",
+        "ticket-08"
+      ],
+      "cache_score": 0.944931149482727
+    },
+    {
+      "id": "d016",
+      "kind": "near_dup",
+      "query": "5.4 upgrade tickets \u2014 does the app open?",
+      "answer": "In the version 5.4 upgrade tickets, the app does not open immediately after the upgrade. However, in one of the tickets, the app reaches the main window after upgrading to 5.4, but freezes when the user opens Settings.",
+      "chunk_ids": [
+        "ticket-17",
+        "ticket-28",
+        "ticket-07",
+        "ticket-24",
+        "ticket-05"
+      ],
+      "cache_score": 0.9482259154319763
+    },
+    {
+      "id": "d019",
+      "kind": "near_dup",
+      "query": "Admin panel ticket that is NOT unresponsiveness",
+      "answer": "The admin panel ticket that is NOT the unresponsiveness one is about records created through the admin panel appearing in the success toast but never landing in the database after the 2026-04-18 release.",
+      "chunk_ids": [
+        "ticket-06",
+        "ticket-22",
+        "ticket-25",
+        "ticket-14",
+        "ticket-02"
+      ],
+      "cache_score": 0.932487964630127
+    },
+    {
+      "id": "d037",
+      "kind": "near_dup",
+      "query": "Enterprise billing page blank since pricing-backend migration",
+      "answer": "The billing page renders blank for Enterprise tenants after the billing service was migrated to the new pricing backend. This issue started after the migration.",
+      "chunk_ids": [
+        "ticket-10",
+        "ticket-35",
+        "ticket-33",
+        "ticket-04",
+        "ticket-34"
+      ],
+      "cache_score": 0.9584368467330933
+    },
+    {
+      "id": "d038",
+      "kind": "near_dup",
+      "query": "analytics export shows ~18-hour-old data because of replica lag",
+      "answer": "The replication lag is causing the analytics export to show 18-hour-old data. This is because the export reads from a replica that is lagging by roughly 18 hours since the replication topology changed.",
+      "chunk_ids": [
+        "ticket-23",
+        "ticket-22",
+        "ticket-02",
+        "ticket-12",
+        "ticket-35"
+      ],
+      "cache_score": 0.9655378460884094
+    },
+    {
+      "id": "d042",
+      "kind": "near_dup",
+      "query": "ERR_8820 \u2014 webhook truncation cause?",
+      "answer": "This question is outside of my learning scope.",
+      "chunk_ids": [
+        "ticket-26",
+        "ticket-09",
+        "ticket-06",
+        "ticket-14",
+        "ticket-03"
+      ],
+      "cache_score": 0.9958919286727905
+    },
+    {
+      "id": "d047",
+      "kind": "near_dup",
+      "query": "ticket-25 \u2014 wrong tenant scoped token after MFA",
+      "answer": "The short-lived token minted after MFA is scoped to the wrong tenant when the account belongs to more than one workspace. This is not the retry-succeeds pattern from the older MFA ticket.",
+      "chunk_ids": [
+        "ticket-25",
+        "ticket-35",
+        "ticket-33",
+        "ticket-10",
+        "ticket-04"
+      ],
+      "cache_score": 0.9878136515617371
+    },
+    {
+      "id": "d050",
+      "kind": "near_dup",
+      "query": "ticket-24 \u2014 desktop client kicks user back to login from session-format mismatch",
+      "answer": "The desktop client bounces back to the login screen after the latest update because it sends the old session format while the server now requires the rotated one.",
+      "chunk_ids": [
+        "ticket-24",
+        "ticket-04",
+        "ticket-05",
+        "ticket-17",
+        "ticket-06"
+      ],
+      "cache_score": 0.946831226348877
+    },
+    {
+      "id": "d055",
+      "kind": "near_dup",
+      "query": "ticket-01 \u2014 login screen looping after password reset",
+      "answer": "The customer on the Starter plan is experiencing a login screen loop after resetting their password via email. They have tried clearing cookies and using incognito mode, but the issue persists on the web version only.",
+      "chunk_ids": [
+        "ticket-01",
+        "ticket-24",
+        "ticket-25",
+        "ticket-04",
+        "ticket-18"
+      ],
+      "cache_score": 0.9725291728973389
+    },
+    {
+      "id": "d056",
+      "kind": "near_dup",
+      "query": "Slack duplicate notifications ticket \u2014 what tier/SKU/error?",
+      "answer": "This question is outside of my learning scope.",
+      "chunk_ids": [
+        "ticket-14",
+        "ticket-34",
+        "ticket-25",
+        "ticket-26",
+        "ticket-32"
+      ],
+      "cache_score": 0.9304428696632385
+    }
+  ]
+}

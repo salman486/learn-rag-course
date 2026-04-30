@@ -1,0 +1,311 @@
+{
+  "threshold": 0.9,
+  "limit": 200,
+  "mock": false,
+  "metrics": {
+    "total": 200,
+    "hits": 29,
+    "misses": 171,
+    "hit_rate": 0.145,
+    "mean_latency_cached_ms": 1200.1,
+    "mean_latency_uncached_ms": 4810.7,
+    "per_kind_counts": {
+      "novel": 130,
+      "near_dup": 60,
+      "ood": 10
+    },
+    "per_kind_hits": {
+      "novel": 2,
+      "near_dup": 27
+    },
+    "per_kind_hit_rate": {
+      "novel": 0.015,
+      "near_dup": 0.45,
+      "ood": 0.0
+    },
+    "n_cached_samples": 20,
+    "cost_estimate_usd": 0.1374
+  },
+  "cached_samples": [
+    {
+      "id": "n109",
+      "kind": "novel",
+      "query": "Why are some authenticator codes rejected on the first attempt?",
+      "answer": "Authenticator codes are marked invalid on the first submission but accepted on the second, identical attempt. This is due to the short-lived token minted after MFA being scoped to the wrong tenant when the account belongs to more than one workspace.",
+      "chunk_ids": [
+        "ticket-08",
+        "ticket-25",
+        "ticket-04",
+        "ticket-24",
+        "ticket-18"
+      ],
+      "cache_score": 0.9385359883308411
+    },
+    {
+      "id": "n129",
+      "kind": "novel",
+      "query": "Tickets with confirmed memory allocation failures",
+      "answer": "Yes, the ticket with the symptom \"logs contain ERR_4021 and a memory allocation failure right before the drop-off\" reports a memory allocation failure.",
+      "chunk_ids": [
+        "ticket-03",
+        "ticket-13",
+        "ticket-35",
+        "ticket-23",
+        "ticket-25"
+      ],
+      "cache_score": 0.9289156794548035
+    },
+    {
+      "id": "d001",
+      "kind": "near_dup",
+      "query": "what error code shows up when the editor sends users to the home screen on big PDFs?",
+      "answer": "The error code associated with the editor dropping the user back to the home screen when opening large attachments is ERR_4021.",
+      "chunk_ids": [
+        "ticket-03",
+        "ticket-21",
+        "ticket-16",
+        "ticket-06",
+        "ticket-27"
+      ],
+      "cache_score": 0.9425991773605347
+    },
+    {
+      "id": "d003",
+      "kind": "near_dup",
+      "query": "Which tier and SKU is on the Slack duplicate notifications ticket?",
+      "answer": "This question is outside of my learning scope.",
+      "chunk_ids": [
+        "ticket-14",
+        "ticket-31",
+        "ticket-34",
+        "ticket-32",
+        "ticket-26"
+      ],
+      "cache_score": 0.9104122519493103
+    },
+    {
+      "id": "d004",
+      "kind": "near_dup",
+      "query": "Truncated webhook payloads \u2014 what's the error code?",
+      "answer": "This question is outside of my learning scope.",
+      "chunk_ids": [
+        "ticket-26",
+        "ticket-09",
+        "ticket-14",
+        "ticket-03",
+        "ticket-30"
+      ],
+      "cache_score": 0.9110274314880371
+    },
+    {
+      "id": "d006",
+      "kind": "near_dup",
+      "query": "macOS Sonoma installer freeze \u2014 when filed, current status?",
+      "answer": "This question is outside of my learning scope.",
+      "chunk_ids": [
+        "ticket-13",
+        "ticket-28",
+        "ticket-35",
+        "ticket-15",
+        "ticket-22"
+      ],
+      "cache_score": 0.9342254400253296
+    },
+    {
+      "id": "d007",
+      "kind": "near_dup",
+      "query": "Status of the enterprise SSO Okta integration request?",
+      "answer": "This question is outside of my learning scope.",
+      "chunk_ids": [
+        "ticket-31",
+        "ticket-17",
+        "ticket-35",
+        "ticket-14",
+        "ticket-10"
+      ],
+      "cache_score": 0.9252544045448303
+    },
+    {
+      "id": "d008",
+      "kind": "near_dup",
+      "query": "What does the ERR_6620 billing ticket describe?",
+      "answer": "This question is outside of my learning scope.",
+      "chunk_ids": [
+        "ticket-33",
+        "ticket-06",
+        "ticket-04",
+        "ticket-25",
+        "ticket-34"
+      ],
+      "cache_score": 0.9434294104576111
+    },
+    {
+      "id": "d009",
+      "kind": "near_dup",
+      "query": "report PDF wrong timezone \u2014 tier and error code?",
+      "answer": "This question is outside of my learning scope.",
+      "chunk_ids": [
+        "ticket-16",
+        "ticket-25",
+        "ticket-33",
+        "ticket-08",
+        "ticket-26"
+      ],
+      "cache_score": 0.9371971487998962
+    },
+    {
+      "id": "d012",
+      "kind": "near_dup",
+      "query": "Two desktop client tickets after update \u2014 what's different?",
+      "answer": "The two desktop-client post-update tickets differ in their symptoms and resolution. In the first ticket, the client launches but bounces back to the login screen after two seconds, whereas in the second ticket, the client hangs on the splash screen and never reaches the main window.",
+      "chunk_ids": [
+        "ticket-24",
+        "ticket-05",
+        "ticket-28",
+        "ticket-17",
+        "ticket-14"
+      ],
+      "cache_score": 0.9060889482498169
+    },
+    {
+      "id": "d014",
+      "kind": "near_dup",
+      "query": "Two MFA tickets \u2014 retry succeeds vs second call fails",
+      "answer": "The retry-succeeds pattern from the older MFA ticket is not the same as the short-lived token minted after MFA being scoped to the wrong tenant when the account belongs to more than one workspace.",
+      "chunk_ids": [
+        "ticket-25",
+        "ticket-09",
+        "ticket-04",
+        "ticket-35",
+        "ticket-08"
+      ],
+      "cache_score": 0.944931149482727
+    },
+    {
+      "id": "d016",
+      "kind": "near_dup",
+      "query": "5.4 upgrade tickets \u2014 does the app open?",
+      "answer": "In the version 5.4 upgrade tickets, the app does not open immediately after the upgrade. However, in one of the tickets, the app reaches the main window after upgrading to 5.4, but freezes when the user opens Settings.",
+      "chunk_ids": [
+        "ticket-17",
+        "ticket-28",
+        "ticket-07",
+        "ticket-24",
+        "ticket-05"
+      ],
+      "cache_score": 0.9482259154319763
+    },
+    {
+      "id": "d019",
+      "kind": "near_dup",
+      "query": "Admin panel ticket that is NOT unresponsiveness",
+      "answer": "The admin panel ticket that is NOT the unresponsiveness one is about records created through the admin panel appearing in the success toast but never landing in the database after the 2026-04-18 release.",
+      "chunk_ids": [
+        "ticket-06",
+        "ticket-22",
+        "ticket-25",
+        "ticket-14",
+        "ticket-02"
+      ],
+      "cache_score": 0.932487964630127
+    },
+    {
+      "id": "d021",
+      "kind": "near_dup",
+      "query": "Which tickets caused by billing-service migration?",
+      "answer": "Tickets that trace back to the billing-service migration are:\n\n1. Invoice line items show wrong currency for European customers (affects business-tier accounts in Europe).\n2. Billing page renders blank for Enterprise tenants (started after the billing service was migrated to the new pricing backend).\n3. Charge dispute window not enforced for Starter accounts (no direct mention of migration, but the issue started after the billing service migration).",
+      "chunk_ids": [
+        "ticket-33",
+        "ticket-10",
+        "ticket-34",
+        "ticket-06",
+        "ticket-29"
+      ],
+      "cache_score": 0.9273579120635986
+    },
+    {
+      "id": "d025",
+      "kind": "near_dup",
+      "query": "iOS profile tab crash \u2014 high-follower users \u2014 described where?",
+      "answer": "This issue happens only for accounts with more than 500 followers and affects the iOS app. To resolve the iOS profile tab crash for high-follower users, we need to investigate further, but based on the provided context, it seems that the Android build is unaffected, suggesting a possible platform-specific issue.",
+      "chunk_ids": [
+        "ticket-07",
+        "ticket-06",
+        "ticket-17",
+        "ticket-28",
+        "ticket-05"
+      ],
+      "cache_score": 0.927409827709198
+    },
+    {
+      "id": "d027",
+      "kind": "near_dup",
+      "query": "webhooks pending for 15 minutes even though endpoint is up",
+      "answer": "Outgoing webhook calls to the customer endpoint sit in pending state for up to 15 minutes before firing. This is consistent with the provided symptom.",
+      "chunk_ids": [
+        "ticket-09",
+        "ticket-26",
+        "ticket-14",
+        "ticket-11",
+        "ticket-20"
+      ],
+      "cache_score": 0.9217239618301392
+    },
+    {
+      "id": "d028",
+      "kind": "near_dup",
+      "query": "android dark mode sticky but accent reverts on cold start",
+      "answer": "The accent color resets on every cold start because it is stored under a different key that the new migration script never copied forward. This issue only affects Android builds.",
+      "chunk_ids": [
+        "ticket-29",
+        "ticket-19",
+        "ticket-27",
+        "ticket-28",
+        "ticket-15"
+      ],
+      "cache_score": 0.901160717010498
+    },
+    {
+      "id": "d032",
+      "kind": "near_dup",
+      "query": "post-upgrade Settings panel UI hangs for 40s",
+      "answer": "The Settings menu hangs the UI thread for up to 40 seconds after the upgrade to version 5.4 due to a synchronous call to the feature-flags endpoint. This issue is specific to the first time the user clicks into Settings after the upgrade.",
+      "chunk_ids": [
+        "ticket-28",
+        "ticket-17",
+        "ticket-24",
+        "ticket-05",
+        "ticket-21"
+      ],
+      "cache_score": 0.9056485891342163
+    },
+    {
+      "id": "d034",
+      "kind": "near_dup",
+      "query": "verification page blank \u2014 CDN drops the signed token",
+      "answer": "A CDN rule is stripping the signed token query parameter before the edge worker can read it.",
+      "chunk_ids": [
+        "ticket-30",
+        "ticket-10",
+        "ticket-25",
+        "ticket-20",
+        "ticket-01"
+      ],
+      "cache_score": 0.9018107056617737
+    },
+    {
+      "id": "d035",
+      "kind": "near_dup",
+      "query": "verification email lands too late, user clicks an expired link",
+      "answer": "The verification email arrives 10 to 12 minutes after registration, which is outside the 5-minute link TTL. This results in the link expiring before the user can click it.",
+      "chunk_ids": [
+        "ticket-20",
+        "ticket-30",
+        "ticket-09",
+        "ticket-11",
+        "ticket-35"
+      ],
+      "cache_score": 0.9006921648979187
+    }
+  ]
+}

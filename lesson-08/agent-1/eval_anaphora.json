@@ -1,0 +1,44 @@
+[
+  {
+    "question": "at what temperature does the Maillard reaction kick in for steak crust?",
+    "expected_doc": "maillard-reaction.md",
+    "expected_keyword": "280",
+    "difficulty_reason": "the answer paragraph says 'this browning... kicks in past about 280F' — never names the Maillard reaction. Naive embedding has no topic anchor."
+  },
+  {
+    "question": "what coats the oil droplets in mayonnaise so they don't merge back together?",
+    "expected_doc": "emulsification.md",
+    "expected_keyword": "lecithin",
+    "difficulty_reason": "the answer paragraph names 'lecithin' but never the word 'mayonnaise' in the same chunk — it refers back via 'a classic mayonnaise' from a prior paragraph."
+  },
+  {
+    "question": "why does the bechamel sauce taste pasty if you skip the simmering step?",
+    "expected_doc": "bechamel-roux.md",
+    "expected_keyword": "raw-flour",
+    "difficulty_reason": "the simmering paragraph refers to the sauce as 'the mixture' and 'the sauce', and explains residual raw-flour flavor cooking out — the word bechamel never appears in that chunk."
+  },
+  {
+    "question": "why does cacio e pepe become creamy without using cream?",
+    "expected_doc": "pasta-water.md",
+    "expected_keyword": "starch",
+    "difficulty_reason": "the explanation paragraph relies on 'this starchy water' / 'the trick' — the topic word 'pasta water' is mentioned only in the document title and the opening paragraph."
+  },
+  {
+    "question": "why does a steak refuse to brown when its surface is still wet?",
+    "expected_doc": "maillard-reaction.md",
+    "expected_keyword": "212",
+    "difficulty_reason": "the answer is in a sub-paragraph that says 'water boils off at 212F and steals away every joule of extra energy' — the chunk uses 'this' to refer to the previously-introduced reaction."
+  },
+  {
+    "question": "how should you rescue a sauce after the oil and water have separated?",
+    "expected_doc": "emulsification.md",
+    "expected_keyword": "fresh emulsifier",
+    "difficulty_reason": "the rescue paragraph speaks of 'a broken sauce' and 'starting over with fresh emulsifier' — never uses 'mayonnaise' or 'emulsification' explicitly. Naive embedding has no topic anchor."
+  },
+  {
+    "question": "why does adding cold milk to hot roux cause a pebbly texture?",
+    "expected_doc": "bechamel-roux.md",
+    "expected_keyword": "seize",
+    "difficulty_reason": "the answer paragraph uses 'this temperature pairing' and 'the granules' — it does not name bechamel or even 'sauce' until later sentences."
+  }
+]

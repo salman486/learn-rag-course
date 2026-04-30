@@ -1,0 +1,242 @@
+[
+  {
+    "id": "Q1",
+    "question": "which ticket describes a login loop after a password reset?",
+    "expected_id": "ticket-01",
+    "expected_keyword": "password reset",
+    "depends_on_context": false,
+    "difficulty_reason": "direct semantic match — title contains 'login' and 'password reset'."
+  },
+  {
+    "id": "Q2",
+    "question": "nightly CSV export silently dropping rows",
+    "expected_id": "ticket-02",
+    "expected_keyword": "3 percent",
+    "depends_on_context": false,
+    "difficulty_reason": "direct match against title and body of ticket-02."
+  },
+  {
+    "id": "Q3",
+    "question": "PDF editor crashes when opening large attachments",
+    "expected_id": "ticket-03",
+    "expected_keyword": "20 MB",
+    "depends_on_context": false,
+    "difficulty_reason": "ticket-03 vs ticket-21 are similar PDF issues; ticket-03 is the one that drops the user back to home. Distractor present."
+  },
+  {
+    "id": "Q4",
+    "question": "open enterprise issue where the admin panel quietly drops newly-created records",
+    "expected_id": "ticket-22",
+    "expected_keyword": "2026-04-18",
+    "depends_on_context": true,
+    "difficulty_reason": "needs tier=enterprise and status=open from metadata to disambiguate from ticket-02 (rows-dropped, business). Naive embedding has no tier signal anchored to the chunk."
+  },
+  {
+    "id": "Q5",
+    "question": "starter-tier user can't install on macOS Sonoma",
+    "expected_id": "ticket-13",
+    "expected_keyword": "Sonoma",
+    "depends_on_context": true,
+    "difficulty_reason": "ticket-13 body never says 'starter' explicitly — that's metadata only. Contextual blurb adds the tier word into the embedded text."
+  },
+  {
+    "id": "Q6",
+    "question": "Slack integration posts duplicate notifications",
+    "expected_id": "ticket-14",
+    "expected_keyword": "Slack",
+    "depends_on_context": false,
+    "difficulty_reason": "exact lexical match — tests BM25 doesn't break under contextual prepending."
+  },
+  {
+    "id": "Q7",
+    "question": "two-factor authentication issue that has been resolved",
+    "expected_id": "ticket-08",
+    "expected_keyword": "Two-factor",
+    "depends_on_context": true,
+    "difficulty_reason": "two 2FA tickets exist (ticket-08 resolved, ticket-25 open). Resolution status disambiguates. ticket-08's body doesn't say 'resolved'; only metadata does."
+  },
+  {
+    "id": "Q8",
+    "question": "API rate limit hitting accounts that aren't even active",
+    "expected_id": "ticket-18",
+    "expected_keyword": "rate limit",
+    "depends_on_context": false,
+    "difficulty_reason": "paraphrase of 'idle accounts' as 'aren't even active'."
+  },
+  {
+    "id": "Q9",
+    "question": "billing page shows blank for top-tier customers",
+    "expected_id": "ticket-10",
+    "expected_keyword": "Enterprise tenants",
+    "depends_on_context": false,
+    "difficulty_reason": "paraphrase 'top-tier' for 'enterprise'."
+  },
+  {
+    "id": "Q10",
+    "question": "ERR_4021",
+    "expected_id": "ticket-03",
+    "expected_keyword": "ERR_4021",
+    "depends_on_context": false,
+    "difficulty_reason": "ID-style query — tests BM25 still catches exact codes after contextual prepending. Two tickets share ERR_4021 (ticket-03, ticket-04); BM25 typically returns ticket-03 first because the code is the leading error code in its body."
+  },
+  {
+    "id": "Q11",
+    "question": "ATLAS-7700 webhook integration",
+    "expected_id": "ticket-09",
+    "expected_keyword": "Webhook",
+    "depends_on_context": false,
+    "difficulty_reason": "SKU + topic; tests BM25 sparse hit."
+  },
+  {
+    "id": "Q12",
+    "question": "PDF report download shows wrong time",
+    "expected_id": "ticket-16",
+    "expected_keyword": "timezone",
+    "depends_on_context": false,
+    "difficulty_reason": "paraphrase 'wrong time' for 'wrong timezone'."
+  },
+  {
+    "id": "Q13",
+    "question": "dark mode preference doesn't stick across app restarts",
+    "expected_id": "ticket-19",
+    "expected_keyword": "Dark mode",
+    "depends_on_context": false,
+    "difficulty_reason": "ticket-19 vs ticket-29 are both dark-mode tickets; ticket-19 is the original 'resets every time'. Distractor present."
+  },
+  {
+    "id": "Q14",
+    "question": "feature request that is blocking an enterprise renewal",
+    "expected_id": "ticket-31",
+    "expected_keyword": "renewal",
+    "depends_on_context": true,
+    "difficulty_reason": "ticket-31 body says 'sales-blocker for renewal' but never says 'feature request' — that's category metadata. Contextual blurb mentioning category=feature_request and tier=enterprise pulls it up."
+  },
+  {
+    "id": "Q15",
+    "question": "wrong currency on invoice line items for European customers",
+    "expected_id": "ticket-33",
+    "expected_keyword": "EUR",
+    "depends_on_context": false,
+    "difficulty_reason": "direct lexical + semantic match."
+  },
+  {
+    "id": "Q16",
+    "question": "annual renewal payment failed silently",
+    "expected_id": "ticket-35",
+    "expected_keyword": "Annual renewal",
+    "depends_on_context": false,
+    "difficulty_reason": "direct match."
+  },
+  {
+    "id": "Q17",
+    "question": "warehouse handheld scanner freezes when powered on cold",
+    "expected_id": "ticket-15",
+    "expected_keyword": "cold boot",
+    "depends_on_context": false,
+    "difficulty_reason": "ticket-15 vs ticket-27 — both scanner issues. ticket-15 is the cold-boot freeze; ticket-27 is the bluetooth-pairing-after-idle issue. Surface keywords overlap."
+  },
+  {
+    "id": "Q18",
+    "question": "scanner loses bluetooth pairing after idle period",
+    "expected_id": "ticket-27",
+    "expected_keyword": "bluetooth",
+    "depends_on_context": false,
+    "difficulty_reason": "the other half of the scanner pair — ticket-27 not ticket-15."
+  },
+  {
+    "id": "Q19",
+    "question": "search index missing newly added documents",
+    "expected_id": "ticket-12",
+    "expected_keyword": "Search results",
+    "depends_on_context": false,
+    "difficulty_reason": "paraphrase 'index missing' for 'results missing'."
+  },
+  {
+    "id": "Q20",
+    "question": "webhook delivers on time but payload is cut off",
+    "expected_id": "ticket-26",
+    "expected_keyword": "truncated",
+    "depends_on_context": false,
+    "difficulty_reason": "ticket-26 vs ticket-09 — both webhook issues. ticket-26 specifically about truncation, ticket-09 about deliveries stuck. Distractor present."
+  },
+  {
+    "id": "Q21",
+    "question": "version 5.4 client crashes after upgrade",
+    "expected_id": "ticket-17",
+    "expected_keyword": "5.4",
+    "depends_on_context": false,
+    "difficulty_reason": "ticket-17 vs ticket-28 — both 5.4 tickets. ticket-17 is hangs-after-upgrade; ticket-28 is freezes-on-Settings. Hard to disambiguate without 'hangs' specifically."
+  },
+  {
+    "id": "Q22",
+    "question": "5.4 client opens fine but freezes when user opens Settings",
+    "expected_id": "ticket-28",
+    "expected_keyword": "Settings",
+    "depends_on_context": false,
+    "difficulty_reason": "the other half of the 5.4 pair — ticket-28."
+  },
+  {
+    "id": "Q23",
+    "question": "starter customer reports filing chargebacks past the 30-day window",
+    "expected_id": "ticket-34",
+    "expected_keyword": "30-day",
+    "depends_on_context": false,
+    "difficulty_reason": "direct lexical match on '30-day' and 'chargeback'."
+  },
+  {
+    "id": "Q24",
+    "question": "two-factor codes work but the next API call gets rejected",
+    "expected_id": "ticket-25",
+    "expected_keyword": "API call",
+    "depends_on_context": false,
+    "difficulty_reason": "ticket-25 (the open enterprise variant) vs ticket-08 (the resolved business variant). Specific 'next API call' phrasing disambiguates."
+  },
+  {
+    "id": "Q25",
+    "question": "ongoing enterprise issue where webhook deliveries are stuck",
+    "expected_id": "ticket-09",
+    "expected_keyword": "stuck in pending",
+    "depends_on_context": true,
+    "difficulty_reason": "ticket-09 body doesn't say 'enterprise' or 'ongoing' — those are tier=enterprise + status=open metadata. Contextual blurb anchors them in the embedded text."
+  },
+  {
+    "id": "Q26",
+    "question": "email verification flow fails because the link returns a blank page",
+    "expected_id": "ticket-30",
+    "expected_keyword": "blank page",
+    "depends_on_context": false,
+    "difficulty_reason": "ticket-30 vs ticket-20 — both verification email tickets. ticket-30 is blank-page-link; ticket-20 is link-expires-too-fast."
+  },
+  {
+    "id": "Q27",
+    "question": "email verification link expires before the email even arrives",
+    "expected_id": "ticket-20",
+    "expected_keyword": "expire",
+    "depends_on_context": false,
+    "difficulty_reason": "the other half of the verification-email pair."
+  },
+  {
+    "id": "Q28",
+    "question": "pending billing issue waiting on engineering investigation",
+    "expected_id": "ticket-23",
+    "expected_keyword": "stale",
+    "depends_on_context": true,
+    "difficulty_reason": "ticket-23 body doesn't say 'pending' — that's metadata. The body talks about 'export numbers stale'. Without contextual blurb naming status=pending, dense embedding has no signal for 'pending'. Note: this isn't actually a billing issue (it's technical), so this query is a misdirection — the closest match by the LITERAL words is misleading; only context+keyword combination 'stale' lands ticket-23."
+  },
+  {
+    "id": "Q29",
+    "question": "duplicate notifications arriving in messaging integration",
+    "expected_id": "ticket-14",
+    "expected_keyword": "duplicate",
+    "depends_on_context": false,
+    "difficulty_reason": "paraphrase 'messaging integration' for 'Slack integration'."
+  },
+  {
+    "id": "Q30",
+    "question": "PHOENIX-X1 hardware product issue affecting enterprise customers",
+    "expected_id": "ticket-15",
+    "expected_keyword": "scanner",
+    "depends_on_context": true,
+    "difficulty_reason": "PHOENIX-X1 SKU appears on many tickets. Enterprise + hardware combination narrows. ticket-15 (scanner, enterprise, open) is the answer; without tier context the model could pick any PHOENIX-X1 ticket. Tests product-area inference from SKU."
+  }
+]

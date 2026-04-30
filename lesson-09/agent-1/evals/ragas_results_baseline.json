@@ -1,0 +1,293 @@
+{
+  "config": "baseline",
+  "n_queries": 10,
+  "avg_retrieval_latency_s": 2.377036487398436,
+  "aggregates": {
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.3016691016000333
+  },
+  "per_query_runs": [
+    {
+      "id": "q01",
+      "question": "how long should I wait before slicing the lasagna into portions?",
+      "reference": "You should let the lasagna rest on the counter for 15 minutes before cutting so the layers can set.",
+      "retrieved_chunk_ids": [
+        "lasagna::007",
+        "lasagna::008",
+        "caesar-salad::003",
+        "lasagna::009",
+        "caesar-salad::004"
+      ],
+      "answer": "Let the lasagna rest on the counter for 15 minutes before cutting. This is non-negotiable \u2014 the layers need to set.",
+      "retrieval_latency_s": 16.606009375012945
+    },
+    {
+      "id": "q03",
+      "question": "which recipe warns that one of its ingredients turns bitter if you let it boil?",
+      "reference": "The miso ramen recipe warns that kombu turns bitter if it boils, so you keep it at a bare simmer.",
+      "retrieved_chunk_ids": [
+        "miso-ramen::003",
+        "miso-ramen::008",
+        "miso-ramen::000",
+        "miso-ramen::005",
+        "miso-ramen::004"
+      ],
+      "answer": "The kombu turns bitter if you let it boil.",
+      "retrieval_latency_s": 0.8392876249854453
+    },
+    {
+      "id": "q04",
+      "question": "which baked recipe does NOT use any garlic at all?",
+      "reference": "Chocolate chip cookies are the only baked recipe that does not use garlic; they are a sweet baked good.",
+      "retrieved_chunk_ids": [
+        "caesar-salad::003",
+        "caesar-salad::004",
+        "caesar-salad::002",
+        "caesar-salad::001",
+        "lasagna::003"
+      ],
+      "answer": "This question is outside of my learning scope.",
+      "retrieval_latency_s": 0.8142582079744898
+    },
+    {
+      "id": "q05",
+      "question": "which recipe has the longest single hands-off cooking step?",
+      "reference": "Miso ramen has the longest single hands-off step: a one-hour gentle simmer of the broth.",
+      "retrieved_chunk_ids": [
+        "caesar-salad::003",
+        "lasagna::003",
+        "miso-ramen::008",
+        "chocolate-chip-cookies::000",
+        "caesar-salad::006"
+      ],
+      "answer": "The recipe with the longest single hands-off cooking step is the \"ella\" recipe, where the ground beef is cooked for 8 to 10 minutes until deeply browned.",
+      "retrieval_latency_s": 0.5191616249503568
+    },
+    {
+      "id": "q06",
+      "question": "which recipe is the best fit for a vegetarian dinner?",
+      "reference": "The lasagna recipe explicitly offers a vegetarian version, swapping the beef for diced mushrooms.",
+      "retrieved_chunk_ids": [
+        "lasagna::009",
+        "chicken-tikka-masala::001",
+        "chicken-tikka-masala::003",
+        "miso-ramen::008",
+        "chocolate-chip-cookies::000"
+      ],
+      "answer": "The best fit for a vegetarian dinner is the recipe that mentions swapping the beef for 1.5 lb of diced mushrooms and cooking them down until they release all their water.",
+      "retrieval_latency_s": 0.9853421250008978
+    },
+    {
+      "id": "q07",
+      "question": "what temperature do I bake the chocolate chip cookies at?",
+      "reference": "Bake the chocolate chip cookies at 375 degrees Fahrenheit.",
+      "retrieved_chunk_ids": [
+        "chocolate-chip-cookies::003",
+        "chocolate-chip-cookies::004",
+        "chocolate-chip-cookies::006",
+        "chocolate-chip-cookies::001",
+        "chocolate-chip-cookies::000"
+      ],
+      "answer": "You bake the chocolate chip cookies at 375\u00b0F.",
+      "retrieval_latency_s": 0.8466387920198031
+    },
+    {
+      "id": "q17",
+      "question": "which recipes use Parmesan cheese?",
+      "reference": "Both the lasagna and the Caesar salad use Parmesan; lasagna uses grated Parmesan in the layers and Caesar uses Parmigiano-Reggiano in the dressing and as a finish.",
+      "retrieved_chunk_ids": [
+        "lasagna::003",
+        "lasagna::002",
+        "lasagna::006",
+        "caesar-salad::005",
+        "caesar-salad::002"
+      ],
+      "answer": "The recipes that use Parmesan cheese are the \"Lasagna\" and the \"Salad\" (specifically, the \"Dressing\" and \"Salad\" steps).",
+      "retrieval_latency_s": 0.5591694579925388
+    },
+    {
+      "id": "q19",
+      "question": "which two recipes both take about an hour and thirty minutes total?",
+      "reference": "The classic beef lasagna and miso ramen both list a total time of about 1 hour 30 minutes.",
+      "retrieved_chunk_ids": [
+        "miso-ramen::007",
+        "lasagna::008",
+        "lasagna::007",
+        "chocolate-chip-cookies::006",
+        "chicken-tikka-masala::007"
+      ],
+      "answer": "Both the Broth and the Lasagna recipes take about 1 hour 30 minutes total.",
+      "retrieval_latency_s": 0.7816353750531562
+    },
+    {
+      "id": "q23",
+      "question": "is there a recipe that uses shrimp as the main protein?",
+      "reference": "This question is outside of my learning scope. None of the recipes use shrimp as the main protein, though the Caesar salad notes that shrimp can be added as a topping for a main-course version.",
+      "retrieved_chunk_ids": [
+        "caesar-salad::008",
+        "caesar-salad::007",
+        "miso-ramen::000",
+        "chicken-tikka-masala::001",
+        "caesar-salad::001"
+      ],
+      "answer": "For a main-course version, top with sliced grilled chicken or seared shrimp.",
+      "retrieval_latency_s": 0.9274659579969011
+    },
+    {
+      "id": "q30",
+      "question": "in the miso ramen, when should I add the miso paste relative to boiling?",
+      "reference": "Always add the miso paste off the boil, dissolved in warm broth at the very end. Boiling the broth after adding miso mutes the flavor.",
+      "retrieved_chunk_ids": [
+        "miso-ramen::005",
+        "miso-ramen::000",
+        "miso-ramen::001",
+        "miso-ramen::006",
+        "miso-ramen::007"
+      ],
+      "answer": "Do not let the broth boil after adding the miso \u2014 it mutes the flavor. Add the miso paste when the broth has simmered for an hour, whisking it into a small bowl with a ladle of hot broth until smooth.",
+      "retrieval_latency_s": 0.8913963329978287
+    }
+  ],
+  "per_query_metrics": [
+    {
+      "user_input": "how long should I wait before slicing the lasagna into portions?",
+      "retrieved_contexts": [
+        "inutes until the top is bubbly and deeply golden. Total bake time is 45 minutes.9. Let the lasagna rest on the counter for 15 minutes before cutting. This is non-negotiable \u2014 the layers need to set.\n\n## Notes",
+        "nutes before cutting. This is non-negotiable \u2014 the layers need to set.\n\n## Notes- Prep time: 30 minutes.\n- Bake time: 45 minutes at 375\u00b0F.\n- Rest time: 15 minutes.\n- Total time: about 1 hour 30 minutes.\n- Serves 6 to 8 people.\n- The assembled, unbaked lasagna keeps in the fridge for up to 24 hours. Add 10 minutes to the covered bake time if baking straight from the fridge.\n- Leftovers reheat beautifully at 350\u00b0F for 20 minutes, or in the microwave in 1-minute bursts.",
+        "Reggiano, for finishing\n- A few twists of freshly cracked black pepper\n\n## Steps1. Chill a large wooden or ceramic salad bowl in the fridge for at least 30 minutes before serving. Cold bowl, crisp salad \u2014 this is the small step most home cooks skip.\n2. Make the croutons. Heat the olive oil and smashed garlic in a wide skillet over medium heat for 1 minute until fragrant, then remove and discard the garlic. Add the bread cubes, season with a pinch of salt, and toast for 8 to 10 minutes, tossing often, until golden and crisp. Set aside.",
+        "eat beautifully at 350\u00b0F for 20 minutes, or in the microwave in 1-minute bursts.- For a vegetarian version, swap the beef for 1.5 lb of diced mushrooms and cook them down until they release all their water.\n",
+        "and toast for 8 to 10 minutes, tossing often, until golden and crisp. Set aside.3. Make the dressing. On a cutting board, mash the anchovy fillets and garlic paste together with the side of a knife until they form a smooth paste. Scrape into a medium bowl.\n4. Whisk in the egg yolk, Dijon, lemon juice, and Worcestershire until smooth.\n5. Slowly drizzle in the olive oil while whisking constantly to build an emulsion. You want a dressing that coats the back of a spoon."
+      ],
+      "response": "Let the lasagna rest on the counter for 15 minutes before cutting. This is non-negotiable \u2014 the layers need to set.",
+      "reference": "You should let the lasagna rest on the counter for 15 minutes before cutting so the layers can set.",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.3068398029883607
+    },
+    {
+      "user_input": "which recipe warns that one of its ingredients turns bitter if you let it boil?",
+      "retrieved_contexts": [
+        "aves\n- Sheet of nori, cut into strips\n- Chili crisp or rayu, to finish\n\n## Steps1. Start the broth. In a medium pot, combine the chicken stock and kombu if using. Bring to a bare simmer over medium heat \u2014 never let kombu boil, it turns bitter. After 10 minutes, fish out the kombu.\n2. Add the ginger and garlic to the pot, reduce the heat to low, and let the broth simmer very gently for 1 hour. This slow simmer is what builds depth; rushing it gives you a thin, flat broth.",
+        "tive. Always dissolve it in warm broth off the boil, and add it at the very end.- Pork belly is traditional, but rotisserie chicken, tofu, or ground pork crumbles all work. The broth is the star.\n- Leftover broth freezes well for up to 2 months. Cook fresh noodles each time; they do not reheat well.\n",
+        "# Miso Ramen\n\nA nourishing bowl with a rich, slightly sweet miso broth, springy noodles, pork belly, and a jammy soft-boiled egg. The broth does the heavy lifting \u2014 it is the only part that takes real time.\n\n## Ingredients",
+        "e water. Once cool, peel and halve. The yolks should be jammy and bright orange.4. When the broth has simmered for an hour, whisk the white miso, red miso, soy sauce, mirin, sesame oil, and white pepper together in a small bowl with a ladle of hot broth until smooth. Stir this paste back into the pot. Do not let the broth boil after adding the miso \u2014 it mutes the flavor.\n5. Cook the ramen noodles in a separate pot of rapidly boiling water according to the package directions, usually 2 to 3 minutes for fresh noodles. Drain well.",
+        " This slow simmer is what builds depth; rushing it gives you a thin, flat broth.3. While the broth simmers, make the soft-boiled eggs. Bring a small pot of water to a rolling boil. Lower the eggs in carefully with a slotted spoon and set a timer for 6 minutes and 30 seconds exactly. When the timer goes off, transfer the eggs to a bowl of ice water. Once cool, peel and halve. The yolks should be jammy and bright orange."
+      ],
+      "response": "The kombu turns bitter if you let it boil.",
+      "reference": "The miso ramen recipe warns that kombu turns bitter if it boils, so you keep it at a bare simmer.",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.20931494105287227
+    },
+    {
+      "user_input": "which baked recipe does NOT use any garlic at all?",
+      "retrieved_contexts": [
+        "Reggiano, for finishing\n- A few twists of freshly cracked black pepper\n\n## Steps1. Chill a large wooden or ceramic salad bowl in the fridge for at least 30 minutes before serving. Cold bowl, crisp salad \u2014 this is the small step most home cooks skip.\n2. Make the croutons. Heat the olive oil and smashed garlic in a wide skillet over medium heat for 1 minute until fragrant, then remove and discard the garlic. Add the bread cubes, season with a pinch of salt, and toast for 8 to 10 minutes, tossing often, until golden and crisp. Set aside.",
+        "and toast for 8 to 10 minutes, tossing often, until golden and crisp. Set aside.3. Make the dressing. On a cutting board, mash the anchovy fillets and garlic paste together with the side of a knife until they form a smooth paste. Scrape into a medium bowl.\n4. Whisk in the egg yolk, Dijon, lemon juice, and Worcestershire until smooth.\n5. Slowly drizzle in the olive oil while whisking constantly to build an emulsion. You want a dressing that coats the back of a spoon.",
+        "ted Parmigiano-Reggiano\n- Freshly cracked black pepper\n- Fine sea salt, to tasteFor the croutons:\n- 2 cups cubed day-old sourdough bread (3/4-inch cubes)\n- 2 tablespoons olive oil\n- 1 clove garlic, smashed\n- Pinch of salt\n\nFor the salad:\n- 3 romaine hearts, separated into whole crisp leaves\n- 1/2 cup shaved Parmigiano-Reggiano, for finishing\n- A few twists of freshly cracked black pepper\n\n## Steps",
+        "sar is a properly cold bowl and dressing that clings, not pools.\n\n## IngredientsFor the dressing:\n- 2 anchovy fillets, packed in oil (optional but traditional \u2014 skip if you must)\n- 2 cloves garlic, grated to a paste\n- 1 large egg yolk\n- 1 tablespoon Dijon mustard\n- 2 tablespoons fresh lemon juice\n- 1 teaspoon Worcestershire sauce\n- 1/2 cup good olive oil\n- 1/3 cup finely grated Parmigiano-Reggiano\n- Freshly cracked black pepper\n- Fine sea salt, to taste",
+        "ella\n- 3/4 cup grated Parmesan\n- A handful of fresh basil leaves, torn\n\n## Steps1. Heat the olive oil in a wide pan over medium heat. Add the onion and cook for 5 minutes until soft and translucent, then add the garlic and stir for another 30 seconds.\n2. Push the aromatics to the side and add the ground beef. Break it up with a wooden spoon and cook for 8 to 10 minutes until deeply browned. Drain excess fat if there is more than a tablespoon pooled."
+      ],
+      "response": "This question is outside of my learning scope.",
+      "reference": "Chocolate chip cookies are the only baked recipe that does not use garlic; they are a sweet baked good.",
+      "faithfulness": NaN,
+      "answer_relevancy": -0.0
+    },
+    {
+      "user_input": "which recipe has the longest single hands-off cooking step?",
+      "retrieved_contexts": [
+        "Reggiano, for finishing\n- A few twists of freshly cracked black pepper\n\n## Steps1. Chill a large wooden or ceramic salad bowl in the fridge for at least 30 minutes before serving. Cold bowl, crisp salad \u2014 this is the small step most home cooks skip.\n2. Make the croutons. Heat the olive oil and smashed garlic in a wide skillet over medium heat for 1 minute until fragrant, then remove and discard the garlic. Add the bread cubes, season with a pinch of salt, and toast for 8 to 10 minutes, tossing often, until golden and crisp. Set aside.",
+        "ella\n- 3/4 cup grated Parmesan\n- A handful of fresh basil leaves, torn\n\n## Steps1. Heat the olive oil in a wide pan over medium heat. Add the onion and cook for 5 minutes until soft and translucent, then add the garlic and stir for another 30 seconds.\n2. Push the aromatics to the side and add the ground beef. Break it up with a wooden spoon and cook for 8 to 10 minutes until deeply browned. Drain excess fat if there is more than a tablespoon pooled.",
+        "tive. Always dissolve it in warm broth off the boil, and add it at the very end.- Pork belly is traditional, but rotisserie chicken, tofu, or ground pork crumbles all work. The broth is the star.\n- Leftover broth freezes well for up to 2 months. Cook fresh noodles each time; they do not reheat well.\n",
+        "# Chewy Chocolate Chip Cookies\n\nCrisp edges, soft middles, and just enough brown sugar to taste like caramel. This recipe leans on a short dough rest to develop flavor without locking you into an overnight wait.\n\n## Ingredients",
+        "ing over the leaves, and toss gently with your hands until every leaf is coated.9. Scatter the croutons and shaved Parmigiano over the top, add a few twists of pepper, and serve immediately. Pass any remaining dressing at the table.\n\n## Notes"
+      ],
+      "response": "The recipe with the longest single hands-off cooking step is the \"ella\" recipe, where the ground beef is cooked for 8 to 10 minutes until deeply browned.",
+      "reference": "Miso ramen has the longest single hands-off step: a one-hour gentle simmer of the broth.",
+      "faithfulness": NaN,
+      "answer_relevancy": 0.554500659819917
+    },
+    {
+      "user_input": "which recipe is the best fit for a vegetarian dinner?",
+      "retrieved_contexts": [
+        "eat beautifully at 350\u00b0F for 20 minutes, or in the microwave in 1-minute bursts.- For a vegetarian version, swap the beef for 1.5 lb of diced mushrooms and cook them down until they release all their water.\n",
+        "ome, without the tandoor. Serve with basmati rice and warm naan.\n\n## IngredientsFor the marinade:\n- 1.5 lb (680 g) boneless, skinless chicken thighs, cut into 1.5-inch chunks\n- 3/4 cup full-fat plain yogurt\n- 2 tablespoons lemon juice\n- 1 tablespoon grated fresh ginger\n- 4 cloves garlic, grated\n- 2 teaspoons ground cumin\n- 2 teaspoons sweet paprika\n- 2 teaspoons garam masala\n- 1 teaspoon ground turmeric\n- 1 teaspoon fine sea salt",
+        " Fine sea salt, to taste\n- 1/4 cup chopped fresh cilantro, for garnish\n\n## Steps1. In a large bowl, whisk together all marinade ingredients. Add the chicken, toss well, and cover. Marinate in the fridge for at least 2 hours \u2014 overnight is better if you have the time. The two-hour minimum is what lets the yogurt tenderize the meat and carry the spices in.",
+        "tive. Always dissolve it in warm broth off the boil, and add it at the very end.- Pork belly is traditional, but rotisserie chicken, tofu, or ground pork crumbles all work. The broth is the star.\n- Leftover broth freezes well for up to 2 months. Cook fresh noodles each time; they do not reheat well.\n",
+        "# Chewy Chocolate Chip Cookies\n\nCrisp edges, soft middles, and just enough brown sugar to taste like caramel. This recipe leans on a short dough rest to develop flavor without locking you into an overnight wait.\n\n## Ingredients"
+      ],
+      "response": "The best fit for a vegetarian dinner is the recipe that mentions swapping the beef for 1.5 lb of diced mushrooms and cooking them down until they release all their water.",
+      "reference": "The lasagna recipe explicitly offers a vegetarian version, swapping the beef for diced mushrooms.",
+      "faithfulness": NaN,
+      "answer_relevancy": 0.46808716599817474
+    },
+    {
+      "user_input": "what temperature do I bake the chocolate chip cookies at?",
+      "retrieved_contexts": [
+        "ter each addition. Scrape down the bowl. Add the vanilla and mix until combined.4. Reduce the mixer speed to low and add the flour mixture in two additions, mixing only until no dry streaks remain. Do not overmix.\n5. Fold in the chocolate chips with a rubber spatula.\n6. Chill the dough, covered, in the refrigerator for 30 minutes. This firms up the butter and makes the cookies thicker and chewier.\n7. Preheat the oven to 375\u00b0F and line two baking sheets with parchment paper.",
+        "r.\n7. Preheat the oven to 375\u00b0F and line two baking sheets with parchment paper.8. Scoop the dough into 2-tablespoon balls (a #40 cookie scoop is perfect) and space them 2 inches apart on the sheets. You should get 24 cookies total.\n9. Bake one sheet at a time on the center rack for 12 minutes. The edges should be set and lightly golden while the centers still look slightly underdone. They will continue to cook on the sheet.\n10. If desired, sprinkle each cookie with a few flakes of sea salt as soon as they come out of the oven.",
+        "e sheet for 5 minutes, then transfer to a wire rack to finish cooling.\n\n## Notes- Prep time: 15 minutes.\n- Dough chill time: 30 minutes.\n- Bake time: 12 minutes at 375\u00b0F per sheet.\n- Total time: about 1 hour.\n- Yield: 24 cookies.\n- Store in an airtight container at room temperature for up to 4 days, or freeze the raw dough balls for up to 3 months.\n- For crispier cookies, flatten each dough ball slightly with your palm before baking.\n- For thicker cookies, skip the chill shortcut and refrigerate the dough overnight instead.",
+        "st to develop flavor without locking you into an overnight wait.\n\n## Ingredients- 2 1/4 cups (280 g) all-purpose flour\n- 1 teaspoon baking soda\n- 1 teaspoon fine sea salt\n- 1 cup (226 g) unsalted butter, softened to room temperature\n- 3/4 cup (150 g) granulated sugar\n- 3/4 cup (165 g) packed light brown sugar\n- 2 large eggs\n- 2 teaspoons pure vanilla extract\n- 2 cups (340 g) semisweet chocolate chips\n- Flaky sea salt, for finishing (optional)\n\n## Steps",
+        "# Chewy Chocolate Chip Cookies\n\nCrisp edges, soft middles, and just enough brown sugar to taste like caramel. This recipe leans on a short dough rest to develop flavor without locking you into an overnight wait.\n\n## Ingredients"
+      ],
+      "response": "You bake the chocolate chip cookies at 375\u00b0F.",
+      "reference": "Bake the chocolate chip cookies at 375 degrees Fahrenheit.",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.30927052992910026
+    },
+    {
+      "user_input": "which recipes use Parmesan cheese?",
+      "retrieved_contexts": [
+        "ella\n- 3/4 cup grated Parmesan\n- A handful of fresh basil leaves, torn\n\n## Steps1. Heat the olive oil in a wide pan over medium heat. Add the onion and cook for 5 minutes until soft and translucent, then add the garlic and stir for another 30 seconds.\n2. Push the aromatics to the side and add the ground beef. Break it up with a wooden spoon and cook for 8 to 10 minutes until deeply browned. Drain excess fat if there is more than a tablespoon pooled.",
+        "poon red pepper flakes\n- 1 teaspoon fine sea salt\n- Freshly cracked black pepperFor the bechamel:\n- 3 tablespoons unsalted butter\n- 3 tablespoons all-purpose flour\n- 2 cups whole milk, warmed\n- 1/4 teaspoon freshly grated nutmeg\n- Pinch of salt\n\nFor assembly:\n- 12 dried lasagna noodles (no-boil noodles also work)\n- 2 cups (8 oz) shredded low-moisture mozzarella\n- 3/4 cup grated Parmesan\n- A handful of fresh basil leaves, torn\n\n## Steps",
+        "t require boiling, cook them in salted water according to the package and drain.6. Preheat the oven to 375\u00b0F. Lightly grease a 9x13-inch baking dish.\n7. Assemble in layers: a thin swipe of ragu on the bottom, then noodles, ragu, a drizzle of bechamel, a scatter of mozzarella and Parmesan. Repeat until you have four layers of noodles, finishing with bechamel and a generous cap of mozzarella and Parmesan on top.\n8. Cover with foil and bake for 30 minutes. Remove the foil and bake for another 15 minutes until the top is bubbly and deeply golden. Total bake time is 45 minutes.",
+        "tantly to build an emulsion. You want a dressing that coats the back of a spoon.6. Whisk in the grated Parmigiano. Taste and season with black pepper and a small pinch of salt (the anchovies and cheese carry a lot of salt on their own).\n7. Wash and thoroughly dry the romaine leaves. Wet leaves are the enemy of this salad \u2014 use a salad spinner, then pat dry with a clean towel.\n8. Pull the chilled bowl from the fridge. Add the romaine, drizzle about 3/4 of the dressing over the leaves, and toss gently with your hands until every leaf is coated.",
+        "ted Parmigiano-Reggiano\n- Freshly cracked black pepper\n- Fine sea salt, to tasteFor the croutons:\n- 2 cups cubed day-old sourdough bread (3/4-inch cubes)\n- 2 tablespoons olive oil\n- 1 clove garlic, smashed\n- Pinch of salt\n\nFor the salad:\n- 3 romaine hearts, separated into whole crisp leaves\n- 1/2 cup shaved Parmigiano-Reggiano, for finishing\n- A few twists of freshly cracked black pepper\n\n## Steps"
+      ],
+      "response": "The recipes that use Parmesan cheese are the \"Lasagna\" and the \"Salad\" (specifically, the \"Dressing\" and \"Salad\" steps).",
+      "reference": "Both the lasagna and the Caesar salad use Parmesan; lasagna uses grated Parmesan in the layers and Caesar uses Parmigiano-Reggiano in the dressing and as a finish.",
+      "faithfulness": NaN,
+      "answer_relevancy": 0.3892641314414627
+    },
+    {
+      "user_input": "which two recipes both take about an hour and thirty minutes total?",
+      "retrieved_contexts": [
+        " a shower of scallions, strips of nori, and a spoonful of chili crisp.\n\n## Notes- Broth simmer time: 1 hour.\n- Egg boil time: 6 minutes 30 seconds, followed by an ice-water shock.\n- Prep time: 20 minutes.\n- Total time: about 1 hour 30 minutes.\n- Serves 2.\n- Dashi vs chicken stock: chicken stock gives a rounder, meatier base. Dashi (kombu + bonito) gives a cleaner, more umami-forward broth that leans Japanese. Either works; pick by mood.\n- Miso is the anchor flavor, but it is also heat-sensitive. Always dissolve it in warm broth off the boil, and add it at the very end.",
+        "nutes before cutting. This is non-negotiable \u2014 the layers need to set.\n\n## Notes- Prep time: 30 minutes.\n- Bake time: 45 minutes at 375\u00b0F.\n- Rest time: 15 minutes.\n- Total time: about 1 hour 30 minutes.\n- Serves 6 to 8 people.\n- The assembled, unbaked lasagna keeps in the fridge for up to 24 hours. Add 10 minutes to the covered bake time if baking straight from the fridge.\n- Leftovers reheat beautifully at 350\u00b0F for 20 minutes, or in the microwave in 1-minute bursts.",
+        "inutes until the top is bubbly and deeply golden. Total bake time is 45 minutes.9. Let the lasagna rest on the counter for 15 minutes before cutting. This is non-negotiable \u2014 the layers need to set.\n\n## Notes",
+        "e sheet for 5 minutes, then transfer to a wire rack to finish cooling.\n\n## Notes- Prep time: 15 minutes.\n- Dough chill time: 30 minutes.\n- Bake time: 12 minutes at 375\u00b0F per sheet.\n- Total time: about 1 hour.\n- Yield: 24 cookies.\n- Store in an airtight container at room temperature for up to 4 days, or freeze the raw dough balls for up to 3 months.\n- For crispier cookies, flatten each dough ball slightly with your palm before baking.\n- For thicker cookies, skip the chill shortcut and refrigerate the dough overnight instead.",
+        "ng through the sauce. A cucumber raita is a nice cooling counterpoint.\n\n## Notes- Marinade time: 2 hours minimum, up to overnight.\n- Prep time: 20 minutes.\n- Cook time: 35 minutes.\n- Total time: about 3 hours including marination.\n- Serves 4.\n- Use boneless thighs, not breasts \u2014 thighs stay juicy during the quick sear.\n- Leftovers keep for 3 days in the fridge; the flavor deepens overnight.\n- For a dairy-free version, replace the yogurt with coconut yogurt and the cream with full-fat coconut milk. The profile shifts toward South Indian but stays delicious."
+      ],
+      "response": "Both the Broth and the Lasagna recipes take about 1 hour 30 minutes total.",
+      "reference": "The classic beef lasagna and miso ramen both list a total time of about 1 hour 30 minutes.",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.18140580831143552
+    },
+    {
+      "user_input": "is there a recipe that uses shrimp as the main protein?",
+      "retrieved_contexts": [
+        "eggs or skip the yolk entirely and use 1 tablespoon of mayonnaise as a stand-in.- Leftover dressing keeps for 2 days in the fridge in a sealed jar. Give it a vigorous shake before using.\n- For a main-course version, top with sliced grilled chicken or seared shrimp.\n",
+        "pper, and serve immediately. Pass any remaining dressing at the table.\n\n## Notes- Chill time: 30 minutes for the bowl.\n- Prep time: 20 minutes.\n- Total time: about 50 minutes.\n- Serves 4 as a starter or 2 as a main.\n- Anchovies are optional \u2014 the salad is still good without them, but they are what gives a classic Caesar its signature umami depth.\n- Raw egg yolk warning: if pregnant, immunocompromised, or serving to small children, use pasteurized eggs or skip the yolk entirely and use 1 tablespoon of mayonnaise as a stand-in.",
+        "# Miso Ramen\n\nA nourishing bowl with a rich, slightly sweet miso broth, springy noodles, pork belly, and a jammy soft-boiled egg. The broth does the heavy lifting \u2014 it is the only part that takes real time.\n\n## Ingredients",
+        "ome, without the tandoor. Serve with basmati rice and warm naan.\n\n## IngredientsFor the marinade:\n- 1.5 lb (680 g) boneless, skinless chicken thighs, cut into 1.5-inch chunks\n- 3/4 cup full-fat plain yogurt\n- 2 tablespoons lemon juice\n- 1 tablespoon grated fresh ginger\n- 4 cloves garlic, grated\n- 2 teaspoons ground cumin\n- 2 teaspoons sweet paprika\n- 2 teaspoons garam masala\n- 1 teaspoon ground turmeric\n- 1 teaspoon fine sea salt",
+        "sar is a properly cold bowl and dressing that clings, not pools.\n\n## IngredientsFor the dressing:\n- 2 anchovy fillets, packed in oil (optional but traditional \u2014 skip if you must)\n- 2 cloves garlic, grated to a paste\n- 1 large egg yolk\n- 1 tablespoon Dijon mustard\n- 2 tablespoons fresh lemon juice\n- 1 teaspoon Worcestershire sauce\n- 1/2 cup good olive oil\n- 1/3 cup finely grated Parmigiano-Reggiano\n- Freshly cracked black pepper\n- Fine sea salt, to taste"
+      ],
+      "response": "For a main-course version, top with sliced grilled chicken or seared shrimp.",
+      "reference": "This question is outside of my learning scope. None of the recipes use shrimp as the main protein, though the Caesar salad notes that shrimp can be added as a topping for a main-course version.",
+      "faithfulness": NaN,
+      "answer_relevancy": 0.27601478550921077
+    },
+    {
+      "user_input": "in the miso ramen, when should I add the miso paste relative to boiling?",
+      "retrieved_contexts": [
+        "e water. Once cool, peel and halve. The yolks should be jammy and bright orange.4. When the broth has simmered for an hour, whisk the white miso, red miso, soy sauce, mirin, sesame oil, and white pepper together in a small bowl with a ladle of hot broth until smooth. Stir this paste back into the pot. Do not let the broth boil after adding the miso \u2014 it mutes the flavor.\n5. Cook the ramen noodles in a separate pot of rapidly boiling water according to the package directions, usually 2 to 3 minutes for fresh noodles. Drain well.",
+        "# Miso Ramen\n\nA nourishing bowl with a rich, slightly sweet miso broth, springy noodles, pork belly, and a jammy soft-boiled egg. The broth does the heavy lifting \u2014 it is the only part that takes real time.\n\n## Ingredients",
+        "es the heavy lifting \u2014 it is the only part that takes real time.\n\n## IngredientsFor the broth:\n- 6 cups chicken stock (or substitute 6 cups dashi for a lighter, more oceanic version)\n- 3 tablespoons white miso paste\n- 1 tablespoon red miso paste\n- 2 tablespoons soy sauce\n- 1 tablespoon mirin\n- 1 teaspoon toasted sesame oil\n- 1 tablespoon grated fresh ginger\n- 3 cloves garlic, minced\n- 1 piece of kombu (4-inch square), optional\n- 1/2 teaspoon white pepper",
+        "to the package directions, usually 2 to 3 minutes for fresh noodles. Drain well.6. Warm two deep bowls with hot water, then dump the water. Divide the noodles between the two bowls. Arrange spinach, corn, and pork belly on top of the noodles.\n7. Ladle the hot miso broth over everything. The heat from the broth will wilt the spinach in place.\n8. Finish each bowl with half a soft-boiled egg, a shower of scallions, strips of nori, and a spoonful of chili crisp.\n\n## Notes",
+        " a shower of scallions, strips of nori, and a spoonful of chili crisp.\n\n## Notes- Broth simmer time: 1 hour.\n- Egg boil time: 6 minutes 30 seconds, followed by an ice-water shock.\n- Prep time: 20 minutes.\n- Total time: about 1 hour 30 minutes.\n- Serves 2.\n- Dashi vs chicken stock: chicken stock gives a rounder, meatier base. Dashi (kombu + bonito) gives a cleaner, more umami-forward broth that leans Japanese. Either works; pick by mood.\n- Miso is the anchor flavor, but it is also heat-sensitive. Always dissolve it in warm broth off the boil, and add it at the very end."
+      ],
+      "response": "Do not let the broth boil after adding the miso \u2014 it mutes the flavor. Add the miso paste when the broth has simmered for an hour, whisking it into a small bowl with a ladle of hot broth until smooth.",
+      "reference": "Always add the miso paste off the boil, dissolved in warm broth at the very end. Boiling the broth after adding miso mutes the flavor.",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.32199319094979845
+    }
+  ]
+}

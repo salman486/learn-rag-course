@@ -1,0 +1,1342 @@
+{
+  "anaphora": {
+    "naive": {
+      "per_question": [
+        {
+          "query": "at what temperature does the Maillard reaction kick in for steak crust?",
+          "expected_doc": "maillard-reaction",
+          "expected_keyword": "280",
+          "retrieved_ids": [
+            "maillard-reaction::000",
+            "maillard-reaction::009",
+            "maillard-reaction::004",
+            "maillard-reaction::008",
+            "maillard-reaction::005"
+          ],
+          "retrieved_doc_ids": [
+            "maillard-reaction",
+            "maillard-reaction",
+            "maillard-reaction",
+            "maillard-reaction",
+            "maillard-reaction"
+          ],
+          "first_rank": 1,
+          "doc_hit": true,
+          "mrr": 1.0,
+          "chunk_hit": true,
+          "latency_ms": 2717.4505830043927
+        },
+        {
+          "query": "what coats the oil droplets in mayonnaise so they don't merge back together?",
+          "expected_doc": "emulsification",
+          "expected_keyword": "lecithin",
+          "retrieved_ids": [
+            "emulsification::002",
+            "emulsification::003",
+            "emulsification::001",
+            "emulsification::000",
+            "emulsification::005"
+          ],
+          "retrieved_doc_ids": [
+            "emulsification",
+            "emulsification",
+            "emulsification",
+            "emulsification",
+            "emulsification"
+          ],
+          "first_rank": 1,
+          "doc_hit": true,
+          "mrr": 1.0,
+          "chunk_hit": true,
+          "latency_ms": 733.1723329843953
+        },
+        {
+          "query": "why does the bechamel sauce taste pasty if you skip the simmering step?",
+          "expected_doc": "bechamel-roux",
+          "expected_keyword": "raw-flour",
+          "retrieved_ids": [
+            "bechamel-roux::002",
+            "bechamel-roux::006",
+            "bechamel-roux::001",
+            "bechamel-roux::000",
+            "bechamel-roux::007"
+          ],
+          "retrieved_doc_ids": [
+            "bechamel-roux",
+            "bechamel-roux",
+            "bechamel-roux",
+            "bechamel-roux",
+            "bechamel-roux"
+          ],
+          "first_rank": 1,
+          "doc_hit": true,
+          "mrr": 1.0,
+          "chunk_hit": true,
+          "latency_ms": 987.2096250182949
+        },
+        {
+          "query": "why does cacio e pepe become creamy without using cream?",
+          "expected_doc": "pasta-water",
+          "expected_keyword": "starch",
+          "retrieved_ids": [
+            "pasta-water::006",
+            "emulsification::000",
+            "pasta-water::004",
+            "bechamel-roux::002",
+            "chicken-tikka-masala::000"
+          ],
+          "retrieved_doc_ids": [
+            "pasta-water",
+            "emulsification",
+            "pasta-water",
+            "bechamel-roux",
+            "chicken-tikka-masala"
+          ],
+          "first_rank": 1,
+          "doc_hit": true,
+          "mrr": 1.0,
+          "chunk_hit": true,
+          "latency_ms": 723.1770000071265
+        },
+        {
+          "query": "why does a steak refuse to brown when its surface is still wet?",
+          "expected_doc": "maillard-reaction",
+          "expected_keyword": "212",
+          "retrieved_ids": [
+            "maillard-reaction::004",
+            "maillard-reaction::009",
+            "maillard-reaction::007",
+            "emulsification::001",
+            "maillard-reaction::001"
+          ],
+          "retrieved_doc_ids": [
+            "maillard-reaction",
+            "maillard-reaction",
+            "maillard-reaction",
+            "emulsification",
+            "maillard-reaction"
+          ],
+          "first_rank": 1,
+          "doc_hit": true,
+          "mrr": 1.0,
+          "chunk_hit": true,
+          "latency_ms": 676.9682500162162
+        },
+        {
+          "query": "how should you rescue a sauce after the oil and water have separated?",
+          "expected_doc": "emulsification",
+          "expected_keyword": "fresh emulsifier",
+          "retrieved_ids": [
+            "emulsification::001",
+            "emulsification::000",
+            "emulsification::006",
+            "emulsification::004",
+            "pasta-water::005"
+          ],
+          "retrieved_doc_ids": [
+            "emulsification",
+            "emulsification",
+            "emulsification",
+            "emulsification",
+            "pasta-water"
+          ],
+          "first_rank": 1,
+          "doc_hit": true,
+          "mrr": 1.0,
+          "chunk_hit": true,
+          "latency_ms": 755.9640409890562
+        },
+        {
+          "query": "why does adding cold milk to hot roux cause a pebbly texture?",
+          "expected_doc": "bechamel-roux",
+          "expected_keyword": "seize",
+          "retrieved_ids": [
+            "bechamel-roux::004",
+            "bechamel-roux::008",
+            "bechamel-roux::003",
+            "bechamel-roux::000",
+            "maillard-reaction::005"
+          ],
+          "retrieved_doc_ids": [
+            "bechamel-roux",
+            "bechamel-roux",
+            "bechamel-roux",
+            "bechamel-roux",
+            "maillard-reaction"
+          ],
+          "first_rank": 1,
+          "doc_hit": true,
+          "mrr": 1.0,
+          "chunk_hit": true,
+          "latency_ms": 656.2122089671902
+        }
+      ],
+      "aggregate": {
+        "doc_hit_at_k": 1.0,
+        "mrr": 1.0,
+        "chunk_hit_at_k": 1.0,
+        "mean_latency_ms": 1035.7362915695246,
+        "n": 7
+      }
+    },
+    "contextual": {
+      "per_question": [
+        {
+          "query": "at what temperature does the Maillard reaction kick in for steak crust?",
+          "expected_doc": "maillard-reaction",
+          "expected_keyword": "280",
+          "retrieved_ids": [
+            "maillard-reaction::004",
+            "maillard-reaction::009",
+            "maillard-reaction::008",
+            "maillard-reaction::005",
+            "maillard-reaction::000"
+          ],
+          "retrieved_doc_ids": [
+            "maillard-reaction",
+            "maillard-reaction",
+            "maillard-reaction",
+            "maillard-reaction",
+            "maillard-reaction"
+          ],
+          "first_rank": 1,
+          "doc_hit": true,
+          "mrr": 1.0,
+          "chunk_hit": true,
+          "latency_ms": 561.1872079898603
+        },
+        {
+          "query": "what coats the oil droplets in mayonnaise so they don't merge back together?",
+          "expected_doc": "emulsification",
+          "expected_keyword": "lecithin",
+          "retrieved_ids": [
+            "emulsification::002",
+            "emulsification::003",
+            "emulsification::005",
+            "emulsification::001",
+            "emulsification::000"
+          ],
+          "retrieved_doc_ids": [
+            "emulsification",
+            "emulsification",
+            "emulsification",
+            "emulsification",
+            "emulsification"
+          ],
+          "first_rank": 1,
+          "doc_hit": true,
+          "mrr": 1.0,
+          "chunk_hit": true,
+          "latency_ms": 504.04779199743643
+        },
+        {
+          "query": "why does the bechamel sauce taste pasty if you skip the simmering step?",
+          "expected_doc": "bechamel-roux",
+          "expected_keyword": "raw-flour",
+          "retrieved_ids": [
+            "bechamel-roux::007",
+            "bechamel-roux::006",
+            "bechamel-roux::002",
+            "bechamel-roux::003",
+            "bechamel-roux::001"
+          ],
+          "retrieved_doc_ids": [
+            "bechamel-roux",
+            "bechamel-roux",
+            "bechamel-roux",
+            "bechamel-roux",
+            "bechamel-roux"
+          ],
+          "first_rank": 1,
+          "doc_hit": true,
+          "mrr": 1.0,
+          "chunk_hit": true,
+          "latency_ms": 643.5689160134643
+        },
+        {
+          "query": "why does cacio e pepe become creamy without using cream?",
+          "expected_doc": "pasta-water",
+          "expected_keyword": "starch",
+          "retrieved_ids": [
+            "pasta-water::006",
+            "emulsification::000",
+            "emulsification::003",
+            "pasta-water::008",
+            "maillard-reaction::007"
+          ],
+          "retrieved_doc_ids": [
+            "pasta-water",
+            "emulsification",
+            "emulsification",
+            "pasta-water",
+            "maillard-reaction"
+          ],
+          "first_rank": 1,
+          "doc_hit": true,
+          "mrr": 1.0,
+          "chunk_hit": true,
+          "latency_ms": 508.51912499638274
+        },
+        {
+          "query": "why does a steak refuse to brown when its surface is still wet?",
+          "expected_doc": "maillard-reaction",
+          "expected_keyword": "212",
+          "retrieved_ids": [
+            "maillard-reaction::004",
+            "maillard-reaction::009",
+            "maillard-reaction::000",
+            "emulsification::001",
+            "bechamel-roux::003"
+          ],
+          "retrieved_doc_ids": [
+            "maillard-reaction",
+            "maillard-reaction",
+            "maillard-reaction",
+            "emulsification",
+            "bechamel-roux"
+          ],
+          "first_rank": 1,
+          "doc_hit": true,
+          "mrr": 1.0,
+          "chunk_hit": true,
+          "latency_ms": 1338.7402499793097
+        },
+        {
+          "query": "how should you rescue a sauce after the oil and water have separated?",
+          "expected_doc": "emulsification",
+          "expected_keyword": "fresh emulsifier",
+          "retrieved_ids": [
+            "emulsification::001",
+            "emulsification::000",
+            "emulsification::004",
+            "pasta-water::005",
+            "pasta-water::007"
+          ],
+          "retrieved_doc_ids": [
+            "emulsification",
+            "emulsification",
+            "emulsification",
+            "pasta-water",
+            "pasta-water"
+          ],
+          "first_rank": 1,
+          "doc_hit": true,
+          "mrr": 1.0,
+          "chunk_hit": false,
+          "latency_ms": 602.3697089985944
+        },
+        {
+          "query": "why does adding cold milk to hot roux cause a pebbly texture?",
+          "expected_doc": "bechamel-roux",
+          "expected_keyword": "seize",
+          "retrieved_ids": [
+            "bechamel-roux::004",
+            "bechamel-roux::005",
+            "bechamel-roux::003",
+            "bechamel-roux::008",
+            "bechamel-roux::006"
+          ],
+          "retrieved_doc_ids": [
+            "bechamel-roux",
+            "bechamel-roux",
+            "bechamel-roux",
+            "bechamel-roux",
+            "bechamel-roux"
+          ],
+          "first_rank": 1,
+          "doc_hit": true,
+          "mrr": 1.0,
+          "chunk_hit": true,
+          "latency_ms": 562.5682919635437
+        }
+      ],
+      "aggregate": {
+        "doc_hit_at_k": 1.0,
+        "mrr": 1.0,
+        "chunk_hit_at_k": 0.8571428571428571,
+        "mean_latency_ms": 674.4287559912274,
+        "n": 7
+      }
+    },
+    "parent": {
+      "per_question": [
+        {
+          "query": "at what temperature does the Maillard reaction kick in for steak crust?",
+          "expected_doc": "maillard-reaction",
+          "expected_keyword": "280",
+          "retrieved_ids": [
+            "maillard-reaction::P000",
+            "maillard-reaction::P002",
+            "bechamel-roux::P001",
+            "maillard-reaction::P001",
+            "bechamel-roux::P002"
+          ],
+          "retrieved_doc_ids": [
+            "maillard-reaction",
+            "maillard-reaction",
+            "bechamel-roux",
+            "maillard-reaction",
+            "bechamel-roux"
+          ],
+          "first_rank": 1,
+          "doc_hit": true,
+          "mrr": 1.0,
+          "chunk_hit": true,
+          "latency_ms": 989.6455410053022
+        },
+        {
+          "query": "what coats the oil droplets in mayonnaise so they don't merge back together?",
+          "expected_doc": "emulsification",
+          "expected_keyword": "lecithin",
+          "retrieved_ids": [
+            "emulsification::P001",
+            "emulsification::P002",
+            "emulsification::P000",
+            "pasta-water::P000",
+            "bechamel-roux::P001"
+          ],
+          "retrieved_doc_ids": [
+            "emulsification",
+            "emulsification",
+            "emulsification",
+            "pasta-water",
+            "bechamel-roux"
+          ],
+          "first_rank": 1,
+          "doc_hit": true,
+          "mrr": 1.0,
+          "chunk_hit": true,
+          "latency_ms": 649.7189170331694
+        },
+        {
+          "query": "why does the bechamel sauce taste pasty if you skip the simmering step?",
+          "expected_doc": "bechamel-roux",
+          "expected_keyword": "raw-flour",
+          "retrieved_ids": [
+            "bechamel-roux::P001",
+            "bechamel-roux::P002",
+            "lasagna::P001",
+            "bechamel-roux::P000",
+            "pasta-water::P001"
+          ],
+          "retrieved_doc_ids": [
+            "bechamel-roux",
+            "bechamel-roux",
+            "lasagna",
+            "bechamel-roux",
+            "pasta-water"
+          ],
+          "first_rank": 1,
+          "doc_hit": true,
+          "mrr": 1.0,
+          "chunk_hit": true,
+          "latency_ms": 579.2562910355628
+        },
+        {
+          "query": "why does cacio e pepe become creamy without using cream?",
+          "expected_doc": "pasta-water",
+          "expected_keyword": "starch",
+          "retrieved_ids": [
+            "pasta-water::P001",
+            "emulsification::P001",
+            "bechamel-roux::P002",
+            "emulsification::P000",
+            "bechamel-roux::P001"
+          ],
+          "retrieved_doc_ids": [
+            "pasta-water",
+            "emulsification",
+            "bechamel-roux",
+            "emulsification",
+            "bechamel-roux"
+          ],
+          "first_rank": 1,
+          "doc_hit": true,
+          "mrr": 1.0,
+          "chunk_hit": true,
+          "latency_ms": 1215.892541978974
+        },
+        {
+          "query": "why does a steak refuse to brown when its surface is still wet?",
+          "expected_doc": "maillard-reaction",
+          "expected_keyword": "212",
+          "retrieved_ids": [
+            "maillard-reaction::P001",
+            "maillard-reaction::P002",
+            "emulsification::P001",
+            "maillard-reaction::P000",
+            "pasta-water::P001"
+          ],
+          "retrieved_doc_ids": [
+            "maillard-reaction",
+            "maillard-reaction",
+            "emulsification",
+            "maillard-reaction",
+            "pasta-water"
+          ],
+          "first_rank": 1,
+          "doc_hit": true,
+          "mrr": 1.0,
+          "chunk_hit": true,
+          "latency_ms": 1704.2590830242261
+        },
+        {
+          "query": "how should you rescue a sauce after the oil and water have separated?",
+          "expected_doc": "emulsification",
+          "expected_keyword": "fresh emulsifier",
+          "retrieved_ids": [
+            "emulsification::P002",
+            "emulsification::P001",
+            "pasta-water::P001",
+            "emulsification::P000",
+            "chicken-tikka-masala::P001"
+          ],
+          "retrieved_doc_ids": [
+            "emulsification",
+            "emulsification",
+            "pasta-water",
+            "emulsification",
+            "chicken-tikka-masala"
+          ],
+          "first_rank": 1,
+          "doc_hit": true,
+          "mrr": 1.0,
+          "chunk_hit": true,
+          "latency_ms": 555.8275419753045
+        },
+        {
+          "query": "why does adding cold milk to hot roux cause a pebbly texture?",
+          "expected_doc": "bechamel-roux",
+          "expected_keyword": "seize",
+          "retrieved_ids": [
+            "bechamel-roux::P001",
+            "bechamel-roux::P002",
+            "pasta-water::P001",
+            "emulsification::P001",
+            "lasagna::P001"
+          ],
+          "retrieved_doc_ids": [
+            "bechamel-roux",
+            "bechamel-roux",
+            "pasta-water",
+            "emulsification",
+            "lasagna"
+          ],
+          "first_rank": 1,
+          "doc_hit": true,
+          "mrr": 1.0,
+          "chunk_hit": true,
+          "latency_ms": 796.6490410035476
+        }
+      ],
+      "aggregate": {
+        "doc_hit_at_k": 1.0,
+        "mrr": 1.0,
+        "chunk_hit_at_k": 1.0,
+        "mean_latency_ms": 927.3212795794409,
+        "n": 7
+      }
+    },
+    "late": {
+      "per_question": [
+        {
+          "query": "at what temperature does the Maillard reaction kick in for steak crust?",
+          "expected_doc": "maillard-reaction",
+          "expected_keyword": "280",
+          "retrieved_ids": [
+            "maillard-reaction::003",
+            "maillard-reaction::002",
+            "maillard-reaction::004",
+            "maillard-reaction::009",
+            "maillard-reaction::005"
+          ],
+          "retrieved_doc_ids": [
+            "maillard-reaction",
+            "maillard-reaction",
+            "maillard-reaction",
+            "maillard-reaction",
+            "maillard-reaction"
+          ],
+          "first_rank": 1,
+          "doc_hit": true,
+          "mrr": 1.0,
+          "chunk_hit": true,
+          "latency_ms": 691.6555839707144
+        },
+        {
+          "query": "what coats the oil droplets in mayonnaise so they don't merge back together?",
+          "expected_doc": "emulsification",
+          "expected_keyword": "lecithin",
+          "retrieved_ids": [
+            "emulsification::002",
+            "emulsification::003",
+            "emulsification::004",
+            "emulsification::005",
+            "emulsification::001"
+          ],
+          "retrieved_doc_ids": [
+            "emulsification",
+            "emulsification",
+            "emulsification",
+            "emulsification",
+            "emulsification"
+          ],
+          "first_rank": 1,
+          "doc_hit": true,
+          "mrr": 1.0,
+          "chunk_hit": true,
+          "latency_ms": 688.7631249846891
+        },
+        {
+          "query": "why does the bechamel sauce taste pasty if you skip the simmering step?",
+          "expected_doc": "bechamel-roux",
+          "expected_keyword": "raw-flour",
+          "retrieved_ids": [
+            "bechamel-roux::007",
+            "bechamel-roux::008",
+            "bechamel-roux::006",
+            "bechamel-roux::002",
+            "bechamel-roux::009"
+          ],
+          "retrieved_doc_ids": [
+            "bechamel-roux",
+            "bechamel-roux",
+            "bechamel-roux",
+            "bechamel-roux",
+            "bechamel-roux"
+          ],
+          "first_rank": 1,
+          "doc_hit": true,
+          "mrr": 1.0,
+          "chunk_hit": true,
+          "latency_ms": 635.8139169751666
+        },
+        {
+          "query": "why does cacio e pepe become creamy without using cream?",
+          "expected_doc": "pasta-water",
+          "expected_keyword": "starch",
+          "retrieved_ids": [
+            "emulsification::003",
+            "emulsification::002",
+            "emulsification::007",
+            "pasta-water::006",
+            "emulsification::005"
+          ],
+          "retrieved_doc_ids": [
+            "emulsification",
+            "emulsification",
+            "emulsification",
+            "pasta-water",
+            "emulsification"
+          ],
+          "first_rank": 4,
+          "doc_hit": true,
+          "mrr": 0.25,
+          "chunk_hit": true,
+          "latency_ms": 622.0038749743253
+        },
+        {
+          "query": "why does a steak refuse to brown when its surface is still wet?",
+          "expected_doc": "maillard-reaction",
+          "expected_keyword": "212",
+          "retrieved_ids": [
+            "maillard-reaction::009",
+            "maillard-reaction::004",
+            "maillard-reaction::008",
+            "maillard-reaction::007",
+            "maillard-reaction::003"
+          ],
+          "retrieved_doc_ids": [
+            "maillard-reaction",
+            "maillard-reaction",
+            "maillard-reaction",
+            "maillard-reaction",
+            "maillard-reaction"
+          ],
+          "first_rank": 1,
+          "doc_hit": true,
+          "mrr": 1.0,
+          "chunk_hit": true,
+          "latency_ms": 516.8509159702808
+        },
+        {
+          "query": "how should you rescue a sauce after the oil and water have separated?",
+          "expected_doc": "emulsification",
+          "expected_keyword": "fresh emulsifier",
+          "retrieved_ids": [
+            "emulsification::006",
+            "emulsification::008",
+            "emulsification::005",
+            "emulsification::001",
+            "emulsification::004"
+          ],
+          "retrieved_doc_ids": [
+            "emulsification",
+            "emulsification",
+            "emulsification",
+            "emulsification",
+            "emulsification"
+          ],
+          "first_rank": 1,
+          "doc_hit": true,
+          "mrr": 1.0,
+          "chunk_hit": true,
+          "latency_ms": 715.3182500042021
+        },
+        {
+          "query": "why does adding cold milk to hot roux cause a pebbly texture?",
+          "expected_doc": "bechamel-roux",
+          "expected_keyword": "seize",
+          "retrieved_ids": [
+            "bechamel-roux::007",
+            "bechamel-roux::004",
+            "bechamel-roux::008",
+            "bechamel-roux::002",
+            "bechamel-roux::005"
+          ],
+          "retrieved_doc_ids": [
+            "bechamel-roux",
+            "bechamel-roux",
+            "bechamel-roux",
+            "bechamel-roux",
+            "bechamel-roux"
+          ],
+          "first_rank": 1,
+          "doc_hit": true,
+          "mrr": 1.0,
+          "chunk_hit": true,
+          "latency_ms": 775.3742079949006
+        }
+      ],
+      "aggregate": {
+        "doc_hit_at_k": 1.0,
+        "mrr": 0.8928571428571429,
+        "chunk_hit_at_k": 1.0,
+        "mean_latency_ms": 663.6828392677542,
+        "n": 7
+      }
+    }
+  },
+  "recipes": {
+    "naive": {
+      "per_question": [
+        {
+          "query": "how long should I wait before slicing the lasagna into portions?",
+          "expected_doc": "lasagna",
+          "expected_keyword": "15 minutes",
+          "retrieved_ids": [
+            "lasagna::007",
+            "lasagna::008",
+            "pasta-water::007",
+            "miso-ramen::006",
+            "emulsification::000"
+          ],
+          "retrieved_doc_ids": [
+            "lasagna",
+            "lasagna",
+            "pasta-water",
+            "miso-ramen",
+            "emulsification"
+          ],
+          "first_rank": 1,
+          "doc_hit": true,
+          "mrr": 1.0,
+          "chunk_hit": true,
+          "latency_ms": 630.4485839791596
+        },
+        {
+          "query": "out of all five recipes, which dish takes the longest from start to finish?",
+          "expected_doc": "chicken-tikka-masala",
+          "expected_keyword": "3 hours",
+          "retrieved_ids": [
+            "miso-ramen::006",
+            "lasagna::006",
+            "emulsification::000",
+            "lasagna::009",
+            "miso-ramen::003"
+          ],
+          "retrieved_doc_ids": [
+            "miso-ramen",
+            "lasagna",
+            "emulsification",
+            "lasagna",
+            "miso-ramen"
+          ],
+          "first_rank": null,
+          "doc_hit": false,
+          "mrr": 0.0,
+          "chunk_hit": false,
+          "latency_ms": 580.7032500160858
+        },
+        {
+          "query": "which recipe warns that one of its ingredients turns bitter if you let it boil?",
+          "expected_doc": "miso-ramen",
+          "expected_keyword": "bitter",
+          "retrieved_ids": [
+            "miso-ramen::003",
+            "bechamel-roux::006",
+            "bechamel-roux::009",
+            "bechamel-roux::003",
+            "bechamel-roux::008"
+          ],
+          "retrieved_doc_ids": [
+            "miso-ramen",
+            "bechamel-roux",
+            "bechamel-roux",
+            "bechamel-roux",
+            "bechamel-roux"
+          ],
+          "first_rank": 1,
+          "doc_hit": true,
+          "mrr": 1.0,
+          "chunk_hit": true,
+          "latency_ms": 660.4919580277056
+        },
+        {
+          "query": "which baked recipe does NOT use any garlic at all?",
+          "expected_doc": "chocolate-chip-cookies",
+          "expected_keyword": "chocolate chips",
+          "retrieved_ids": [
+            "caesar-salad::006",
+            "caesar-salad::002",
+            "emulsification::007",
+            "caesar-salad::003",
+            "caesar-salad::007"
+          ],
+          "retrieved_doc_ids": [
+            "caesar-salad",
+            "caesar-salad",
+            "emulsification",
+            "caesar-salad",
+            "caesar-salad"
+          ],
+          "first_rank": null,
+          "doc_hit": false,
+          "mrr": 0.0,
+          "chunk_hit": false,
+          "latency_ms": 592.6352079841308
+        },
+        {
+          "query": "which recipe has the longest single hands-off cooking step?",
+          "expected_doc": "miso-ramen",
+          "expected_keyword": "1 hour",
+          "retrieved_ids": [
+            "bechamel-roux::006",
+            "maillard-reaction::008",
+            "miso-ramen::008",
+            "lasagna::009",
+            "bechamel-roux::002"
+          ],
+          "retrieved_doc_ids": [
+            "bechamel-roux",
+            "maillard-reaction",
+            "miso-ramen",
+            "lasagna",
+            "bechamel-roux"
+          ],
+          "first_rank": 3,
+          "doc_hit": true,
+          "mrr": 0.3333333333333333,
+          "chunk_hit": false,
+          "latency_ms": 552.2315829875879
+        },
+        {
+          "query": "which recipe is the best fit for a vegetarian dinner?",
+          "expected_doc": "lasagna",
+          "expected_keyword": "vegetarian version",
+          "retrieved_ids": [
+            "lasagna::009",
+            "miso-ramen::002",
+            "pasta-water::001",
+            "miso-ramen::006",
+            "emulsification::007"
+          ],
+          "retrieved_doc_ids": [
+            "lasagna",
+            "miso-ramen",
+            "pasta-water",
+            "miso-ramen",
+            "emulsification"
+          ],
+          "first_rank": 1,
+          "doc_hit": true,
+          "mrr": 1.0,
+          "chunk_hit": true,
+          "latency_ms": 1002.2606249549426
+        }
+      ],
+      "aggregate": {
+        "doc_hit_at_k": 0.6666666666666666,
+        "mrr": 0.5555555555555556,
+        "chunk_hit_at_k": 0.5,
+        "mean_latency_ms": 669.7952013249354,
+        "n": 6
+      }
+    },
+    "contextual": {
+      "per_question": [
+        {
+          "query": "how long should I wait before slicing the lasagna into portions?",
+          "expected_doc": "lasagna",
+          "expected_keyword": "15 minutes",
+          "retrieved_ids": [
+            "lasagna::007",
+            "lasagna::008",
+            "pasta-water::007",
+            "lasagna::006",
+            "emulsification::001"
+          ],
+          "retrieved_doc_ids": [
+            "lasagna",
+            "lasagna",
+            "pasta-water",
+            "lasagna",
+            "emulsification"
+          ],
+          "first_rank": 1,
+          "doc_hit": true,
+          "mrr": 1.0,
+          "chunk_hit": true,
+          "latency_ms": 534.0640419744886
+        },
+        {
+          "query": "out of all five recipes, which dish takes the longest from start to finish?",
+          "expected_doc": "chicken-tikka-masala",
+          "expected_keyword": "3 hours",
+          "retrieved_ids": [
+            "miso-ramen::006",
+            "lasagna::008",
+            "emulsification::000",
+            "lasagna::007",
+            "miso-ramen::003"
+          ],
+          "retrieved_doc_ids": [
+            "miso-ramen",
+            "lasagna",
+            "emulsification",
+            "lasagna",
+            "miso-ramen"
+          ],
+          "first_rank": null,
+          "doc_hit": false,
+          "mrr": 0.0,
+          "chunk_hit": false,
+          "latency_ms": 520.2856250107288
+        },
+        {
+          "query": "which recipe warns that one of its ingredients turns bitter if you let it boil?",
+          "expected_doc": "miso-ramen",
+          "expected_keyword": "bitter",
+          "retrieved_ids": [
+            "bechamel-roux::007",
+            "miso-ramen::003",
+            "bechamel-roux::006",
+            "bechamel-roux::003",
+            "bechamel-roux::008"
+          ],
+          "retrieved_doc_ids": [
+            "bechamel-roux",
+            "miso-ramen",
+            "bechamel-roux",
+            "bechamel-roux",
+            "bechamel-roux"
+          ],
+          "first_rank": 2,
+          "doc_hit": true,
+          "mrr": 0.5,
+          "chunk_hit": true,
+          "latency_ms": 539.0091660083272
+        },
+        {
+          "query": "which baked recipe does NOT use any garlic at all?",
+          "expected_doc": "chocolate-chip-cookies",
+          "expected_keyword": "chocolate chips",
+          "retrieved_ids": [
+            "caesar-salad::000",
+            "lasagna::008",
+            "lasagna::009",
+            "lasagna::006",
+            "emulsification::007"
+          ],
+          "retrieved_doc_ids": [
+            "caesar-salad",
+            "lasagna",
+            "lasagna",
+            "lasagna",
+            "emulsification"
+          ],
+          "first_rank": null,
+          "doc_hit": false,
+          "mrr": 0.0,
+          "chunk_hit": false,
+          "latency_ms": 606.9734999909997
+        },
+        {
+          "query": "which recipe has the longest single hands-off cooking step?",
+          "expected_doc": "miso-ramen",
+          "expected_keyword": "1 hour",
+          "retrieved_ids": [
+            "bechamel-roux::006",
+            "lasagna::008",
+            "miso-ramen::008",
+            "lasagna::009",
+            "bechamel-roux::002"
+          ],
+          "retrieved_doc_ids": [
+            "bechamel-roux",
+            "lasagna",
+            "miso-ramen",
+            "lasagna",
+            "bechamel-roux"
+          ],
+          "first_rank": 3,
+          "doc_hit": true,
+          "mrr": 0.3333333333333333,
+          "chunk_hit": true,
+          "latency_ms": 572.0378340338357
+        },
+        {
+          "query": "which recipe is the best fit for a vegetarian dinner?",
+          "expected_doc": "lasagna",
+          "expected_keyword": "vegetarian version",
+          "retrieved_ids": [
+            "lasagna::009",
+            "lasagna::004",
+            "miso-ramen::006",
+            "emulsification::007",
+            "miso-ramen::008"
+          ],
+          "retrieved_doc_ids": [
+            "lasagna",
+            "lasagna",
+            "miso-ramen",
+            "emulsification",
+            "miso-ramen"
+          ],
+          "first_rank": 1,
+          "doc_hit": true,
+          "mrr": 1.0,
+          "chunk_hit": true,
+          "latency_ms": 606.1412079725415
+        }
+      ],
+      "aggregate": {
+        "doc_hit_at_k": 0.6666666666666666,
+        "mrr": 0.47222222222222215,
+        "chunk_hit_at_k": 0.6666666666666666,
+        "mean_latency_ms": 563.0852291651536,
+        "n": 6
+      }
+    },
+    "parent": {
+      "per_question": [
+        {
+          "query": "how long should I wait before slicing the lasagna into portions?",
+          "expected_doc": "lasagna",
+          "expected_keyword": "15 minutes",
+          "retrieved_ids": [
+            "lasagna::P002",
+            "miso-ramen::P001",
+            "lasagna::P001",
+            "chicken-tikka-masala::P002",
+            "bechamel-roux::P002"
+          ],
+          "retrieved_doc_ids": [
+            "lasagna",
+            "miso-ramen",
+            "lasagna",
+            "chicken-tikka-masala",
+            "bechamel-roux"
+          ],
+          "first_rank": 1,
+          "doc_hit": true,
+          "mrr": 1.0,
+          "chunk_hit": true,
+          "latency_ms": 554.2589170509018
+        },
+        {
+          "query": "out of all five recipes, which dish takes the longest from start to finish?",
+          "expected_doc": "chicken-tikka-masala",
+          "expected_keyword": "3 hours",
+          "retrieved_ids": [
+            "chicken-tikka-masala::P002",
+            "miso-ramen::P002",
+            "miso-ramen::P001",
+            "bechamel-roux::P000",
+            "lasagna::P002"
+          ],
+          "retrieved_doc_ids": [
+            "chicken-tikka-masala",
+            "miso-ramen",
+            "miso-ramen",
+            "bechamel-roux",
+            "lasagna"
+          ],
+          "first_rank": 1,
+          "doc_hit": true,
+          "mrr": 1.0,
+          "chunk_hit": true,
+          "latency_ms": 734.6087080077268
+        },
+        {
+          "query": "which recipe warns that one of its ingredients turns bitter if you let it boil?",
+          "expected_doc": "miso-ramen",
+          "expected_keyword": "bitter",
+          "retrieved_ids": [
+            "lasagna::P000",
+            "bechamel-roux::P002",
+            "chicken-tikka-masala::P001",
+            "chicken-tikka-masala::P000",
+            "miso-ramen::P001"
+          ],
+          "retrieved_doc_ids": [
+            "lasagna",
+            "bechamel-roux",
+            "chicken-tikka-masala",
+            "chicken-tikka-masala",
+            "miso-ramen"
+          ],
+          "first_rank": 5,
+          "doc_hit": true,
+          "mrr": 0.2,
+          "chunk_hit": true,
+          "latency_ms": 725.7542500155978
+        },
+        {
+          "query": "which baked recipe does NOT use any garlic at all?",
+          "expected_doc": "chocolate-chip-cookies",
+          "expected_keyword": "chocolate chips",
+          "retrieved_ids": [
+            "lasagna::P001",
+            "caesar-salad::P001",
+            "caesar-salad::P000",
+            "chicken-tikka-masala::P001",
+            "lasagna::P000"
+          ],
+          "retrieved_doc_ids": [
+            "lasagna",
+            "caesar-salad",
+            "caesar-salad",
+            "chicken-tikka-masala",
+            "lasagna"
+          ],
+          "first_rank": null,
+          "doc_hit": false,
+          "mrr": 0.0,
+          "chunk_hit": false,
+          "latency_ms": 863.0456249811687
+        },
+        {
+          "query": "which recipe has the longest single hands-off cooking step?",
+          "expected_doc": "miso-ramen",
+          "expected_keyword": "1 hour",
+          "retrieved_ids": [
+            "bechamel-roux::P000",
+            "lasagna::P002",
+            "lasagna::P001",
+            "chicken-tikka-masala::P001",
+            "miso-ramen::P001"
+          ],
+          "retrieved_doc_ids": [
+            "bechamel-roux",
+            "lasagna",
+            "lasagna",
+            "chicken-tikka-masala",
+            "miso-ramen"
+          ],
+          "first_rank": 5,
+          "doc_hit": true,
+          "mrr": 0.2,
+          "chunk_hit": true,
+          "latency_ms": 573.7422499805689
+        },
+        {
+          "query": "which recipe is the best fit for a vegetarian dinner?",
+          "expected_doc": "lasagna",
+          "expected_keyword": "vegetarian version",
+          "retrieved_ids": [
+            "caesar-salad::P002",
+            "lasagna::P002",
+            "miso-ramen::P002",
+            "miso-ramen::P001",
+            "miso-ramen::P000"
+          ],
+          "retrieved_doc_ids": [
+            "caesar-salad",
+            "lasagna",
+            "miso-ramen",
+            "miso-ramen",
+            "miso-ramen"
+          ],
+          "first_rank": 2,
+          "doc_hit": true,
+          "mrr": 0.5,
+          "chunk_hit": true,
+          "latency_ms": 675.8658750331961
+        }
+      ],
+      "aggregate": {
+        "doc_hit_at_k": 0.8333333333333334,
+        "mrr": 0.4833333333333334,
+        "chunk_hit_at_k": 0.8333333333333334,
+        "mean_latency_ms": 687.87927084486,
+        "n": 6
+      }
+    },
+    "late": {
+      "per_question": [
+        {
+          "query": "how long should I wait before slicing the lasagna into portions?",
+          "expected_doc": "lasagna",
+          "expected_keyword": "15 minutes",
+          "retrieved_ids": [
+            "lasagna::007",
+            "lasagna::008",
+            "lasagna::006",
+            "lasagna::009",
+            "lasagna::004"
+          ],
+          "retrieved_doc_ids": [
+            "lasagna",
+            "lasagna",
+            "lasagna",
+            "lasagna",
+            "lasagna"
+          ],
+          "first_rank": 1,
+          "doc_hit": true,
+          "mrr": 1.0,
+          "chunk_hit": true,
+          "latency_ms": 570.3027080162428
+        },
+        {
+          "query": "out of all five recipes, which dish takes the longest from start to finish?",
+          "expected_doc": "chicken-tikka-masala",
+          "expected_keyword": "3 hours",
+          "retrieved_ids": [
+            "lasagna::008",
+            "lasagna::007",
+            "miso-ramen::007",
+            "caesar-salad::007",
+            "lasagna::009"
+          ],
+          "retrieved_doc_ids": [
+            "lasagna",
+            "lasagna",
+            "miso-ramen",
+            "caesar-salad",
+            "lasagna"
+          ],
+          "first_rank": null,
+          "doc_hit": false,
+          "mrr": 0.0,
+          "chunk_hit": false,
+          "latency_ms": 559.5760829746723
+        },
+        {
+          "query": "which recipe warns that one of its ingredients turns bitter if you let it boil?",
+          "expected_doc": "miso-ramen",
+          "expected_keyword": "bitter",
+          "retrieved_ids": [
+            "emulsification::008",
+            "emulsification::007",
+            "emulsification::006",
+            "bechamel-roux::007",
+            "emulsification::005"
+          ],
+          "retrieved_doc_ids": [
+            "emulsification",
+            "emulsification",
+            "emulsification",
+            "bechamel-roux",
+            "emulsification"
+          ],
+          "first_rank": null,
+          "doc_hit": false,
+          "mrr": 0.0,
+          "chunk_hit": false,
+          "latency_ms": 534.3394579831511
+        },
+        {
+          "query": "which baked recipe does NOT use any garlic at all?",
+          "expected_doc": "chocolate-chip-cookies",
+          "expected_keyword": "chocolate chips",
+          "retrieved_ids": [
+            "lasagna::006",
+            "lasagna::003",
+            "lasagna::001",
+            "lasagna::004",
+            "lasagna::009"
+          ],
+          "retrieved_doc_ids": [
+            "lasagna",
+            "lasagna",
+            "lasagna",
+            "lasagna",
+            "lasagna"
+          ],
+          "first_rank": null,
+          "doc_hit": false,
+          "mrr": 0.0,
+          "chunk_hit": false,
+          "latency_ms": 778.4658749587834
+        },
+        {
+          "query": "which recipe has the longest single hands-off cooking step?",
+          "expected_doc": "miso-ramen",
+          "expected_keyword": "1 hour",
+          "retrieved_ids": [
+            "lasagna::008",
+            "lasagna::007",
+            "lasagna::005",
+            "lasagna::009",
+            "lasagna::004"
+          ],
+          "retrieved_doc_ids": [
+            "lasagna",
+            "lasagna",
+            "lasagna",
+            "lasagna",
+            "lasagna"
+          ],
+          "first_rank": null,
+          "doc_hit": false,
+          "mrr": 0.0,
+          "chunk_hit": true,
+          "latency_ms": 551.8515830044635
+        },
+        {
+          "query": "which recipe is the best fit for a vegetarian dinner?",
+          "expected_doc": "lasagna",
+          "expected_keyword": "vegetarian version",
+          "retrieved_ids": [
+            "miso-ramen::002",
+            "chicken-tikka-masala::000",
+            "miso-ramen::008",
+            "lasagna::009",
+            "miso-ramen::006"
+          ],
+          "retrieved_doc_ids": [
+            "miso-ramen",
+            "chicken-tikka-masala",
+            "miso-ramen",
+            "lasagna",
+            "miso-ramen"
+          ],
+          "first_rank": 4,
+          "doc_hit": true,
+          "mrr": 0.25,
+          "chunk_hit": true,
+          "latency_ms": 594.9861250119284
+        }
+      ],
+      "aggregate": {
+        "doc_hit_at_k": 0.3333333333333333,
+        "mrr": 0.20833333333333334,
+        "chunk_hit_at_k": 0.5,
+        "mean_latency_ms": 598.2536386582069,
+        "n": 6
+      }
+    }
+  }
+}

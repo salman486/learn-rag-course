@@ -1,0 +1,212 @@
+[
+  {
+    "id": "q01",
+    "question": "how long should I wait before slicing the lasagna into portions?",
+    "reference_answer": "You should let the lasagna rest on the counter for 15 minutes before cutting so the layers can set.",
+    "relevant_doc": "lasagna.md",
+    "category": "paraphrase"
+  },
+  {
+    "id": "q02",
+    "question": "out of all five recipes, which dish takes the longest from start to finish?",
+    "reference_answer": "Chicken tikka masala takes the longest, about 3 hours including marination time.",
+    "relevant_doc": "chicken-tikka-masala.md",
+    "category": "multi-recipe"
+  },
+  {
+    "id": "q03",
+    "question": "which recipe warns that one of its ingredients turns bitter if you let it boil?",
+    "reference_answer": "The miso ramen recipe warns that kombu turns bitter if it boils, so you keep it at a bare simmer.",
+    "relevant_doc": "miso-ramen.md",
+    "category": "subtle-detail"
+  },
+  {
+    "id": "q04",
+    "question": "which baked recipe does NOT use any garlic at all?",
+    "reference_answer": "Chocolate chip cookies are the only baked recipe that does not use garlic; they are a sweet baked good.",
+    "relevant_doc": "chocolate-chip-cookies.md",
+    "category": "negation"
+  },
+  {
+    "id": "q05",
+    "question": "which recipe has the longest single hands-off cooking step?",
+    "reference_answer": "Miso ramen has the longest single hands-off step: a one-hour gentle simmer of the broth.",
+    "relevant_doc": "miso-ramen.md",
+    "category": "cross-cutting"
+  },
+  {
+    "id": "q06",
+    "question": "which recipe is the best fit for a vegetarian dinner?",
+    "reference_answer": "The lasagna recipe explicitly offers a vegetarian version, swapping the beef for diced mushrooms.",
+    "relevant_doc": "lasagna.md",
+    "category": "implicit"
+  },
+  {
+    "id": "q07",
+    "question": "what temperature do I bake the chocolate chip cookies at?",
+    "reference_answer": "Bake the chocolate chip cookies at 375 degrees Fahrenheit.",
+    "relevant_doc": "chocolate-chip-cookies.md",
+    "category": "fact-lookup"
+  },
+  {
+    "id": "q08",
+    "question": "how long do the cookies bake for?",
+    "reference_answer": "The cookies bake for 12 minutes per sheet on the center rack.",
+    "relevant_doc": "chocolate-chip-cookies.md",
+    "category": "fact-lookup"
+  },
+  {
+    "id": "q09",
+    "question": "what oven temperature does the lasagna use?",
+    "reference_answer": "The lasagna bakes at 375 degrees Fahrenheit.",
+    "relevant_doc": "lasagna.md",
+    "category": "fact-lookup"
+  },
+  {
+    "id": "q10",
+    "question": "how long should the chicken tikka masala marinate at minimum?",
+    "reference_answer": "The chicken should marinate for at least 2 hours, though overnight is better.",
+    "relevant_doc": "chicken-tikka-masala.md",
+    "category": "fact-lookup"
+  },
+  {
+    "id": "q11",
+    "question": "how long do you boil the eggs for the miso ramen?",
+    "reference_answer": "Boil the eggs for exactly 6 minutes and 30 seconds, then shock them in ice water.",
+    "relevant_doc": "miso-ramen.md",
+    "category": "fact-lookup"
+  },
+  {
+    "id": "q12",
+    "question": "how long do you chill the cookie dough before baking?",
+    "reference_answer": "Chill the cookie dough in the refrigerator for 30 minutes before baking.",
+    "relevant_doc": "chocolate-chip-cookies.md",
+    "category": "fact-lookup"
+  },
+  {
+    "id": "q13",
+    "question": "what size baking dish do I need for the lasagna?",
+    "reference_answer": "Use a 9x13-inch baking dish for the lasagna.",
+    "relevant_doc": "lasagna.md",
+    "category": "fact-lookup"
+  },
+  {
+    "id": "q14",
+    "question": "how many cookies does the chocolate chip recipe yield?",
+    "reference_answer": "The recipe yields 24 cookies, scooped as 2-tablespoon balls.",
+    "relevant_doc": "chocolate-chip-cookies.md",
+    "category": "fact-lookup"
+  },
+  {
+    "id": "q15",
+    "question": "how long should I chill the salad bowl before serving Caesar salad?",
+    "reference_answer": "Chill the salad bowl for at least 30 minutes in the fridge before serving.",
+    "relevant_doc": "caesar-salad.md",
+    "category": "fact-lookup"
+  },
+  {
+    "id": "q16",
+    "question": "how many people does the lasagna serve?",
+    "reference_answer": "The lasagna serves 6 to 8 people.",
+    "relevant_doc": "lasagna.md",
+    "category": "fact-lookup"
+  },
+  {
+    "id": "q17",
+    "question": "which recipes use Parmesan cheese?",
+    "reference_answer": "Both the lasagna and the Caesar salad use Parmesan; lasagna uses grated Parmesan in the layers and Caesar uses Parmigiano-Reggiano in the dressing and as a finish.",
+    "relevant_doc": "caesar-salad.md",
+    "category": "multi-recipe"
+  },
+  {
+    "id": "q18",
+    "question": "which recipes call for ginger?",
+    "reference_answer": "Chicken tikka masala and miso ramen both use grated fresh ginger.",
+    "relevant_doc": "chicken-tikka-masala.md",
+    "category": "multi-recipe"
+  },
+  {
+    "id": "q19",
+    "question": "which two recipes both take about an hour and thirty minutes total?",
+    "reference_answer": "The classic beef lasagna and miso ramen both list a total time of about 1 hour 30 minutes.",
+    "relevant_doc": "lasagna.md",
+    "category": "multi-recipe"
+  },
+  {
+    "id": "q20",
+    "question": "which recipes use heavy cream or dairy as a finishing sauce element?",
+    "reference_answer": "Chicken tikka masala uses 1 cup of heavy cream stirred into the sauce, and the lasagna uses a bechamel made from butter, flour and whole milk.",
+    "relevant_doc": "chicken-tikka-masala.md",
+    "category": "multi-recipe"
+  },
+  {
+    "id": "q21",
+    "question": "across all the recipes, which one explicitly suggests a dairy-free swap?",
+    "reference_answer": "Chicken tikka masala explicitly suggests a dairy-free version using coconut yogurt and full-fat coconut milk.",
+    "relevant_doc": "chicken-tikka-masala.md",
+    "category": "multi-recipe"
+  },
+  {
+    "id": "q22",
+    "question": "which recipe does NOT involve any oven baking?",
+    "reference_answer": "Both the Caesar salad and the miso ramen avoid the oven entirely; the salad is assembled cold and the ramen is cooked on the stovetop.",
+    "relevant_doc": "caesar-salad.md",
+    "category": "negation"
+  },
+  {
+    "id": "q23",
+    "question": "is there a recipe that uses shrimp as the main protein?",
+    "reference_answer": "This question is outside of my learning scope. None of the recipes use shrimp as the main protein, though the Caesar salad notes that shrimp can be added as a topping for a main-course version.",
+    "relevant_doc": "caesar-salad.md",
+    "category": "abstention"
+  },
+  {
+    "id": "q24",
+    "question": "do any of the recipes call for saffron?",
+    "reference_answer": "This question is outside of my learning scope. None of the provided recipes call for saffron.",
+    "relevant_doc": "none",
+    "category": "abstention"
+  },
+  {
+    "id": "q25",
+    "question": "what would I serve as a vegetarian dinner from this corpus?",
+    "reference_answer": "The lasagna is the strongest fit because it explicitly offers a vegetarian version with mushrooms instead of beef. The Caesar salad without anchovies is a lighter vegetarian option.",
+    "relevant_doc": "lasagna.md",
+    "category": "implicit"
+  },
+  {
+    "id": "q26",
+    "question": "which recipe would a beginner cook find the fastest to finish?",
+    "reference_answer": "The Caesar salad is the fastest at about 50 minutes total, most of which is just chilling the bowl.",
+    "relevant_doc": "caesar-salad.md",
+    "category": "implicit"
+  },
+  {
+    "id": "q27",
+    "question": "which dish needs the most planning ahead?",
+    "reference_answer": "The chicken tikka masala needs the most planning ahead because the chicken must marinate for at least 2 hours, ideally overnight.",
+    "relevant_doc": "chicken-tikka-masala.md",
+    "category": "implicit"
+  },
+  {
+    "id": "q28",
+    "question": "what should I do if I have leftover Caesar dressing?",
+    "reference_answer": "Leftover Caesar dressing keeps for 2 days in the fridge in a sealed jar; shake it vigorously before using.",
+    "relevant_doc": "caesar-salad.md",
+    "category": "fact-lookup"
+  },
+  {
+    "id": "q29",
+    "question": "what kind of chicken cut should I use for tikka masala and why?",
+    "reference_answer": "Use boneless skinless chicken thighs because they stay juicy during the quick sear, unlike breasts.",
+    "relevant_doc": "chicken-tikka-masala.md",
+    "category": "fact-lookup"
+  },
+  {
+    "id": "q30",
+    "question": "in the miso ramen, when should I add the miso paste relative to boiling?",
+    "reference_answer": "Always add the miso paste off the boil, dissolved in warm broth at the very end. Boiling the broth after adding miso mutes the flavor.",
+    "relevant_doc": "miso-ramen.md",
+    "category": "subtle-detail"
+  }
+]

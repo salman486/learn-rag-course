@@ -1,0 +1,63 @@
+name: rag-eval-gate
+
+# CI gate for the lesson-10 user-1 RAG pipeline.
+# Runs the golden-set evaluation on every push + PR. Fails the build when:
+#   - faithfulness aggregate drops below 0.85, OR
+#   - faithfulness regresses >5% from the last passing run on main.
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'lesson-10/user-1/**'
+  pull_request:
+    branches: [ main ]
+    paths:
+      - 'lesson-10/user-1/**'
+
+jobs:
+  rag-eval:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: lesson-10/user-1
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Install deps
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Restore evals trend cache (last passing run)
+        uses: actions/cache@v4
+        with:
+          path: lesson-10/user-1/evals
+          key: rag-evals-${{ github.ref_name }}
+          restore-keys: |
+            rag-evals-main
+
+      - name: Run CI gate
+        env:
+          JINA_API_KEY: ${{ secrets.JINA_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+        run: |
+          python ci_eval.py \
+            --golden data/golden_set_5.json \
+            --evals-dir evals \
+            --floor 0.85 \
+            --tolerance 0.05
+
+      - name: Upload eval report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: eval-report-${{ github.run_number }}
+          path: lesson-10/user-1/evals/*.json

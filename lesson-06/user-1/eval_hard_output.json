@@ -1,0 +1,560 @@
+{
+  "dense": {
+    "per_question": [
+      {
+        "query": "how long should I wait before slicing the lasagna into portions?",
+        "expected": [
+          "lasagna"
+        ],
+        "retrieved_recipe_ids": [
+          "lasagna",
+          "lasagna",
+          "miso-ramen",
+          "lasagna",
+          "caesar-salad"
+        ],
+        "retrieved_chunk_ids": [
+          "lasagna::007",
+          "lasagna::008",
+          "miso-ramen::006",
+          "lasagna::006",
+          "caesar-salad::003"
+        ],
+        "difficulty": "paraphrase \u2014 recipe says 'rest for 15 minutes before cutting', query says 'wait before slicing into portions'. None of those substituted words appear together in the recipe.",
+        "keyword": "15 minutes",
+        "latency_ms": 1370.2460000058636,
+        "recall": 1.0,
+        "precision": 0.6,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "abstention": false,
+        "first_rank": 1
+      },
+      {
+        "query": "out of all five recipes, which dish takes the longest from start to finish?",
+        "expected": [
+          "chicken-tikka-masala"
+        ],
+        "retrieved_recipe_ids": [
+          "miso-ramen",
+          "lasagna",
+          "chicken-tikka-masala",
+          "lasagna",
+          "miso-ramen"
+        ],
+        "retrieved_chunk_ids": [
+          "miso-ramen::006",
+          "lasagna::009",
+          "chicken-tikka-masala::007",
+          "lasagna::008",
+          "miso-ramen::007"
+        ],
+        "difficulty": "multi-recipe ambiguity \u2014 miso-ramen and lasagna both list 'about 1 hour 30 minutes' total, tikka masala lists 'about 3 hours including marination'. Surface lexical overlap on 'long', 'time', 'total' is heavy across all three.",
+        "keyword": "3 hours",
+        "latency_ms": 1051.6424590023234,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 0.3333333333333333,
+        "chunk_hit": true,
+        "abstention": false,
+        "first_rank": 3
+      },
+      {
+        "query": "which recipe warns that one of its ingredients turns bitter if you let it boil?",
+        "expected": [
+          "miso-ramen"
+        ],
+        "retrieved_recipe_ids": [
+          "chicken-tikka-masala",
+          "miso-ramen",
+          "chicken-tikka-masala",
+          "chicken-tikka-masala",
+          "miso-ramen"
+        ],
+        "retrieved_chunk_ids": [
+          "chicken-tikka-masala::005",
+          "miso-ramen::003",
+          "chicken-tikka-masala::002",
+          "chicken-tikka-masala::008",
+          "miso-ramen::001"
+        ],
+        "difficulty": "subtle mid-chunk detail \u2014 the kombu warning ('never let kombu boil, it turns bitter') is buried inside the middle of step 1, not at chunk start. Query uses generic 'ingredient' instead of 'kombu', so dense cosine has nothing to grab onto except 'bitter'.",
+        "keyword": "bitter",
+        "latency_ms": 1044.3595410033595,
+        "recall": 1.0,
+        "precision": 0.4,
+        "mrr": 0.5,
+        "chunk_hit": true,
+        "abstention": false,
+        "first_rank": 2
+      },
+      {
+        "query": "which baked recipe does NOT use any garlic at all?",
+        "expected": [
+          "chocolate-chip-cookies"
+        ],
+        "retrieved_recipe_ids": [
+          "caesar-salad",
+          "caesar-salad",
+          "lasagna",
+          "lasagna",
+          "caesar-salad"
+        ],
+        "retrieved_chunk_ids": [
+          "caesar-salad::002",
+          "caesar-salad::003",
+          "lasagna::003",
+          "lasagna::006",
+          "caesar-salad::004"
+        ],
+        "difficulty": "negation polarity \u2014 bi-encoders famously fail on negation. The query embeds close to recipes that DO mention garlic (lasagna, tikka masala, caesar all do). The cookies are the only baked goods recipe without garlic \u2014 the cross-encoder can read 'NOT' jointly with the docs and demote the garlicky ones.",
+        "keyword": "chocolate chips",
+        "latency_ms": 933.5915409901645,
+        "recall": 0.0,
+        "precision": 0.0,
+        "mrr": 0.0,
+        "chunk_hit": false,
+        "abstention": false,
+        "first_rank": null
+      },
+      {
+        "query": "which recipe has the longest single hands-off cooking step?",
+        "expected": [
+          "miso-ramen"
+        ],
+        "retrieved_recipe_ids": [
+          "lasagna",
+          "miso-ramen",
+          "lasagna",
+          "lasagna",
+          "chicken-tikka-masala"
+        ],
+        "retrieved_chunk_ids": [
+          "lasagna::009",
+          "miso-ramen::006",
+          "lasagna::008",
+          "lasagna::005",
+          "chicken-tikka-masala::007"
+        ],
+        "difficulty": "cross-cutting comparison \u2014 needs to compare across recipes: ramen broth simmer (1 hr), tikka masala simmer (20 min), lasagna bake (45 min total, but 30 min covered + 15 uncovered as separate steps), cookies bake (12 min). Surface keywords 'long', 'cooking', 'step' match every recipe.",
+        "keyword": "1 hour",
+        "latency_ms": 1013.6522919929121,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 0.5,
+        "chunk_hit": true,
+        "abstention": false,
+        "first_rank": 2
+      },
+      {
+        "query": "which recipe is the best fit for a vegetarian dinner?",
+        "expected": [
+          "lasagna"
+        ],
+        "retrieved_recipe_ids": [
+          "lasagna",
+          "miso-ramen",
+          "miso-ramen",
+          "caesar-salad",
+          "miso-ramen"
+        ],
+        "retrieved_chunk_ids": [
+          "lasagna::009",
+          "miso-ramen::002",
+          "miso-ramen::006",
+          "caesar-salad::002",
+          "miso-ramen::008"
+        ],
+        "difficulty": "implicit/inferred \u2014 no recipe in the corpus is *originally* vegetarian. Lasagna explicitly notes 'For a vegetarian version, swap the beef for...mushrooms' which is the closest match. Caesar without anchovies is also possible. The reranker reading the full query+doc together can spot the explicit vegetarian-variant clause.",
+        "keyword": "vegetarian version",
+        "latency_ms": 1006.3054999918677,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "abstention": false,
+        "first_rank": 1
+      }
+    ],
+    "aggregate": {
+      "recall_at_k": 0.8333333333333334,
+      "precision_at_k": 0.26666666666666666,
+      "mrr": 0.5555555555555555,
+      "chunk_hit_at_k": 0.8333333333333334,
+      "mean_latency_ms": 1069.966222164415,
+      "scored_questions": 6
+    }
+  },
+  "hybrid": {
+    "per_question": [
+      {
+        "query": "how long should I wait before slicing the lasagna into portions?",
+        "expected": [
+          "lasagna"
+        ],
+        "retrieved_recipe_ids": [
+          "lasagna",
+          "lasagna",
+          "caesar-salad",
+          "lasagna",
+          "caesar-salad"
+        ],
+        "retrieved_chunk_ids": [
+          "lasagna::007",
+          "lasagna::008",
+          "caesar-salad::003",
+          "lasagna::002",
+          "caesar-salad::004"
+        ],
+        "difficulty": "paraphrase \u2014 recipe says 'rest for 15 minutes before cutting', query says 'wait before slicing into portions'. None of those substituted words appear together in the recipe.",
+        "keyword": "15 minutes",
+        "latency_ms": 1104.6981250110548,
+        "recall": 1.0,
+        "precision": 0.6,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "abstention": false,
+        "first_rank": 1
+      },
+      {
+        "query": "out of all five recipes, which dish takes the longest from start to finish?",
+        "expected": [
+          "chicken-tikka-masala"
+        ],
+        "retrieved_recipe_ids": [
+          "miso-ramen",
+          "lasagna",
+          "lasagna",
+          "lasagna",
+          "lasagna"
+        ],
+        "retrieved_chunk_ids": [
+          "miso-ramen::006",
+          "lasagna::006",
+          "lasagna::009",
+          "lasagna::005",
+          "lasagna::008"
+        ],
+        "difficulty": "multi-recipe ambiguity \u2014 miso-ramen and lasagna both list 'about 1 hour 30 minutes' total, tikka masala lists 'about 3 hours including marination'. Surface lexical overlap on 'long', 'time', 'total' is heavy across all three.",
+        "keyword": "3 hours",
+        "latency_ms": 963.0611670145299,
+        "recall": 0.0,
+        "precision": 0.0,
+        "mrr": 0.0,
+        "chunk_hit": false,
+        "abstention": false,
+        "first_rank": null
+      },
+      {
+        "query": "which recipe warns that one of its ingredients turns bitter if you let it boil?",
+        "expected": [
+          "miso-ramen"
+        ],
+        "retrieved_recipe_ids": [
+          "miso-ramen",
+          "miso-ramen",
+          "chicken-tikka-masala",
+          "miso-ramen",
+          "miso-ramen"
+        ],
+        "retrieved_chunk_ids": [
+          "miso-ramen::003",
+          "miso-ramen::007",
+          "chicken-tikka-masala::005",
+          "miso-ramen::005",
+          "miso-ramen::004"
+        ],
+        "difficulty": "subtle mid-chunk detail \u2014 the kombu warning ('never let kombu boil, it turns bitter') is buried inside the middle of step 1, not at chunk start. Query uses generic 'ingredient' instead of 'kombu', so dense cosine has nothing to grab onto except 'bitter'.",
+        "keyword": "bitter",
+        "latency_ms": 1068.9806659938768,
+        "recall": 1.0,
+        "precision": 0.8,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "abstention": false,
+        "first_rank": 1
+      },
+      {
+        "query": "which baked recipe does NOT use any garlic at all?",
+        "expected": [
+          "chocolate-chip-cookies"
+        ],
+        "retrieved_recipe_ids": [
+          "caesar-salad",
+          "caesar-salad",
+          "caesar-salad",
+          "chocolate-chip-cookies",
+          "lasagna"
+        ],
+        "retrieved_chunk_ids": [
+          "caesar-salad::006",
+          "caesar-salad::003",
+          "caesar-salad::001",
+          "chocolate-chip-cookies::001",
+          "lasagna::002"
+        ],
+        "difficulty": "negation polarity \u2014 bi-encoders famously fail on negation. The query embeds close to recipes that DO mention garlic (lasagna, tikka masala, caesar all do). The cookies are the only baked goods recipe without garlic \u2014 the cross-encoder can read 'NOT' jointly with the docs and demote the garlicky ones.",
+        "keyword": "chocolate chips",
+        "latency_ms": 1003.0672090069856,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 0.25,
+        "chunk_hit": true,
+        "abstention": false,
+        "first_rank": 4
+      },
+      {
+        "query": "which recipe has the longest single hands-off cooking step?",
+        "expected": [
+          "miso-ramen"
+        ],
+        "retrieved_recipe_ids": [
+          "miso-ramen",
+          "lasagna",
+          "caesar-salad",
+          "miso-ramen",
+          "miso-ramen"
+        ],
+        "retrieved_chunk_ids": [
+          "miso-ramen::006",
+          "lasagna::005",
+          "caesar-salad::003",
+          "miso-ramen::008",
+          "miso-ramen::007"
+        ],
+        "difficulty": "cross-cutting comparison \u2014 needs to compare across recipes: ramen broth simmer (1 hr), tikka masala simmer (20 min), lasagna bake (45 min total, but 30 min covered + 15 uncovered as separate steps), cookies bake (12 min). Surface keywords 'long', 'cooking', 'step' match every recipe.",
+        "keyword": "1 hour",
+        "latency_ms": 1251.3382909819484,
+        "recall": 1.0,
+        "precision": 0.6,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "abstention": false,
+        "first_rank": 1
+      },
+      {
+        "query": "which recipe is the best fit for a vegetarian dinner?",
+        "expected": [
+          "lasagna"
+        ],
+        "retrieved_recipe_ids": [
+          "lasagna",
+          "chicken-tikka-masala",
+          "chicken-tikka-masala",
+          "chicken-tikka-masala",
+          "miso-ramen"
+        ],
+        "retrieved_chunk_ids": [
+          "lasagna::009",
+          "chicken-tikka-masala::007",
+          "chicken-tikka-masala::006",
+          "chicken-tikka-masala::004",
+          "miso-ramen::003"
+        ],
+        "difficulty": "implicit/inferred \u2014 no recipe in the corpus is *originally* vegetarian. Lasagna explicitly notes 'For a vegetarian version, swap the beef for...mushrooms' which is the closest match. Caesar without anchovies is also possible. The reranker reading the full query+doc together can spot the explicit vegetarian-variant clause.",
+        "keyword": "vegetarian version",
+        "latency_ms": 948.4320830088109,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "abstention": false,
+        "first_rank": 1
+      }
+    ],
+    "aggregate": {
+      "recall_at_k": 0.8333333333333334,
+      "precision_at_k": 0.39999999999999997,
+      "mrr": 0.7083333333333334,
+      "chunk_hit_at_k": 0.8333333333333334,
+      "mean_latency_ms": 1056.596256836201,
+      "scored_questions": 6
+    }
+  },
+  "rerank": {
+    "per_question": [
+      {
+        "query": "how long should I wait before slicing the lasagna into portions?",
+        "expected": [
+          "lasagna"
+        ],
+        "retrieved_recipe_ids": [
+          "lasagna",
+          "lasagna",
+          "lasagna",
+          "lasagna",
+          "caesar-salad"
+        ],
+        "retrieved_chunk_ids": [
+          "lasagna::007",
+          "lasagna::008",
+          "lasagna::006",
+          "lasagna::004",
+          "caesar-salad::003"
+        ],
+        "difficulty": "paraphrase \u2014 recipe says 'rest for 15 minutes before cutting', query says 'wait before slicing into portions'. None of those substituted words appear together in the recipe.",
+        "keyword": "15 minutes",
+        "latency_ms": 2686.365624977043,
+        "recall": 1.0,
+        "precision": 0.8,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "abstention": false,
+        "first_rank": 1
+      },
+      {
+        "query": "out of all five recipes, which dish takes the longest from start to finish?",
+        "expected": [
+          "chicken-tikka-masala"
+        ],
+        "retrieved_recipe_ids": [
+          "miso-ramen",
+          "miso-ramen",
+          "chicken-tikka-masala",
+          "miso-ramen",
+          "lasagna"
+        ],
+        "retrieved_chunk_ids": [
+          "miso-ramen::001",
+          "miso-ramen::007",
+          "chicken-tikka-masala::007",
+          "miso-ramen::002",
+          "lasagna::005"
+        ],
+        "difficulty": "multi-recipe ambiguity \u2014 miso-ramen and lasagna both list 'about 1 hour 30 minutes' total, tikka masala lists 'about 3 hours including marination'. Surface lexical overlap on 'long', 'time', 'total' is heavy across all three.",
+        "keyword": "3 hours",
+        "latency_ms": 2274.964500014903,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 0.3333333333333333,
+        "chunk_hit": true,
+        "abstention": false,
+        "first_rank": 3
+      },
+      {
+        "query": "which recipe warns that one of its ingredients turns bitter if you let it boil?",
+        "expected": [
+          "miso-ramen"
+        ],
+        "retrieved_recipe_ids": [
+          "miso-ramen",
+          "miso-ramen",
+          "miso-ramen",
+          "caesar-salad",
+          "miso-ramen"
+        ],
+        "retrieved_chunk_ids": [
+          "miso-ramen::003",
+          "miso-ramen::005",
+          "miso-ramen::007",
+          "caesar-salad::007",
+          "miso-ramen::008"
+        ],
+        "difficulty": "subtle mid-chunk detail \u2014 the kombu warning ('never let kombu boil, it turns bitter') is buried inside the middle of step 1, not at chunk start. Query uses generic 'ingredient' instead of 'kombu', so dense cosine has nothing to grab onto except 'bitter'.",
+        "keyword": "bitter",
+        "latency_ms": 2752.061415987555,
+        "recall": 1.0,
+        "precision": 0.8,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "abstention": false,
+        "first_rank": 1
+      },
+      {
+        "query": "which baked recipe does NOT use any garlic at all?",
+        "expected": [
+          "chocolate-chip-cookies"
+        ],
+        "retrieved_recipe_ids": [
+          "caesar-salad",
+          "lasagna",
+          "caesar-salad",
+          "caesar-salad",
+          "caesar-salad"
+        ],
+        "retrieved_chunk_ids": [
+          "caesar-salad::003",
+          "lasagna::003",
+          "caesar-salad::002",
+          "caesar-salad::000",
+          "caesar-salad::004"
+        ],
+        "difficulty": "negation polarity \u2014 bi-encoders famously fail on negation. The query embeds close to recipes that DO mention garlic (lasagna, tikka masala, caesar all do). The cookies are the only baked goods recipe without garlic \u2014 the cross-encoder can read 'NOT' jointly with the docs and demote the garlicky ones.",
+        "keyword": "chocolate chips",
+        "latency_ms": 2136.4517920010258,
+        "recall": 0.0,
+        "precision": 0.0,
+        "mrr": 0.0,
+        "chunk_hit": false,
+        "abstention": false,
+        "first_rank": null
+      },
+      {
+        "query": "which recipe has the longest single hands-off cooking step?",
+        "expected": [
+          "miso-ramen"
+        ],
+        "retrieved_recipe_ids": [
+          "caesar-salad",
+          "lasagna",
+          "miso-ramen",
+          "chicken-tikka-masala",
+          "chicken-tikka-masala"
+        ],
+        "retrieved_chunk_ids": [
+          "caesar-salad::003",
+          "lasagna::003",
+          "miso-ramen::007",
+          "chicken-tikka-masala::005",
+          "chicken-tikka-masala::006"
+        ],
+        "difficulty": "cross-cutting comparison \u2014 needs to compare across recipes: ramen broth simmer (1 hr), tikka masala simmer (20 min), lasagna bake (45 min total, but 30 min covered + 15 uncovered as separate steps), cookies bake (12 min). Surface keywords 'long', 'cooking', 'step' match every recipe.",
+        "keyword": "1 hour",
+        "latency_ms": 2116.305999981705,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 0.3333333333333333,
+        "chunk_hit": true,
+        "abstention": false,
+        "first_rank": 3
+      },
+      {
+        "query": "which recipe is the best fit for a vegetarian dinner?",
+        "expected": [
+          "lasagna"
+        ],
+        "retrieved_recipe_ids": [
+          "lasagna",
+          "miso-ramen",
+          "lasagna",
+          "caesar-salad",
+          "chicken-tikka-masala"
+        ],
+        "retrieved_chunk_ids": [
+          "lasagna::009",
+          "miso-ramen::002",
+          "lasagna::003",
+          "caesar-salad::003",
+          "chicken-tikka-masala::006"
+        ],
+        "difficulty": "implicit/inferred \u2014 no recipe in the corpus is *originally* vegetarian. Lasagna explicitly notes 'For a vegetarian version, swap the beef for...mushrooms' which is the closest match. Caesar without anchovies is also possible. The reranker reading the full query+doc together can spot the explicit vegetarian-variant clause.",
+        "keyword": "vegetarian version",
+        "latency_ms": 2280.873374984367,
+        "recall": 1.0,
+        "precision": 0.4,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "abstention": false,
+        "first_rank": 1
+      }
+    ],
+    "aggregate": {
+      "recall_at_k": 0.8333333333333334,
+      "precision_at_k": 0.39999999999999997,
+      "mrr": 0.611111111111111,
+      "chunk_hit_at_k": 0.8333333333333334,
+      "mean_latency_ms": 2374.5037846577666,
+      "scored_questions": 6
+    }
+  }
+}

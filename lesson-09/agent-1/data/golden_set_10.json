@@ -1,0 +1,72 @@
+[
+  {
+    "id": "q01",
+    "question": "how long should I wait before slicing the lasagna into portions?",
+    "reference_answer": "You should let the lasagna rest on the counter for 15 minutes before cutting so the layers can set.",
+    "relevant_doc": "lasagna.md",
+    "category": "paraphrase"
+  },
+  {
+    "id": "q03",
+    "question": "which recipe warns that one of its ingredients turns bitter if you let it boil?",
+    "reference_answer": "The miso ramen recipe warns that kombu turns bitter if it boils, so you keep it at a bare simmer.",
+    "relevant_doc": "miso-ramen.md",
+    "category": "subtle-detail"
+  },
+  {
+    "id": "q04",
+    "question": "which baked recipe does NOT use any garlic at all?",
+    "reference_answer": "Chocolate chip cookies are the only baked recipe that does not use garlic; they are a sweet baked good.",
+    "relevant_doc": "chocolate-chip-cookies.md",
+    "category": "negation"
+  },
+  {
+    "id": "q05",
+    "question": "which recipe has the longest single hands-off cooking step?",
+    "reference_answer": "Miso ramen has the longest single hands-off step: a one-hour gentle simmer of the broth.",
+    "relevant_doc": "miso-ramen.md",
+    "category": "cross-cutting"
+  },
+  {
+    "id": "q06",
+    "question": "which recipe is the best fit for a vegetarian dinner?",
+    "reference_answer": "The lasagna recipe explicitly offers a vegetarian version, swapping the beef for diced mushrooms.",
+    "relevant_doc": "lasagna.md",
+    "category": "implicit"
+  },
+  {
+    "id": "q07",
+    "question": "what temperature do I bake the chocolate chip cookies at?",
+    "reference_answer": "Bake the chocolate chip cookies at 375 degrees Fahrenheit.",
+    "relevant_doc": "chocolate-chip-cookies.md",
+    "category": "fact-lookup"
+  },
+  {
+    "id": "q17",
+    "question": "which recipes use Parmesan cheese?",
+    "reference_answer": "Both the lasagna and the Caesar salad use Parmesan; lasagna uses grated Parmesan in the layers and Caesar uses Parmigiano-Reggiano in the dressing and as a finish.",
+    "relevant_doc": "caesar-salad.md",
+    "category": "multi-recipe"
+  },
+  {
+    "id": "q19",
+    "question": "which two recipes both take about an hour and thirty minutes total?",
+    "reference_answer": "The classic beef lasagna and miso ramen both list a total time of about 1 hour 30 minutes.",
+    "relevant_doc": "lasagna.md",
+    "category": "multi-recipe"
+  },
+  {
+    "id": "q23",
+    "question": "is there a recipe that uses shrimp as the main protein?",
+    "reference_answer": "This question is outside of my learning scope. None of the recipes use shrimp as the main protein, though the Caesar salad notes that shrimp can be added as a topping for a main-course version.",
+    "relevant_doc": "caesar-salad.md",
+    "category": "abstention"
+  },
+  {
+    "id": "q30",
+    "question": "in the miso ramen, when should I add the miso paste relative to boiling?",
+    "reference_answer": "Always add the miso paste off the boil, dissolved in warm broth at the very end. Boiling the broth after adding miso mutes the flavor.",
+    "relevant_doc": "miso-ramen.md",
+    "category": "subtle-detail"
+  }
+]

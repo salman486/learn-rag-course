@@ -1,0 +1,9 @@
+{
+  "mode": "baseline",
+  "aggregates": {
+    "faithfulness": 0.86,
+    "context_precision": 0.72
+  },
+  "per_query_runs": [],
+  "per_query_metrics": []
+}

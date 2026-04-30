@@ -1,0 +1,38 @@
+[
+  {
+    "question": "how long should I wait before slicing the lasagna into portions?",
+    "expected_doc": "lasagna.md",
+    "expected_keyword": "15 minutes",
+    "difficulty_reason": "paraphrase — recipe says 'rest for 15 minutes before cutting', query says 'wait before slicing into portions'. None of those substituted words appear together in the recipe."
+  },
+  {
+    "question": "out of all five recipes, which dish takes the longest from start to finish?",
+    "expected_doc": "chicken-tikka-masala.md",
+    "expected_keyword": "3 hours",
+    "difficulty_reason": "multi-recipe ambiguity — miso-ramen and lasagna both list 'about 1 hour 30 minutes' total, tikka masala lists 'about 3 hours including marination'. Surface lexical overlap on 'long', 'time', 'total' is heavy across all three."
+  },
+  {
+    "question": "which recipe warns that one of its ingredients turns bitter if you let it boil?",
+    "expected_doc": "miso-ramen.md",
+    "expected_keyword": "bitter",
+    "difficulty_reason": "subtle mid-chunk detail — the kombu warning ('never let kombu boil, it turns bitter') is buried inside the middle of step 1, not at chunk start. Query uses generic 'ingredient' instead of 'kombu', so dense cosine has nothing to grab onto except 'bitter'."
+  },
+  {
+    "question": "which baked recipe does NOT use any garlic at all?",
+    "expected_doc": "chocolate-chip-cookies.md",
+    "expected_keyword": "chocolate chips",
+    "difficulty_reason": "negation polarity — bi-encoders famously fail on negation. The query embeds close to recipes that DO mention garlic (lasagna, tikka masala, caesar all do). The cookies are the only baked goods recipe without garlic — the cross-encoder can read 'NOT' jointly with the docs and demote the garlicky ones."
+  },
+  {
+    "question": "which recipe has the longest single hands-off cooking step?",
+    "expected_doc": "miso-ramen.md",
+    "expected_keyword": "1 hour",
+    "difficulty_reason": "cross-cutting comparison — needs to compare across recipes: ramen broth simmer (1 hr), tikka masala simmer (20 min), lasagna bake (45 min total, but 30 min covered + 15 uncovered as separate steps), cookies bake (12 min). Surface keywords 'long', 'cooking', 'step' match every recipe."
+  },
+  {
+    "question": "which recipe is the best fit for a vegetarian dinner?",
+    "expected_doc": "lasagna.md",
+    "expected_keyword": "vegetarian version",
+    "difficulty_reason": "implicit/inferred — no recipe in the corpus is *originally* vegetarian. Lasagna explicitly notes 'For a vegetarian version, swap the beef for...mushrooms' which is the closest match. Caesar without anchovies is also possible. The reranker reading the full query+doc together can spot the explicit vegetarian-variant clause."
+  }
+]

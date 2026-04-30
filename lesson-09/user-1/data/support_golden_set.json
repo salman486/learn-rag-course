@@ -1,0 +1,212 @@
+[
+  {
+    "id": "q01",
+    "question": "what's happening when starter users get bounced between the login form and a blank screen after resetting their password?",
+    "reference_answer": "After resetting their password via email, the dashboard cycles between the login form and a blank page with no error shown. Cleared cookies and incognito do not help. It only affects web; the mobile app logs in fine.",
+    "relevant_doc": "ticket-01",
+    "category": "paraphrase"
+  },
+  {
+    "id": "q02",
+    "question": "tell me about the editor crashing back to the home screen on big PDF files",
+    "reference_answer": "Whenever a PDF larger than 20 MB is opened the editor drops the user back onto the home screen. Smaller documents work. Logs show ERR_4021 and a memory allocation failure right before the drop-off, reproduced on two separate machines.",
+    "relevant_doc": "ticket-03",
+    "category": "paraphrase"
+  },
+  {
+    "id": "q03",
+    "question": "what's the issue where mobile users with lots of followers can't open their profile?",
+    "reference_answer": "The iOS app closes without warning as soon as the user taps the profile tab, but only for accounts with more than 500 followers. The home feed loads fine and the Android build is unaffected.",
+    "relevant_doc": "ticket-07",
+    "category": "paraphrase"
+  },
+  {
+    "id": "q04",
+    "question": "describe the problem where authenticator codes only work on the second attempt",
+    "reference_answer": "Authenticator codes are marked invalid on the first submission but accepted on the second, identical attempt. Server clock is in sync with NTP, no VPN involved, and it is reported for both SMS and TOTP.",
+    "relevant_doc": "ticket-08",
+    "category": "paraphrase"
+  },
+  {
+    "id": "q05",
+    "question": "what's the deal with webhooks taking forever to fire even though the endpoint is healthy?",
+    "reference_answer": "Outgoing webhook calls sit in pending state for up to 15 minutes before firing even though the endpoint responds 200 OK to direct curl tests. The retry queue shows no failures, only delayed attempts.",
+    "relevant_doc": "ticket-09",
+    "category": "paraphrase"
+  },
+  {
+    "id": "q06",
+    "question": "what's that bug where dark mode is sticky on cold start but the accent colour goes back to default?",
+    "reference_answer": "On Android, the dark mode preference now persists across launches, but the chosen accent color reverts to the default blue on every cold start. Warm resumes retain it. The accent is stored under a different key the migration script never copied forward; iOS is not affected.",
+    "relevant_doc": "ticket-29",
+    "category": "paraphrase"
+  },
+  {
+    "id": "q07",
+    "question": "what error code is associated with the editor dropping users to the home screen on large PDFs?",
+    "reference_answer": "ERR_4021. The same error code also appears on the customer-onboarding form session loss in ticket-04.",
+    "relevant_doc": "ticket-03",
+    "category": "specific-lookup"
+  },
+  {
+    "id": "q08",
+    "question": "what tier and SKU is the Slack duplicate-notifications ticket on?",
+    "reference_answer": "Business tier on the ATLAS-7700 SKU, error code ERR_4420.",
+    "relevant_doc": "ticket-14",
+    "category": "specific-lookup"
+  },
+  {
+    "id": "q09",
+    "question": "what error code is returned when the truncated webhook payload bug fires?",
+    "reference_answer": "ERR_8820. Payloads larger than 4 KB are cut off at exactly that boundary because a new gateway in front of the webhook service is buffering with a stale limit from the old tier.",
+    "relevant_doc": "ticket-26",
+    "category": "specific-lookup"
+  },
+  {
+    "id": "q10",
+    "question": "which ticket is filed against ERR_5511 and what does it describe?",
+    "reference_answer": "Ticket-11 — an enterprise ATLAS-7700 unit on firmware 3.2 takes around 120 seconds to reach ready state on initial power-on, dropping serial commands during that window. Subsequent same-day power-ons complete in under 15 seconds.",
+    "relevant_doc": "ticket-11",
+    "category": "specific-lookup"
+  },
+  {
+    "id": "q11",
+    "question": "when was the macOS Sonoma installer freeze ticket filed and what status is it in?",
+    "reference_answer": "Filed on 2026-03-30, currently open. Starter tier, NIMBUS-4012 SKU, error code ERR_9301.",
+    "relevant_doc": "ticket-13",
+    "category": "specific-lookup"
+  },
+  {
+    "id": "q12",
+    "question": "what status is the enterprise SSO/Okta integration request currently in?",
+    "reference_answer": "Open. It's a feature request from an enterprise customer asking for SAML SSO with Okta plus SCIM provisioning, flagged as a sales-blocker for renewal.",
+    "relevant_doc": "ticket-31",
+    "category": "specific-lookup"
+  },
+  {
+    "id": "q13",
+    "question": "which billing ticket cites ERR_6620 and what does it describe?",
+    "reference_answer": "Ticket-10 — Enterprise tenants see a blank billing page with no network errors in the browser console. Switching back to Pro renders normally; the issue started after the billing service was migrated to the new pricing backend.",
+    "relevant_doc": "ticket-10",
+    "category": "specific-lookup"
+  },
+  {
+    "id": "q14",
+    "question": "what tier is the report PDF wrong-timezone ticket on, and what error code is logged?",
+    "reference_answer": "Business tier on NIMBUS-4012, error code ERR_3310. PDFs stamp events in UTC regardless of the workspace timezone setting; the in-app view shows the correct local time.",
+    "relevant_doc": "ticket-16",
+    "category": "specific-lookup"
+  },
+  {
+    "id": "q15",
+    "question": "what's the exact failure mode for the silently-failing enterprise renewal?",
+    "reference_answer": "Ticket-35 — an enterprise customer's annual renewal payment failed because the payment method on file expired. No alert was sent to the customer or the success team, and the tenant is in a grace-period state that nobody is aware of. Discovered when the customer hit an export quota.",
+    "relevant_doc": "ticket-35",
+    "category": "specific-lookup"
+  },
+  {
+    "id": "q16",
+    "question": "what is different between the analytics export dropping rows and the analytics export showing stale numbers?",
+    "reference_answer": "Ticket-02 reports the nightly CSV export silently dropping roughly 3 percent of rows after the 2026-04-10 deploy with no warnings. Ticket-23 is a different failure mode entirely: the same row count but stale values, because the export reads a replica lagging by roughly 18 hours since the replication topology changed.",
+    "relevant_doc": "ticket-02",
+    "category": "cross-cutting"
+  },
+  {
+    "id": "q17",
+    "question": "compare the two desktop-client post-update tickets — what makes them different?",
+    "reference_answer": "Ticket-05 is a splash-screen hang where the client never reaches the main window after auto-update, fixed only by reinstall. Ticket-24 is different: the client launches fully and reaches the dashboard, then bounces back to login within two seconds because the client sends the old session format while the server now requires the rotated one. Reinstall does not help on ticket-24.",
+    "relevant_doc": "ticket-05",
+    "category": "cross-cutting"
+  },
+  {
+    "id": "q18",
+    "question": "what's the difference between the editor PDF tickets — the one that drops to home and the one that just freezes?",
+    "reference_answer": "Ticket-03 drops the user back to the home screen on PDFs over 20 MB and logs ERR_4021 with a memory allocation failure. Ticket-21 is explicitly NOT the same issue: the editor freezes for 30 to 90 seconds on PDFs over 20 MB but the UI recovers on its own and no user is kicked out, with flat memory usage and a saturated text-extraction worker on a single CPU core (ERR_4099).",
+    "relevant_doc": "ticket-21",
+    "category": "cross-cutting"
+  },
+  {
+    "id": "q19",
+    "question": "compare the two MFA tickets — when does retry succeed vs. when does the second call fail?",
+    "reference_answer": "Ticket-08 is the retry-succeeds pattern: the first authenticator code is rejected but an identical second submission is accepted, for both SMS and TOTP. Ticket-25 is a different failure: the TOTP code is accepted on the first try and the user reaches the dashboard, but the very next authenticated API call returns 401 because the post-MFA token is scoped to the wrong tenant for accounts in multiple workspaces.",
+    "relevant_doc": "ticket-25",
+    "category": "cross-cutting"
+  },
+  {
+    "id": "q20",
+    "question": "what's different between the two webhook tickets — the pending-stuck one and the truncated-payload one?",
+    "reference_answer": "Ticket-09 has webhooks stuck in pending for up to 15 minutes before firing with the endpoint healthy under direct curl. Ticket-26 dispatches webhooks within SLA (no pending state at all) but truncates any payload over 4 KB at exactly that boundary because a new gateway buffers with a stale limit; downstream consumers receive invalid JSON.",
+    "relevant_doc": "ticket-26",
+    "category": "cross-cutting"
+  },
+  {
+    "id": "q21",
+    "question": "compare the version-5.4-upgrade tickets — does the app open or not?",
+    "reference_answer": "Ticket-17 says the application will not open after upgrading to 5.4 — the process appears in the task manager but no window is ever drawn, affecting roughly one in ten upgrades, fixed by rolling back to 5.3. Ticket-28 is a different failure: the client reaches the main window and the dashboard is fully interactive, but the first click into Settings hangs the UI thread for up to 40 seconds because of a synchronous feature-flags call. Rolling back hides the bug only because 5.3 fetched flags on startup.",
+    "relevant_doc": "ticket-28",
+    "category": "cross-cutting"
+  },
+  {
+    "id": "q22",
+    "question": "which ticket about a handheld scanner is NOT about a cold-boot timing issue?",
+    "reference_answer": "Ticket-27 is explicitly not the cold-boot issue. It says the scanner powers on in under five seconds and works fine for about fifteen minutes, then loses the bluetooth pairing once it sits idle on the dock because firmware 2.9 introduced a power-saving state the host driver does not reclaim. Ticket-15 is the cold-boot freeze in the warehouse.",
+    "relevant_doc": "ticket-27",
+    "category": "negation"
+  },
+  {
+    "id": "q23",
+    "question": "which verification-email ticket does NOT involve the link expiring before the user can click it?",
+    "reference_answer": "Ticket-30 is not the TTL-expiry case. The verification email arrives within seconds and the link is clicked within the five-minute window, but the target URL renders a blank page because a CDN rule strips the signed token query parameter before the edge worker can read it. Ticket-20 is the TTL-expiry case where the email arrives 10 to 12 minutes late.",
+    "relevant_doc": "ticket-30",
+    "category": "negation"
+  },
+  {
+    "id": "q24",
+    "question": "which admin-panel ticket does NOT involve the dashboard becoming unresponsive after long sessions?",
+    "reference_answer": "Ticket-22 is the admin-panel ticket that is not about unresponsiveness — records created through the admin panel show a success toast and HTTP 200 but never land in the database because the new idempotency middleware swallows the INSERT for retried request ids. Ticket-06 is the long-session unresponsiveness ticket with ERR_1180.",
+    "relevant_doc": "ticket-22",
+    "category": "negation"
+  },
+  {
+    "id": "q25",
+    "question": "is there a ticket about Salesforce CRM integration failures?",
+    "reference_answer": "This question is outside of my learning scope.",
+    "relevant_doc": "none",
+    "category": "abstention"
+  },
+  {
+    "id": "q26",
+    "question": "what's the recommended GPU model for self-hosted deployments?",
+    "reference_answer": "This question is outside of my learning scope.",
+    "relevant_doc": "none",
+    "category": "abstention"
+  },
+  {
+    "id": "q27",
+    "question": "do any tickets describe a data breach or security incident affecting customer credentials?",
+    "reference_answer": "This question is outside of my learning scope.",
+    "relevant_doc": "none",
+    "category": "abstention"
+  },
+  {
+    "id": "q28",
+    "question": "across the open tickets, which one is most likely a sales risk that needs prioritization?",
+    "reference_answer": "Ticket-31, the enterprise SSO/Okta + SCIM feature request, is explicitly flagged as a sales-blocker for renewal, making it the clearest sales risk among the open tickets.",
+    "relevant_doc": "ticket-31",
+    "category": "implicit"
+  },
+  {
+    "id": "q29",
+    "question": "looking at the billing-service migration, which tickets seem to have been caused by it?",
+    "reference_answer": "Ticket-10 (blank Enterprise billing page after the billing service was migrated to the new pricing backend) and ticket-33 (per-line invoice items showing USD instead of EUR for European business-tier customers, started after the billing service migration) both trace back to the billing service migration.",
+    "relevant_doc": "ticket-10",
+    "category": "implicit"
+  },
+  {
+    "id": "q30",
+    "question": "which open ticket has the highest revenue-loss risk from quietly going wrong without anyone noticing?",
+    "reference_answer": "Ticket-35 — the enterprise customer's annual renewal payment failed silently because the payment method expired, no alert was sent to either the customer or the success team, and the tenant sits in a grace-period state that nobody is aware of until an export quota is hit.",
+    "relevant_doc": "ticket-35",
+    "category": "implicit"
+  }
+]

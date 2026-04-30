@@ -1,0 +1,1204 @@
+{
+  "baseline": {
+    "per_question": [
+      {
+        "id": "Q1",
+        "query": "which ticket describes a login loop after a password reset?",
+        "expected_id": "ticket-01",
+        "expected_keyword": "password reset",
+        "depends_on_context": false,
+        "retrieved_ids": [
+          "ticket-01",
+          "ticket-25",
+          "ticket-24",
+          "ticket-04",
+          "ticket-18"
+        ],
+        "first_rank": 1,
+        "doc_hit": true,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "latency_ms": 1960.5098750325851
+      },
+      {
+        "id": "Q2",
+        "query": "nightly CSV export silently dropping rows",
+        "expected_id": "ticket-02",
+        "expected_keyword": "3 percent",
+        "depends_on_context": false,
+        "retrieved_ids": [
+          "ticket-02",
+          "ticket-23",
+          "ticket-22",
+          "ticket-35",
+          "ticket-03"
+        ],
+        "first_rank": 1,
+        "doc_hit": true,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "latency_ms": 1216.2706660456024
+      },
+      {
+        "id": "Q3",
+        "query": "PDF editor crashes when opening large attachments",
+        "expected_id": "ticket-03",
+        "expected_keyword": "20 MB",
+        "depends_on_context": false,
+        "retrieved_ids": [
+          "ticket-03",
+          "ticket-21",
+          "ticket-05",
+          "ticket-06",
+          "ticket-17"
+        ],
+        "first_rank": 1,
+        "doc_hit": true,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "latency_ms": 1457.5556669733487
+      },
+      {
+        "id": "Q4",
+        "query": "open enterprise issue where the admin panel quietly drops newly-created records",
+        "expected_id": "ticket-22",
+        "expected_keyword": "2026-04-18",
+        "depends_on_context": true,
+        "retrieved_ids": [
+          "ticket-22",
+          "ticket-02",
+          "ticket-35",
+          "ticket-23",
+          "ticket-06"
+        ],
+        "first_rank": 1,
+        "doc_hit": true,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "latency_ms": 1535.3657079976983
+      },
+      {
+        "id": "Q5",
+        "query": "starter-tier user can't install on macOS Sonoma",
+        "expected_id": "ticket-13",
+        "expected_keyword": "Sonoma",
+        "depends_on_context": true,
+        "retrieved_ids": [
+          "ticket-13",
+          "ticket-34",
+          "ticket-01",
+          "ticket-28",
+          "ticket-24"
+        ],
+        "first_rank": 1,
+        "doc_hit": true,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "latency_ms": 1032.0756660075858
+      },
+      {
+        "id": "Q6",
+        "query": "Slack integration posts duplicate notifications",
+        "expected_id": "ticket-14",
+        "expected_keyword": "Slack",
+        "depends_on_context": false,
+        "retrieved_ids": [
+          "ticket-14",
+          "ticket-08",
+          "ticket-04",
+          "ticket-06",
+          "ticket-22"
+        ],
+        "first_rank": 1,
+        "doc_hit": true,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "latency_ms": 1292.5320829963312
+      },
+      {
+        "id": "Q7",
+        "query": "two-factor authentication issue that has been resolved",
+        "expected_id": "ticket-08",
+        "expected_keyword": "Two-factor",
+        "depends_on_context": true,
+        "retrieved_ids": [
+          "ticket-08",
+          "ticket-25",
+          "ticket-30",
+          "ticket-04",
+          "ticket-01"
+        ],
+        "first_rank": 1,
+        "doc_hit": true,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "latency_ms": 1628.9617079892196
+      },
+      {
+        "id": "Q8",
+        "query": "API rate limit hitting accounts that aren't even active",
+        "expected_id": "ticket-18",
+        "expected_keyword": "rate limit",
+        "depends_on_context": false,
+        "retrieved_ids": [
+          "ticket-18",
+          "ticket-25",
+          "ticket-22",
+          "ticket-04",
+          "ticket-06"
+        ],
+        "first_rank": 1,
+        "doc_hit": true,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "latency_ms": 1991.5816249558702
+      },
+      {
+        "id": "Q9",
+        "query": "billing page shows blank for top-tier customers",
+        "expected_id": "ticket-10",
+        "expected_keyword": "Enterprise tenants",
+        "depends_on_context": false,
+        "retrieved_ids": [
+          "ticket-10",
+          "ticket-34",
+          "ticket-33",
+          "ticket-01",
+          "ticket-30"
+        ],
+        "first_rank": 1,
+        "doc_hit": true,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "latency_ms": 1149.44537502015
+      },
+      {
+        "id": "Q10",
+        "query": "ERR_4021",
+        "expected_id": "ticket-03",
+        "expected_keyword": "ERR_4021",
+        "depends_on_context": false,
+        "retrieved_ids": [
+          "ticket-04",
+          "ticket-03",
+          "ticket-06",
+          "ticket-08",
+          "ticket-05"
+        ],
+        "first_rank": 2,
+        "doc_hit": true,
+        "mrr": 0.5,
+        "chunk_hit": true,
+        "latency_ms": 1176.2484170030802
+      },
+      {
+        "id": "Q11",
+        "query": "ATLAS-7700 webhook integration",
+        "expected_id": "ticket-09",
+        "expected_keyword": "Webhook",
+        "depends_on_context": false,
+        "retrieved_ids": [
+          "ticket-11",
+          "ticket-14",
+          "ticket-09",
+          "ticket-26",
+          "ticket-06"
+        ],
+        "first_rank": 3,
+        "doc_hit": true,
+        "mrr": 0.3333333333333333,
+        "chunk_hit": true,
+        "latency_ms": 1128.362792020198
+      },
+      {
+        "id": "Q12",
+        "query": "PDF report download shows wrong time",
+        "expected_id": "ticket-16",
+        "expected_keyword": "timezone",
+        "depends_on_context": false,
+        "retrieved_ids": [
+          "ticket-16",
+          "ticket-21",
+          "ticket-03",
+          "ticket-23",
+          "ticket-33"
+        ],
+        "first_rank": 1,
+        "doc_hit": true,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "latency_ms": 946.685915987473
+      },
+      {
+        "id": "Q13",
+        "query": "dark mode preference doesn't stick across app restarts",
+        "expected_id": "ticket-19",
+        "expected_keyword": "Dark mode",
+        "depends_on_context": false,
+        "retrieved_ids": [
+          "ticket-19",
+          "ticket-29",
+          "ticket-06",
+          "ticket-28",
+          "ticket-24"
+        ],
+        "first_rank": 1,
+        "doc_hit": true,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "latency_ms": 1069.4677499704994
+      },
+      {
+        "id": "Q14",
+        "query": "feature request that is blocking an enterprise renewal",
+        "expected_id": "ticket-31",
+        "expected_keyword": "renewal",
+        "depends_on_context": true,
+        "retrieved_ids": [
+          "ticket-31",
+          "ticket-35",
+          "ticket-32",
+          "ticket-10",
+          "ticket-28"
+        ],
+        "first_rank": 1,
+        "doc_hit": true,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "latency_ms": 1166.429708013311
+      },
+      {
+        "id": "Q15",
+        "query": "wrong currency on invoice line items for European customers",
+        "expected_id": "ticket-33",
+        "expected_keyword": "EUR",
+        "depends_on_context": false,
+        "retrieved_ids": [
+          "ticket-33",
+          "ticket-16",
+          "ticket-34",
+          "ticket-04",
+          "ticket-35"
+        ],
+        "first_rank": 1,
+        "doc_hit": true,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "latency_ms": 863.1570000434294
+      },
+      {
+        "id": "Q16",
+        "query": "annual renewal payment failed silently",
+        "expected_id": "ticket-35",
+        "expected_keyword": "Annual renewal",
+        "depends_on_context": false,
+        "retrieved_ids": [
+          "ticket-35",
+          "ticket-22",
+          "ticket-02",
+          "ticket-23",
+          "ticket-10"
+        ],
+        "first_rank": 1,
+        "doc_hit": true,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "latency_ms": 2933.3269170019776
+      },
+      {
+        "id": "Q17",
+        "query": "warehouse handheld scanner freezes when powered on cold",
+        "expected_id": "ticket-15",
+        "expected_keyword": "cold boot",
+        "depends_on_context": false,
+        "retrieved_ids": [
+          "ticket-15",
+          "ticket-27",
+          "ticket-28",
+          "ticket-21",
+          "ticket-11"
+        ],
+        "first_rank": 1,
+        "doc_hit": true,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "latency_ms": 1200.1380000147037
+      },
+      {
+        "id": "Q18",
+        "query": "scanner loses bluetooth pairing after idle period",
+        "expected_id": "ticket-27",
+        "expected_keyword": "bluetooth",
+        "depends_on_context": false,
+        "retrieved_ids": [
+          "ticket-27",
+          "ticket-18",
+          "ticket-15",
+          "ticket-04",
+          "ticket-06"
+        ],
+        "first_rank": 1,
+        "doc_hit": true,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "latency_ms": 1071.5066670090891
+      },
+      {
+        "id": "Q19",
+        "query": "search index missing newly added documents",
+        "expected_id": "ticket-12",
+        "expected_keyword": "Search results",
+        "depends_on_context": false,
+        "retrieved_ids": [
+          "ticket-12",
+          "ticket-02",
+          "ticket-22",
+          "ticket-03",
+          "ticket-21"
+        ],
+        "first_rank": 1,
+        "doc_hit": true,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "latency_ms": 1156.3853329862468
+      },
+      {
+        "id": "Q20",
+        "query": "webhook delivers on time but payload is cut off",
+        "expected_id": "ticket-26",
+        "expected_keyword": "truncated",
+        "depends_on_context": false,
+        "retrieved_ids": [
+          "ticket-26",
+          "ticket-09",
+          "ticket-14",
+          "ticket-30",
+          "ticket-04"
+        ],
+        "first_rank": 1,
+        "doc_hit": true,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "latency_ms": 2054.98425004771
+      },
+      {
+        "id": "Q21",
+        "query": "version 5.4 client crashes after upgrade",
+        "expected_id": "ticket-17",
+        "expected_keyword": "5.4",
+        "depends_on_context": false,
+        "retrieved_ids": [
+          "ticket-17",
+          "ticket-28",
+          "ticket-05",
+          "ticket-24",
+          "ticket-22"
+        ],
+        "first_rank": 1,
+        "doc_hit": true,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "latency_ms": 1123.5287500312552
+      },
+      {
+        "id": "Q22",
+        "query": "5.4 client opens fine but freezes when user opens Settings",
+        "expected_id": "ticket-28",
+        "expected_keyword": "Settings",
+        "depends_on_context": false,
+        "retrieved_ids": [
+          "ticket-28",
+          "ticket-17",
+          "ticket-24",
+          "ticket-21",
+          "ticket-05"
+        ],
+        "first_rank": 1,
+        "doc_hit": true,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "latency_ms": 966.9424580060877
+      },
+      {
+        "id": "Q23",
+        "query": "starter customer reports filing chargebacks past the 30-day window",
+        "expected_id": "ticket-34",
+        "expected_keyword": "30-day",
+        "depends_on_context": false,
+        "retrieved_ids": [
+          "ticket-34",
+          "ticket-01",
+          "ticket-04",
+          "ticket-10",
+          "ticket-35"
+        ],
+        "first_rank": 1,
+        "doc_hit": true,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "latency_ms": 957.0784170064144
+      },
+      {
+        "id": "Q24",
+        "query": "two-factor codes work but the next API call gets rejected",
+        "expected_id": "ticket-25",
+        "expected_keyword": "API call",
+        "depends_on_context": false,
+        "retrieved_ids": [
+          "ticket-25",
+          "ticket-08",
+          "ticket-18",
+          "ticket-22",
+          "ticket-24"
+        ],
+        "first_rank": 1,
+        "doc_hit": true,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "latency_ms": 2126.5864999732003
+      },
+      {
+        "id": "Q25",
+        "query": "ongoing enterprise issue where webhook deliveries are stuck",
+        "expected_id": "ticket-09",
+        "expected_keyword": "stuck in pending",
+        "depends_on_context": true,
+        "retrieved_ids": [
+          "ticket-09",
+          "ticket-26",
+          "ticket-14",
+          "ticket-28",
+          "ticket-04"
+        ],
+        "first_rank": 1,
+        "doc_hit": true,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "latency_ms": 1063.8742920127697
+      },
+      {
+        "id": "Q26",
+        "query": "email verification flow fails because the link returns a blank page",
+        "expected_id": "ticket-30",
+        "expected_keyword": "blank page",
+        "depends_on_context": false,
+        "retrieved_ids": [
+          "ticket-30",
+          "ticket-20",
+          "ticket-01",
+          "ticket-10",
+          "ticket-04"
+        ],
+        "first_rank": 1,
+        "doc_hit": true,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "latency_ms": 1060.5894589680247
+      },
+      {
+        "id": "Q27",
+        "query": "email verification link expires before the email even arrives",
+        "expected_id": "ticket-20",
+        "expected_keyword": "expire",
+        "depends_on_context": false,
+        "retrieved_ids": [
+          "ticket-20",
+          "ticket-30",
+          "ticket-08",
+          "ticket-04",
+          "ticket-35"
+        ],
+        "first_rank": 1,
+        "doc_hit": true,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "latency_ms": 1312.5755410292186
+      },
+      {
+        "id": "Q28",
+        "query": "pending billing issue waiting on engineering investigation",
+        "expected_id": "ticket-23",
+        "expected_keyword": "stale",
+        "depends_on_context": true,
+        "retrieved_ids": [
+          "ticket-10",
+          "ticket-34",
+          "ticket-09",
+          "ticket-33",
+          "ticket-35"
+        ],
+        "first_rank": null,
+        "doc_hit": false,
+        "mrr": 0.0,
+        "chunk_hit": false,
+        "latency_ms": 2300.9111669962294
+      },
+      {
+        "id": "Q29",
+        "query": "duplicate notifications arriving in messaging integration",
+        "expected_id": "ticket-14",
+        "expected_keyword": "duplicate",
+        "depends_on_context": false,
+        "retrieved_ids": [
+          "ticket-14",
+          "ticket-08",
+          "ticket-25",
+          "ticket-09",
+          "ticket-22"
+        ],
+        "first_rank": 1,
+        "doc_hit": true,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "latency_ms": 966.2875829963014
+      },
+      {
+        "id": "Q30",
+        "query": "PHOENIX-X1 hardware product issue affecting enterprise customers",
+        "expected_id": "ticket-15",
+        "expected_keyword": "scanner",
+        "depends_on_context": true,
+        "retrieved_ids": [
+          "ticket-06",
+          "ticket-04",
+          "ticket-24",
+          "ticket-10",
+          "ticket-28"
+        ],
+        "first_rank": null,
+        "doc_hit": false,
+        "mrr": 0.0,
+        "chunk_hit": false,
+        "latency_ms": 2058.0997919896618
+      }
+    ],
+    "aggregate": {
+      "doc_hit_at_k": 0.9333333333333333,
+      "mrr": 0.8944444444444445,
+      "chunk_hit_at_k": 0.9333333333333333,
+      "failure_rate": 0.06666666666666665,
+      "mean_latency_ms": 1398.915502737509,
+      "n": 30
+    }
+  },
+  "contextual": {
+    "per_question": [
+      {
+        "id": "Q1",
+        "query": "which ticket describes a login loop after a password reset?",
+        "expected_id": "ticket-01",
+        "expected_keyword": "password reset",
+        "depends_on_context": false,
+        "retrieved_ids": [
+          "ticket-01",
+          "ticket-25",
+          "ticket-04",
+          "ticket-24",
+          "ticket-18"
+        ],
+        "first_rank": 1,
+        "doc_hit": true,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "latency_ms": 994.6237500407733
+      },
+      {
+        "id": "Q2",
+        "query": "nightly CSV export silently dropping rows",
+        "expected_id": "ticket-02",
+        "expected_keyword": "3 percent",
+        "depends_on_context": false,
+        "retrieved_ids": [
+          "ticket-02",
+          "ticket-23",
+          "ticket-22",
+          "ticket-35",
+          "ticket-03"
+        ],
+        "first_rank": 1,
+        "doc_hit": true,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "latency_ms": 907.2416250128299
+      },
+      {
+        "id": "Q3",
+        "query": "PDF editor crashes when opening large attachments",
+        "expected_id": "ticket-03",
+        "expected_keyword": "20 MB",
+        "depends_on_context": false,
+        "retrieved_ids": [
+          "ticket-03",
+          "ticket-21",
+          "ticket-05",
+          "ticket-06",
+          "ticket-17"
+        ],
+        "first_rank": 1,
+        "doc_hit": true,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "latency_ms": 1039.0912919538096
+      },
+      {
+        "id": "Q4",
+        "query": "open enterprise issue where the admin panel quietly drops newly-created records",
+        "expected_id": "ticket-22",
+        "expected_keyword": "2026-04-18",
+        "depends_on_context": true,
+        "retrieved_ids": [
+          "ticket-22",
+          "ticket-02",
+          "ticket-35",
+          "ticket-21",
+          "ticket-23"
+        ],
+        "first_rank": 1,
+        "doc_hit": true,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "latency_ms": 1062.1555830002762
+      },
+      {
+        "id": "Q5",
+        "query": "starter-tier user can't install on macOS Sonoma",
+        "expected_id": "ticket-13",
+        "expected_keyword": "Sonoma",
+        "depends_on_context": true,
+        "retrieved_ids": [
+          "ticket-13",
+          "ticket-17",
+          "ticket-01",
+          "ticket-28",
+          "ticket-34"
+        ],
+        "first_rank": 1,
+        "doc_hit": true,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "latency_ms": 960.272416996304
+      },
+      {
+        "id": "Q6",
+        "query": "Slack integration posts duplicate notifications",
+        "expected_id": "ticket-14",
+        "expected_keyword": "Slack",
+        "depends_on_context": false,
+        "retrieved_ids": [
+          "ticket-14",
+          "ticket-08",
+          "ticket-04",
+          "ticket-06",
+          "ticket-05"
+        ],
+        "first_rank": 1,
+        "doc_hit": true,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "latency_ms": 961.492249974981
+      },
+      {
+        "id": "Q7",
+        "query": "two-factor authentication issue that has been resolved",
+        "expected_id": "ticket-08",
+        "expected_keyword": "Two-factor",
+        "depends_on_context": true,
+        "retrieved_ids": [
+          "ticket-08",
+          "ticket-25",
+          "ticket-30",
+          "ticket-04",
+          "ticket-20"
+        ],
+        "first_rank": 1,
+        "doc_hit": true,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "latency_ms": 1224.7712920070626
+      },
+      {
+        "id": "Q8",
+        "query": "API rate limit hitting accounts that aren't even active",
+        "expected_id": "ticket-18",
+        "expected_keyword": "rate limit",
+        "depends_on_context": false,
+        "retrieved_ids": [
+          "ticket-18",
+          "ticket-25",
+          "ticket-22",
+          "ticket-07",
+          "ticket-04"
+        ],
+        "first_rank": 1,
+        "doc_hit": true,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "latency_ms": 1095.1655840035528
+      },
+      {
+        "id": "Q9",
+        "query": "billing page shows blank for top-tier customers",
+        "expected_id": "ticket-10",
+        "expected_keyword": "Enterprise tenants",
+        "depends_on_context": false,
+        "retrieved_ids": [
+          "ticket-10",
+          "ticket-30",
+          "ticket-34",
+          "ticket-33",
+          "ticket-01"
+        ],
+        "first_rank": 1,
+        "doc_hit": true,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "latency_ms": 965.4286250006407
+      },
+      {
+        "id": "Q10",
+        "query": "ERR_4021",
+        "expected_id": "ticket-03",
+        "expected_keyword": "ERR_4021",
+        "depends_on_context": false,
+        "retrieved_ids": [
+          "ticket-04",
+          "ticket-03",
+          "ticket-06",
+          "ticket-08",
+          "ticket-01"
+        ],
+        "first_rank": 2,
+        "doc_hit": true,
+        "mrr": 0.5,
+        "chunk_hit": true,
+        "latency_ms": 2105.6600000010803
+      },
+      {
+        "id": "Q11",
+        "query": "ATLAS-7700 webhook integration",
+        "expected_id": "ticket-09",
+        "expected_keyword": "Webhook",
+        "depends_on_context": false,
+        "retrieved_ids": [
+          "ticket-14",
+          "ticket-09",
+          "ticket-26",
+          "ticket-11",
+          "ticket-22"
+        ],
+        "first_rank": 2,
+        "doc_hit": true,
+        "mrr": 0.5,
+        "chunk_hit": true,
+        "latency_ms": 1060.7662500115111
+      },
+      {
+        "id": "Q12",
+        "query": "PDF report download shows wrong time",
+        "expected_id": "ticket-16",
+        "expected_keyword": "timezone",
+        "depends_on_context": false,
+        "retrieved_ids": [
+          "ticket-16",
+          "ticket-21",
+          "ticket-03",
+          "ticket-23",
+          "ticket-33"
+        ],
+        "first_rank": 1,
+        "doc_hit": true,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "latency_ms": 1094.0031250356697
+      },
+      {
+        "id": "Q13",
+        "query": "dark mode preference doesn't stick across app restarts",
+        "expected_id": "ticket-19",
+        "expected_keyword": "Dark mode",
+        "depends_on_context": false,
+        "retrieved_ids": [
+          "ticket-19",
+          "ticket-29",
+          "ticket-28",
+          "ticket-06",
+          "ticket-07"
+        ],
+        "first_rank": 1,
+        "doc_hit": true,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "latency_ms": 1217.5835840171203
+      },
+      {
+        "id": "Q14",
+        "query": "feature request that is blocking an enterprise renewal",
+        "expected_id": "ticket-31",
+        "expected_keyword": "renewal",
+        "depends_on_context": true,
+        "retrieved_ids": [
+          "ticket-31",
+          "ticket-35",
+          "ticket-32",
+          "ticket-04",
+          "ticket-22"
+        ],
+        "first_rank": 1,
+        "doc_hit": true,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "latency_ms": 1084.0877500013448
+      },
+      {
+        "id": "Q15",
+        "query": "wrong currency on invoice line items for European customers",
+        "expected_id": "ticket-33",
+        "expected_keyword": "EUR",
+        "depends_on_context": false,
+        "retrieved_ids": [
+          "ticket-33",
+          "ticket-16",
+          "ticket-25",
+          "ticket-34",
+          "ticket-10"
+        ],
+        "first_rank": 1,
+        "doc_hit": true,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "latency_ms": 906.6117500187829
+      },
+      {
+        "id": "Q16",
+        "query": "annual renewal payment failed silently",
+        "expected_id": "ticket-35",
+        "expected_keyword": "Annual renewal",
+        "depends_on_context": false,
+        "retrieved_ids": [
+          "ticket-35",
+          "ticket-22",
+          "ticket-23",
+          "ticket-02",
+          "ticket-04"
+        ],
+        "first_rank": 1,
+        "doc_hit": true,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "latency_ms": 1284.5685409847647
+      },
+      {
+        "id": "Q17",
+        "query": "warehouse handheld scanner freezes when powered on cold",
+        "expected_id": "ticket-15",
+        "expected_keyword": "cold boot",
+        "depends_on_context": false,
+        "retrieved_ids": [
+          "ticket-15",
+          "ticket-27",
+          "ticket-28",
+          "ticket-21",
+          "ticket-29"
+        ],
+        "first_rank": 1,
+        "doc_hit": true,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "latency_ms": 1701.3249160372652
+      },
+      {
+        "id": "Q18",
+        "query": "scanner loses bluetooth pairing after idle period",
+        "expected_id": "ticket-27",
+        "expected_keyword": "bluetooth",
+        "depends_on_context": false,
+        "retrieved_ids": [
+          "ticket-27",
+          "ticket-15",
+          "ticket-18",
+          "ticket-06",
+          "ticket-04"
+        ],
+        "first_rank": 1,
+        "doc_hit": true,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "latency_ms": 1303.4096250194125
+      },
+      {
+        "id": "Q19",
+        "query": "search index missing newly added documents",
+        "expected_id": "ticket-12",
+        "expected_keyword": "Search results",
+        "depends_on_context": false,
+        "retrieved_ids": [
+          "ticket-12",
+          "ticket-02",
+          "ticket-22",
+          "ticket-03",
+          "ticket-23"
+        ],
+        "first_rank": 1,
+        "doc_hit": true,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "latency_ms": 998.4190419781953
+      },
+      {
+        "id": "Q20",
+        "query": "webhook delivers on time but payload is cut off",
+        "expected_id": "ticket-26",
+        "expected_keyword": "truncated",
+        "depends_on_context": false,
+        "retrieved_ids": [
+          "ticket-26",
+          "ticket-09",
+          "ticket-14",
+          "ticket-30",
+          "ticket-04"
+        ],
+        "first_rank": 1,
+        "doc_hit": true,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "latency_ms": 1208.0457499832846
+      },
+      {
+        "id": "Q21",
+        "query": "version 5.4 client crashes after upgrade",
+        "expected_id": "ticket-17",
+        "expected_keyword": "5.4",
+        "depends_on_context": false,
+        "retrieved_ids": [
+          "ticket-28",
+          "ticket-17",
+          "ticket-05",
+          "ticket-24",
+          "ticket-22"
+        ],
+        "first_rank": 2,
+        "doc_hit": true,
+        "mrr": 0.5,
+        "chunk_hit": true,
+        "latency_ms": 1833.174291998148
+      },
+      {
+        "id": "Q22",
+        "query": "5.4 client opens fine but freezes when user opens Settings",
+        "expected_id": "ticket-28",
+        "expected_keyword": "Settings",
+        "depends_on_context": false,
+        "retrieved_ids": [
+          "ticket-28",
+          "ticket-17",
+          "ticket-21",
+          "ticket-24",
+          "ticket-05"
+        ],
+        "first_rank": 1,
+        "doc_hit": true,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "latency_ms": 4499.145207984839
+      },
+      {
+        "id": "Q23",
+        "query": "starter customer reports filing chargebacks past the 30-day window",
+        "expected_id": "ticket-34",
+        "expected_keyword": "30-day",
+        "depends_on_context": false,
+        "retrieved_ids": [
+          "ticket-34",
+          "ticket-01",
+          "ticket-28",
+          "ticket-30",
+          "ticket-17"
+        ],
+        "first_rank": 1,
+        "doc_hit": true,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "latency_ms": 1030.4311250220053
+      },
+      {
+        "id": "Q24",
+        "query": "two-factor codes work but the next API call gets rejected",
+        "expected_id": "ticket-25",
+        "expected_keyword": "API call",
+        "depends_on_context": false,
+        "retrieved_ids": [
+          "ticket-25",
+          "ticket-08",
+          "ticket-22",
+          "ticket-18",
+          "ticket-24"
+        ],
+        "first_rank": 1,
+        "doc_hit": true,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "latency_ms": 1001.2529579689726
+      },
+      {
+        "id": "Q25",
+        "query": "ongoing enterprise issue where webhook deliveries are stuck",
+        "expected_id": "ticket-09",
+        "expected_keyword": "stuck in pending",
+        "depends_on_context": true,
+        "retrieved_ids": [
+          "ticket-09",
+          "ticket-26",
+          "ticket-14",
+          "ticket-06",
+          "ticket-04"
+        ],
+        "first_rank": 1,
+        "doc_hit": true,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "latency_ms": 1085.4339170036837
+      },
+      {
+        "id": "Q26",
+        "query": "email verification flow fails because the link returns a blank page",
+        "expected_id": "ticket-30",
+        "expected_keyword": "blank page",
+        "depends_on_context": false,
+        "retrieved_ids": [
+          "ticket-30",
+          "ticket-20",
+          "ticket-10",
+          "ticket-01",
+          "ticket-04"
+        ],
+        "first_rank": 1,
+        "doc_hit": true,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "latency_ms": 998.1194589636289
+      },
+      {
+        "id": "Q27",
+        "query": "email verification link expires before the email even arrives",
+        "expected_id": "ticket-20",
+        "expected_keyword": "expire",
+        "depends_on_context": false,
+        "retrieved_ids": [
+          "ticket-20",
+          "ticket-30",
+          "ticket-01",
+          "ticket-04",
+          "ticket-35"
+        ],
+        "first_rank": 1,
+        "doc_hit": true,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "latency_ms": 1141.6581670055166
+      },
+      {
+        "id": "Q28",
+        "query": "pending billing issue waiting on engineering investigation",
+        "expected_id": "ticket-23",
+        "expected_keyword": "stale",
+        "depends_on_context": true,
+        "retrieved_ids": [
+          "ticket-34",
+          "ticket-33",
+          "ticket-10",
+          "ticket-09",
+          "ticket-06"
+        ],
+        "first_rank": null,
+        "doc_hit": false,
+        "mrr": 0.0,
+        "chunk_hit": false,
+        "latency_ms": 1118.736624950543
+      },
+      {
+        "id": "Q29",
+        "query": "duplicate notifications arriving in messaging integration",
+        "expected_id": "ticket-14",
+        "expected_keyword": "duplicate",
+        "depends_on_context": false,
+        "retrieved_ids": [
+          "ticket-14",
+          "ticket-08",
+          "ticket-20",
+          "ticket-30",
+          "ticket-25"
+        ],
+        "first_rank": 1,
+        "doc_hit": true,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "latency_ms": 3605.680917040445
+      },
+      {
+        "id": "Q30",
+        "query": "PHOENIX-X1 hardware product issue affecting enterprise customers",
+        "expected_id": "ticket-15",
+        "expected_keyword": "scanner",
+        "depends_on_context": true,
+        "retrieved_ids": [
+          "ticket-15",
+          "ticket-21",
+          "ticket-10",
+          "ticket-27",
+          "ticket-03"
+        ],
+        "first_rank": 1,
+        "doc_hit": true,
+        "mrr": 1.0,
+        "chunk_hit": true,
+        "latency_ms": 1823.8194580189884
+      }
+    ],
+    "aggregate": {
+      "doc_hit_at_k": 0.9666666666666667,
+      "mrr": 0.9166666666666666,
+      "chunk_hit_at_k": 0.9666666666666667,
+      "failure_rate": 0.033333333333333326,
+      "mean_latency_ms": 1377.0724959011811,
+      "n": 30
+    }
+  },
+  "subsets": {
+    "anaphora_dependent": {
+      "baseline": {
+        "doc_hit_at_k": 0.7142857142857143,
+        "mrr": 0.7142857142857143,
+        "chunk_hit_at_k": 0.7142857142857143,
+        "failure_rate": 0.2857142857142857,
+        "mean_latency_ms": 1540.8168630009252,
+        "n": 7
+      },
+      "contextual": {
+        "doc_hit_at_k": 0.8571428571428571,
+        "mrr": 0.8571428571428571,
+        "chunk_hit_at_k": 0.8571428571428571,
+        "failure_rate": 0.1428571428571429,
+        "mean_latency_ms": 1194.1824345683146,
+        "n": 7
+      }
+    },
+    "direct": {
+      "baseline": {
+        "doc_hit_at_k": 1.0,
+        "mrr": 0.9492753623188406,
+        "chunk_hit_at_k": 1.0,
+        "failure_rate": 0.0,
+        "mean_latency_ms": 1355.7281322225565,
+        "n": 23
+      },
+      "contextual": {
+        "doc_hit_at_k": 1.0,
+        "mrr": 0.9347826086956522,
+        "chunk_hit_at_k": 1.0,
+        "failure_rate": 0.0,
+        "mean_latency_ms": 1432.7346884807491,
+        "n": 23
+      }
+    }
+  }
+}

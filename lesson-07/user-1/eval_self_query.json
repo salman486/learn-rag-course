@@ -1,0 +1,560 @@
+[
+  {
+    "question": "billing issues from enterprise customers",
+    "expected_filter": {
+      "$and": [
+        {
+          "category": {
+            "$eq": "billing"
+          }
+        },
+        {
+          "tier": {
+            "$eq": "enterprise"
+          }
+        }
+      ]
+    },
+    "expected_doc_ids": [
+      "ticket-10",
+      "ticket-35"
+    ],
+    "difficulty_reason": "category+tier combined; semantic 'issues' alone is too generic to help"
+  },
+  {
+    "question": "feature requests from free tier users",
+    "expected_filter": {
+      "$and": [
+        {
+          "category": {
+            "$eq": "feature_request"
+          }
+        },
+        {
+          "tier": {
+            "$eq": "free"
+          }
+        }
+      ]
+    },
+    "expected_doc_ids": [
+      "ticket-19",
+      "ticket-29"
+    ],
+    "difficulty_reason": "feature requests blur into bug reports semantically; filter is the only clean signal"
+  },
+  {
+    "question": "technical problems on enterprise accounts",
+    "expected_filter": {
+      "$and": [
+        {
+          "category": {
+            "$eq": "technical"
+          }
+        },
+        {
+          "tier": {
+            "$eq": "enterprise"
+          }
+        }
+      ]
+    },
+    "expected_doc_ids": [
+      "ticket-04",
+      "ticket-06",
+      "ticket-11",
+      "ticket-15",
+      "ticket-21",
+      "ticket-22"
+    ],
+    "difficulty_reason": "broad category, large recall set; baseline will mix in other tiers"
+  },
+  {
+    "question": "billing complaints",
+    "expected_filter": {
+      "category": {
+        "$eq": "billing"
+      }
+    },
+    "expected_doc_ids": [
+      "ticket-10",
+      "ticket-33",
+      "ticket-34",
+      "ticket-35"
+    ],
+    "difficulty_reason": "single-axis category filter; baseline grabs anything that mentions money or invoices"
+  },
+  {
+    "question": "feature requests we have logged",
+    "expected_filter": {
+      "category": {
+        "$eq": "feature_request"
+      }
+    },
+    "expected_doc_ids": [
+      "ticket-19",
+      "ticket-29",
+      "ticket-31",
+      "ticket-32"
+    ],
+    "difficulty_reason": "only 4 tickets are real feature requests; baseline pulls in bug reports"
+  },
+  {
+    "question": "integration tickets",
+    "expected_filter": {
+      "category": {
+        "$eq": "integration"
+      }
+    },
+    "expected_doc_ids": [
+      "ticket-09",
+      "ticket-14",
+      "ticket-18",
+      "ticket-26"
+    ],
+    "difficulty_reason": "category is a clean axis; semantic 'integration' is overloaded in the corpus"
+  },
+  {
+    "question": "account-related issues",
+    "expected_filter": {
+      "category": {
+        "$eq": "account"
+      }
+    },
+    "expected_doc_ids": [
+      "ticket-01",
+      "ticket-08",
+      "ticket-20",
+      "ticket-24",
+      "ticket-25",
+      "ticket-30"
+    ],
+    "difficulty_reason": "category filter; many bug reports mention 'account' incidentally"
+  },
+  {
+    "question": "billing tickets that are still open",
+    "expected_filter": {
+      "$and": [
+        {
+          "category": {
+            "$eq": "billing"
+          }
+        },
+        {
+          "status": {
+            "$eq": "open"
+          }
+        }
+      ]
+    },
+    "expected_doc_ids": [
+      "ticket-10",
+      "ticket-33",
+      "ticket-35"
+    ],
+    "difficulty_reason": "status filter is the only way to exclude resolved billing tickets"
+  },
+  {
+    "question": "open technical issues",
+    "expected_filter": {
+      "$and": [
+        {
+          "category": {
+            "$eq": "technical"
+          }
+        },
+        {
+          "status": {
+            "$eq": "open"
+          }
+        }
+      ]
+    },
+    "expected_doc_ids": [
+      "ticket-02",
+      "ticket-05",
+      "ticket-07",
+      "ticket-13",
+      "ticket-15",
+      "ticket-17",
+      "ticket-21",
+      "ticket-22",
+      "ticket-27"
+    ],
+    "difficulty_reason": "status+category compound filter; broad recall set"
+  },
+  {
+    "question": "resolved account problems",
+    "expected_filter": {
+      "$and": [
+        {
+          "category": {
+            "$eq": "account"
+          }
+        },
+        {
+          "status": {
+            "$eq": "resolved"
+          }
+        }
+      ]
+    },
+    "expected_doc_ids": [
+      "ticket-08",
+      "ticket-20",
+      "ticket-30"
+    ],
+    "difficulty_reason": "status filter excludes the open and pending account tickets"
+  },
+  {
+    "question": "tickets from enterprise customers",
+    "expected_filter": {
+      "tier": {
+        "$eq": "enterprise"
+      }
+    },
+    "expected_doc_ids": [
+      "ticket-04",
+      "ticket-06",
+      "ticket-09",
+      "ticket-10",
+      "ticket-11",
+      "ticket-15",
+      "ticket-21",
+      "ticket-22",
+      "ticket-25",
+      "ticket-26",
+      "ticket-31",
+      "ticket-35"
+    ],
+    "difficulty_reason": "single-axis tier filter; semantic query has no signal at all"
+  },
+  {
+    "question": "issues reported by free tier users",
+    "expected_filter": {
+      "tier": {
+        "$eq": "free"
+      }
+    },
+    "expected_doc_ids": [
+      "ticket-07",
+      "ticket-18",
+      "ticket-19",
+      "ticket-20",
+      "ticket-29"
+    ],
+    "difficulty_reason": "tier filter only; 'issues' is generic"
+  },
+  {
+    "question": "starter plan complaints",
+    "expected_filter": {
+      "tier": {
+        "$eq": "starter"
+      }
+    },
+    "expected_doc_ids": [
+      "ticket-01",
+      "ticket-13",
+      "ticket-17",
+      "ticket-28",
+      "ticket-30",
+      "ticket-34"
+    ],
+    "difficulty_reason": "tier filter; the word 'starter' rarely appears in bodies"
+  },
+  {
+    "question": "business tier customer concerns",
+    "expected_filter": {
+      "tier": {
+        "$eq": "business"
+      }
+    },
+    "expected_doc_ids": [
+      "ticket-02",
+      "ticket-03",
+      "ticket-05",
+      "ticket-08",
+      "ticket-12",
+      "ticket-14",
+      "ticket-16",
+      "ticket-23",
+      "ticket-24",
+      "ticket-27",
+      "ticket-32",
+      "ticket-33"
+    ],
+    "difficulty_reason": "tier filter, large recall set"
+  },
+  {
+    "question": "tickets opened in the past month",
+    "expected_filter": {
+      "date": {
+        "$gte": 20260325
+      }
+    },
+    "expected_doc_ids": [
+      "ticket-02",
+      "ticket-07",
+      "ticket-10",
+      "ticket-13",
+      "ticket-15",
+      "ticket-17",
+      "ticket-18",
+      "ticket-21",
+      "ticket-22",
+      "ticket-23",
+      "ticket-24",
+      "ticket-25",
+      "ticket-26",
+      "ticket-27",
+      "ticket-28",
+      "ticket-29",
+      "ticket-31",
+      "ticket-33",
+      "ticket-35"
+    ],
+    "difficulty_reason": "date filter; today is 2026-04-25 so 'past month' = >= 2026-03-25"
+  },
+  {
+    "question": "anything filed since April 2026",
+    "expected_filter": {
+      "date": {
+        "$gte": 20260401
+      }
+    },
+    "expected_doc_ids": [
+      "ticket-02",
+      "ticket-07",
+      "ticket-10",
+      "ticket-15",
+      "ticket-17",
+      "ticket-21",
+      "ticket-22",
+      "ticket-23",
+      "ticket-24",
+      "ticket-26",
+      "ticket-27",
+      "ticket-28",
+      "ticket-29",
+      "ticket-31",
+      "ticket-33",
+      "ticket-35"
+    ],
+    "difficulty_reason": "open-ended date filter; baseline cannot reason about 'since April'"
+  },
+  {
+    "question": "tickets from the first quarter of 2026",
+    "expected_filter": {
+      "$and": [
+        {
+          "date": {
+            "$gte": 20260101
+          }
+        },
+        {
+          "date": {
+            "$lte": 20260331
+          }
+        }
+      ]
+    },
+    "expected_doc_ids": [
+      "ticket-01",
+      "ticket-03",
+      "ticket-04",
+      "ticket-05",
+      "ticket-06",
+      "ticket-08",
+      "ticket-09",
+      "ticket-11",
+      "ticket-12",
+      "ticket-13",
+      "ticket-14",
+      "ticket-16",
+      "ticket-18",
+      "ticket-19",
+      "ticket-20",
+      "ticket-25",
+      "ticket-30",
+      "ticket-32",
+      "ticket-34"
+    ],
+    "difficulty_reason": "compound date range with $gte AND $lte; common interpretation slip"
+  },
+  {
+    "question": "issues that came in during January 2026",
+    "expected_filter": {
+      "$and": [
+        {
+          "date": {
+            "$gte": 20260101
+          }
+        },
+        {
+          "date": {
+            "$lte": 20260131
+          }
+        }
+      ]
+    },
+    "expected_doc_ids": [
+      "ticket-01",
+      "ticket-04",
+      "ticket-08",
+      "ticket-12",
+      "ticket-20"
+    ],
+    "difficulty_reason": "month-bound date range; LLM must construct both endpoints"
+  },
+  {
+    "question": "enterprise billing tickets from this month",
+    "expected_filter": {
+      "$and": [
+        {
+          "category": {
+            "$eq": "billing"
+          }
+        },
+        {
+          "tier": {
+            "$eq": "enterprise"
+          }
+        },
+        {
+          "date": {
+            "$gte": 20260401
+          }
+        }
+      ]
+    },
+    "expected_doc_ids": [
+      "ticket-10",
+      "ticket-35"
+    ],
+    "difficulty_reason": "three-axis filter (category+tier+date); maximal compounding"
+  },
+  {
+    "question": "open feature requests from enterprise accounts",
+    "expected_filter": {
+      "$and": [
+        {
+          "category": {
+            "$eq": "feature_request"
+          }
+        },
+        {
+          "tier": {
+            "$eq": "enterprise"
+          }
+        },
+        {
+          "status": {
+            "$eq": "open"
+          }
+        }
+      ]
+    },
+    "expected_doc_ids": [
+      "ticket-31"
+    ],
+    "difficulty_reason": "three-axis filter; only one ticket matches"
+  },
+  {
+    "question": "pending technical issues from business customers in Q1",
+    "expected_filter": {
+      "$and": [
+        {
+          "category": {
+            "$eq": "technical"
+          }
+        },
+        {
+          "tier": {
+            "$eq": "business"
+          }
+        },
+        {
+          "status": {
+            "$eq": "pending"
+          }
+        },
+        {
+          "date": {
+            "$gte": 20260101
+          }
+        },
+        {
+          "date": {
+            "$lte": 20260331
+          }
+        }
+      ]
+    },
+    "expected_doc_ids": [
+      "ticket-03",
+      "ticket-16"
+    ],
+    "difficulty_reason": "four-axis filter with date range; the heaviest compound test"
+  },
+  {
+    "question": "billing problems for free tier customers about an enterprise SSO upgrade quota",
+    "expected_filter": {
+      "$and": [
+        {
+          "category": {
+            "$eq": "billing"
+          }
+        },
+        {
+          "tier": {
+            "$eq": "free"
+          }
+        }
+      ]
+    },
+    "expected_doc_ids": [],
+    "difficulty_reason": "ABSTENTION: there are no billing tickets from free-tier customers in the corpus. System must return [] not silently widen."
+  },
+  {
+    "question": "PDF attachment causes editor to freeze without crashing",
+    "expected_filter": null,
+    "expected_doc_ids": [
+      "ticket-21"
+    ],
+    "difficulty_reason": "pure semantic query; no filter signal, must pass through cleanly"
+  },
+  {
+    "question": "ATLAS-7700 takes two minutes to power on",
+    "expected_filter": null,
+    "expected_doc_ids": [
+      "ticket-11"
+    ],
+    "difficulty_reason": "pure semantic+lexical; SKU is in the body not metadata-extractable, no filter"
+  },
+  {
+    "question": "open bug from enterprise tier with ERR_4099 error code",
+    "expected_filter": {
+      "$and": [
+        {
+          "tier": {
+            "$eq": "enterprise"
+          }
+        },
+        {
+          "status": {
+            "$eq": "open"
+          }
+        },
+        {
+          "error_code": {
+            "$eq": "ERR_4099"
+          }
+        }
+      ]
+    },
+    "expected_doc_ids": [
+      "ticket-21"
+    ],
+    "difficulty_reason": "error_code is in metadata so the LLM CAN extract it; tests whether the prompt covers all six axes"
+  }
+]

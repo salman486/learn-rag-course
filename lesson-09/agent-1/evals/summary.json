@@ -1,0 +1,26 @@
+{
+  "baseline": {
+    "aggregates": {
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.3016691016000333
+    },
+    "avg_retrieval_latency_s": 2.377036487398436,
+    "n_queries": 10
+  },
+  "llm_rerank": {
+    "aggregates": {
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.312664821932951
+    },
+    "avg_retrieval_latency_s": 5.505740258295555,
+    "n_queries": 10
+  },
+  "contextual_llm_rerank": {
+    "aggregates": {
+      "faithfulness": 0.75,
+      "answer_relevancy": 0.29998065071622504
+    },
+    "avg_retrieval_latency_s": 5.672292216797359,
+    "n_queries": 10
+  }
+}
